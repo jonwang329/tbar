@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-28T17:09:29.204Z",
+  "updatedAt": "2026-11-28T22:48:47.130Z",
   "candidates": [
+    {
+      "id": "cand_9315bc16cd0a340b7f31",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9908310?from=edn_maintab_index",
+      "title": "美晶片股強彈 本周就業報告、黃仁勳作證與科技業財報考驗反彈能否延續 | 美股動態 | 國際 | 經濟日報",
+      "description": "晶片股27日強彈，帶動美股收高，那斯達克綜合指數創下七個月來最大單周漲幅。但AI投資及利率疑慮未解，本周就業報告、黃仁勳國會作證，以及邁威爾（Marvell）和Salesforce財報，將考驗反彈能否延續。",
+      "publishedAt": "2026-11-28T22:48:34.474Z",
+      "discoveredAt": "2026-11-28T22:48:34.474Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_453f4c21f8962578e39f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9908311?from=edn_maintab_index",
+      "title": "Google 擬向 SpaceX 租更多算力 馬斯克發文： GPU 平均租金上漲 2026-11-29 02:03",
+      "description": "",
+      "publishedAt": "2026-11-28T22:48:34.474Z",
+      "discoveredAt": "2026-11-28T22:48:34.474Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_398ff0f5a65ca2a64476",
       "sourceLastModified": null,
@@ -699,17 +759,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_403a5e4d02bbe85f0c9b",
+      "id": "cand_f7c17d6fdfaa23de6b66",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9893844?from=edn_maintab_index",
-      "title": "川普籲輝達讓黃仁勳回鍋 強調「應給頂尖人才第二次機會」 2026-11-22 02:30",
-      "description": "川普19日結束為期三天的亞洲行，20日在白宮舉行將近90分鐘的記者會，他再度力挺黃仁勳重返輝達，希望黃仁勳鄭重道歉後回去工作，並向輝達喊話，應給這位全球頂尖人才第二次機會。他也說，不允許美企到其他國家興建資料中心，因為中國會把它們全部奪走，若企業這麼做，將對其課徵重稅。",
-      "publishedAt": "2026-11-21T22:09:01.720Z",
-      "discoveredAt": "2026-11-21T22:09:01.720Z",
+      "url": "https://money.udn.com/money/story/7307/9908366?from=edn_maintab_index",
+      "title": "六都新局動起來 衝經濟拚科技 /「台北」蔣萬安 設 AI 、生技創新中心 | 政經焦點 | 要聞 | 經濟日報",
+      "description": "首都市長之戰由爭取連任的市長蔣萬安勝出，開啟下一個四年執政，蔣萬安昨（28）日表示，台北有一個共同目標，繼續大步向前，只要對台北好，對手所提寶貴建議也會全力落實，未來將與新北市長當選人李四川合作，攜手向前，為市民創造更大福祉。",
+      "publishedAt": "2026-11-28T22:48:34.474Z",
+      "discoveredAt": "2026-11-28T22:48:34.474Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -720,41 +780,11 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_90b4734c733ca818467d",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9893881?from=edn_maintab_index",
-      "title": "「AI 與氣候不是零和」 環境部長彭啓明談低碳人工智慧示範島願景 2026-11-22 01:57",
-      "description": "AI快速發展帶動資料中心用電需求攀升，能源供應、電網容量、冷卻用水等問題，成為產業擴張必須面對的環境挑戰。環境部長彭啓明表示，AI與氣候不是零和，而是共生，沒有穩定氣候與低碳能源，AI就無法永續發展。",
-      "publishedAt": "2026-11-21T22:09:01.720Z",
-      "discoveredAt": "2026-11-21T22:09:01.720Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1225,6 +1255,33 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_64930b3e6667de864b40",
+      "sourceLastModified": "2026-11-28T17:14:30.468Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "title": "Combatting adversarial distillation",
+      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "publishedAt": "2026-11-28T17:14:30.468Z",
+      "discoveredAt": "2026-11-20T21:00:55.199Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_671b4d287ffab7489af7",
       "sourceLastModified": "2026-11-27T09:27:22.888Z",
       "sourceId": "openai-news",
@@ -1432,7 +1489,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1471,33 +1528,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_64930b3e6667de864b40",
-      "sourceLastModified": "2026-11-25T05:59:12.850Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "title": "Combatting adversarial distillation",
-      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "publishedAt": "2026-11-25T05:59:12.850Z",
-      "discoveredAt": "2026-11-20T21:00:55.199Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_ea2c9cc64d6db5e0e263",
       "sourceLastModified": "2026-11-25T01:34:49.134Z",
       "sourceId": "openai-news",
@@ -1526,7 +1556,7 @@
     },
     {
       "id": "cand_d485926ae9c8c4e1c379",
-      "sourceLastModified": "2026-11-27",
+      "sourceLastModified": "2026-11-28",
       "sourceId": "moda",
       "sourceName": "Taiwan MODA",
       "sourceKind": "government",
@@ -1580,6 +1610,36 @@
       "leaderMatch": true
     },
     {
+      "id": "cand_fbaa65b3db03843bebf7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5944/9908298?from=edn_bloomberg_index_side",
+      "title": "大陸拚人工智慧 別指望黃仁勳了",
+      "description": "",
+      "publishedAt": "2026-11-28T22:48:34.474Z",
+      "discoveredAt": "2026-11-28T22:48:34.474Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_bfbee95669a3b02f41cf",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1631,7 +1691,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1667,63 +1727,6 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_0a1efa2eb42560bf5f8d",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/122381/9908362?from=edn_VIP_index_side",
-      "title": "育才變奏1／AI 進校園是助力還是毒藥？學生依賴上癮害成績慘跌",
-      "description": "",
-      "publishedAt": "2026-11-28T17:09:17.435Z",
-      "discoveredAt": "2026-11-28T17:09:17.435Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_c9d2aa3e41603e987465",
-      "sourceLastModified": "2026-11-27T10:57:21.684Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/one-in-a-million-customers",
-      "title": "One in a million: celebrating the customers shaping AI’s future",
-      "description": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI.",
-      "publishedAt": "2026-11-27T10:57:21.684Z",
-      "discoveredAt": "2026-10-19T23:44:09.770Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

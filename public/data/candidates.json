@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-29T12:21:38.116Z",
+  "updatedAt": "2026-11-29T20:45:14.582Z",
   "candidates": [
+    {
+      "id": "cand_c08ce9911560a09acc29",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9909779?from=edn_maintab_index",
+      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制 | 國際焦點 | 國際 | 經濟日報",
+      "description": "白宮國家經濟委員會（NEC）主任哈塞特（Kevin Hassett）29日在CNN節目上表示，若證實輝達（Nvidia）最先進的AI晶片流入中國，美國將加強高階半導體的出口管制，下一代先進晶片的銷售程序也會更為嚴格。",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_62455debc8d0aa07bfed",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9909640?from=edn_maintab_index",
+      "title": "AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆 | 產業熱點 | 產業 | 經濟日報",
+      "description": "台積電衝刺先進製程，迎接人工智慧（AI）多元應用需求商機。台灣、美國與日本廠區同步推動擴產，可望驅動未來五年營收獲利持續創高。業界推估，台積電最快2029年將挑戰年營收3,000億美元（約新台幣9.9兆元）大關。",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_23168f59bd8327ae9e9c",
       "sourceLastModified": null,
@@ -399,7 +459,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -699,17 +759,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_2a4c9b18fc28d236e74b",
+      "id": "cand_f900ea18a3418649ccba",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9894950?from=edn_maintab_index",
-      "title": "AI 伺服器太搶手 大廠出貨前夕臨時喊漲 最高45% | 美股動態 | 國際 | 經濟日報",
-      "description": "知情人士表示，包括戴爾、慧與（HPE）、聯想和美超微等資料中心設備的供應商，紛紛在準備出貨前要求大漲價，且漲幅比原本合約的議價最高可達45%，以把高漲的AI基建價格轉嫁給客戶。",
-      "publishedAt": "2026-11-22T17:38:22.750Z",
-      "discoveredAt": "2026-11-22T17:38:22.750Z",
+      "url": "https://money.udn.com/money/story/5612/9909663?from=edn_maintab_index",
+      "title": "GTC DC 來了！輝達壓軸盛會定錨 AI 市況 傳推貨櫃式運算系統 鴻海進補 | 產業熱點 | 產業 | 經濟日報",
+      "description": "輝達2026年底壓軸盛會GTC DC將於美東時間11月30日至12月3日於華盛頓舉行，聚焦AI基礎建設創新、算力需求成長、AI代理與加速運算、製造業擴張等議題。業界傳出，輝達將力推貨櫃式AI運算系統DSX POD（Compute Container），主要協力廠鴻海正積極量產，全力搶市。",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -724,7 +784,37 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_65214ea042f5f78f9e54",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/11162/9909645?from=edn_maintab_index",
+      "title": "輝達年底盛會 GTC DC 本周登場 破天荒聚焦資安議題 | 科技產業 | 產業 | 經濟日報",
+      "description": "輝達2026年底壓軸盛會GTC DC本周登場，首度將AI時代的資安議題列入大會議程，凸顯AI資安發展重要性，零壹、精誠、華經、驊宏資、中華資安等台系資安廠後市可期。",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1165,36 +1255,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_ab35c228dcea3eb426c2",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9894950?from=edn_hottest_index",
-      "title": "AI 伺服器太搶手 大廠出貨前夕臨時喊漲 最高45%",
-      "description": "",
-      "publishedAt": "2026-11-22T17:38:22.750Z",
-      "discoveredAt": "2026-11-22T17:38:22.750Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_64930b3e6667de864b40",
       "sourceLastModified": "2026-11-28T17:14:30.468Z",
       "sourceId": "openai-news",
@@ -1213,7 +1273,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1550,17 +1610,17 @@
       "leaderMatch": true
     },
     {
-      "id": "cand_fbaa65b3db03843bebf7",
+      "id": "cand_d265f2be6deaa00b6f6f",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5944/9908298?from=edn_bloomberg_index_side",
-      "title": "大陸拚人工智慧 別指望黃仁勳了",
+      "url": "https://money.udn.com/money/story/5599/9909779?from=edn_hottest_index",
+      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制",
       "description": "",
-      "publishedAt": "2026-11-28T22:48:34.474Z",
-      "discoveredAt": "2026-11-28T22:48:34.474Z",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1580,17 +1640,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_bfbee95669a3b02f41cf",
+      "id": "cand_b773fbc2e7281c5f17e3",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9906791?from=edn_hottest_index",
-      "title": "美畫新紅線 算力不准租給陸企！輝達晶片管制升級衝擊台鏈",
+      "url": "https://money.udn.com/money/story/5599/9909779?from=edn_newest_index",
+      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制",
       "description": "",
-      "publishedAt": "2026-11-28T17:09:17.435Z",
-      "discoveredAt": "2026-11-28T17:09:17.435Z",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1610,47 +1670,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_c6efbb86fa3cfc5b24a0",
+      "id": "cand_21c59ffb9c3da02e4ca4",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/122979/9843392?from=edn_VIP_index_side",
-      "title": "AI搶飯碗 2／AI讓廣告公司飯碗不保？日本企業自己做廣告 外包費用最高省75%",
+      "url": "https://money.udn.com/money/story/5612/9909755?from=edn_newest_index",
+      "title": "輝達 GTC DC 要來了 貨櫃式 AI 運算系統有望躍亮點 鴻海、東元成贏家",
       "description": "",
-      "publishedAt": "2026-11-28T17:09:17.435Z",
-      "discoveredAt": "2026-11-28T17:09:17.435Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_2cc4f0203ae7255ac422",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/122979/9843384?from=edn_VIP_index_side",
-      "title": "AI搶飯碗 1／AI顛覆日本廣告業！樂天帶頭收回廣告業務 86%企業已著手內製化",
-      "description": "",
-      "publishedAt": "2026-11-28T17:09:17.435Z",
-      "discoveredAt": "2026-11-28T17:09:17.435Z",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1670,57 +1700,33 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_c9d2aa3e41603e987465",
-      "sourceLastModified": "2026-11-27T10:57:21.684Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
+      "id": "cand_5ee34cd874949fb5c361",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/one-in-a-million-customers",
-      "title": "One in a million: celebrating the customers shaping AI’s future",
-      "description": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI.",
-      "publishedAt": "2026-11-27T10:57:21.684Z",
-      "discoveredAt": "2026-10-19T23:44:09.770Z",
+      "url": "https://money.udn.com/money/story/122381/9909497?from=edn_bloomberg_index_side",
+      "title": "AI 搶飯碗 陸青年成「失落一代」",
+      "description": "",
+      "publishedAt": "2026-11-29T20:45:03.633Z",
+      "discoveredAt": "2026-11-29T20:45:03.633Z",
       "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
         "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
+        "data center"
       ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e68f27ab4d018c13569d",
-      "sourceLastModified": "2026-11-27T06:34:02.706Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
-      "title": "Our approach to advertising and expanding access to ChatGPT",
-      "description": "OpenAI plans to test advertising in the U.S. for ChatGPT’s free and Go tiers to expand affordable access to AI worldwide, while protecting privacy, trust, and answer quality.",
-      "publishedAt": "2026-11-27T06:34:02.706Z",
-      "discoveredAt": "2026-09-11T19:56:39.321Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
+      "confidenceScore": 78,
       "leaderMatch": false
     }
   ]

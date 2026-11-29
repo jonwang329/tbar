@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-29T03:24:35.674Z",
+  "updatedAt": "2026-11-29T12:21:38.116Z",
   "candidates": [
+    {
+      "id": "cand_23168f59bd8327ae9e9c",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/7307/9909393",
+      "title": "台電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？ | 政經焦點 | 要聞 | 經濟日報",
+      "description": "今（2026）年以來中東戰爭影響，國際油氣價格飆漲，立法院在九合一選舉前通過台電711億元撥補，對台電財務猶如及時雨。經濟部將在12月再次召開電價費率審議會，台電表示，將在電價審議會上仍如實提報燃料成本；經濟部已表態支持民生電價凍漲；另據了解，針對半導體及AI資料中心電價調整也會擱置。",
+      "publishedAt": "2026-11-29T12:21:27.855Z",
+      "discoveredAt": "2026-11-29T12:21:27.855Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_9315bc16cd0a340b7f31",
       "sourceLastModified": null,
@@ -201,7 +231,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -228,7 +258,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -255,7 +285,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -699,66 +729,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_228b9aaff9e763083863",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124921/9892511?from=edn_maintab_index",
-      "title": "董事長的一句話／2027年AI景氣還能旺？台達電鄭平：資料中心不是蓋一兩季 訂單能見度仍高 | 專題報導 | 專題 | 經濟日報",
-      "description": "台達電（2308）為全球AI伺服器電源龍頭，董事長鄭平表示，台達電近年主要成長動能來自AI資料中心持續擴張，但資料中心建置不是一、兩季，而是很多年，因為缺材料、缺電、缺工等因素，「整體訂單能見度仍很高。」",
-      "publishedAt": "2026-11-22T09:55:10.974Z",
-      "discoveredAt": "2026-11-22T09:55:10.974Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ff1054d8c8e450d17c70",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124921/9892511?from=edn_hottest_index",
-      "title": "董事長的一句話／2027年AI景氣還能旺？台達電鄭平：資料中心不是蓋一兩季 訂單能見度仍高 2026-11-22 09:00",
-      "description": "台達電（2308）為全球AI伺服器電源龍頭，董事長鄭平表示，台達電近年主要成長動能來自AI資料中心持續擴張，但資料中心建置不是一、兩季，而是很多年，因為缺材料、缺電、缺工等因素，「整體訂單能見度仍很高。」",
-      "publishedAt": "2026-11-22T09:55:10.974Z",
-      "discoveredAt": "2026-11-22T09:55:10.974Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_f7c17d6fdfaa23de6b66",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -867,7 +837,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1243,7 +1213,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1270,7 +1240,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1297,7 +1267,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1324,7 +1294,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1351,7 +1321,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1378,7 +1348,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1405,7 +1375,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1718,7 +1688,34 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e68f27ab4d018c13569d",
+      "sourceLastModified": "2026-11-27T06:34:02.706Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
+      "title": "Our approach to advertising and expanding access to ChatGPT",
+      "description": "OpenAI plans to test advertising in the U.S. for ChatGPT’s free and Go tiers to expand affordable access to AI worldwide, while protecting privacy, trust, and answer quality.",
+      "publishedAt": "2026-11-27T06:34:02.706Z",
+      "discoveredAt": "2026-09-11T19:56:39.321Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

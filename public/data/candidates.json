@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-28T22:48:47.130Z",
+  "updatedAt": "2026-11-29T03:24:35.674Z",
   "candidates": [
     {
       "id": "cand_9315bc16cd0a340b7f31",
@@ -10,7 +10,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9908310?from=edn_maintab_index",
-      "title": "美晶片股強彈 本周就業報告、黃仁勳作證與科技業財報考驗反彈能否延續 | 美股動態 | 國際 | 經濟日報",
+      "title": "美晶片股強彈 本周就業報告、黃仁勳作證與科技業財報考驗反彈能否延續 2026-11-29 02:05",
       "description": "晶片股27日強彈，帶動美股收高，那斯達克綜合指數創下七個月來最大單周漲幅。但AI投資及利率疑慮未解，本周就業報告、黃仁勳國會作證，以及邁威爾（Marvell）和Salesforce財報，將考驗反彈能否延續。",
       "publishedAt": "2026-11-28T22:48:34.474Z",
       "discoveredAt": "2026-11-28T22:48:34.474Z",
@@ -24,7 +24,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -54,7 +54,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -766,7 +766,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/7307/9908366?from=edn_maintab_index",
-      "title": "六都新局動起來 衝經濟拚科技 /「台北」蔣萬安 設 AI 、生技創新中心 | 政經焦點 | 要聞 | 經濟日報",
+      "title": "六都新局動起來 衝經濟拚科技 /「台北」蔣萬安 設 AI 、生技創新中心 2026-11-29 02:33",
       "description": "首都市長之戰由爭取連任的市長蔣萬安勝出，開啟下一個四年執政，蔣萬安昨（28）日表示，台北有一個共同目標，繼續大步向前，只要對台北好，對手所提寶貴建議也會全力落實，未來將與新北市長當選人李四川合作，攜手向前，為市民創造更大福祉。",
       "publishedAt": "2026-11-28T22:48:34.474Z",
       "discoveredAt": "2026-11-28T22:48:34.474Z",
@@ -780,7 +780,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1225,36 +1225,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_00a3b864fa15b813cab6",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9894126?from=edn_newest_index",
-      "title": "後黃仁勳時代輝達結盟供應鏈 穩主導地位宣示AI訂單無虞 | 產業熱點 | 產業 | 經濟日報",
-      "description": "輝達（NVIDIA）共同創辦人黃仁勳辭任執行長後，輝達與台積電等6家台廠擴大結盟，頗有穩定供應鏈軍心意味。專家指出，輝達...",
-      "publishedAt": "2026-11-22T02:15:59.083Z",
-      "discoveredAt": "2026-11-22T02:15:59.083Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_64930b3e6667de864b40",
       "sourceLastModified": "2026-11-28T17:14:30.468Z",
       "sourceId": "openai-news",
@@ -1273,7 +1243,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1462,7 +1432,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1574,7 +1544,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1727,6 +1697,33 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_c9d2aa3e41603e987465",
+      "sourceLastModified": "2026-11-27T10:57:21.684Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/one-in-a-million-customers",
+      "title": "One in a million: celebrating the customers shaping AI’s future",
+      "description": "More than one million customers around the world now use OpenAI to empower their teams and unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA, Cisco, Moderna, and Canva are transforming the way work gets done with AI.",
+      "publishedAt": "2026-11-27T10:57:21.684Z",
+      "discoveredAt": "2026-10-19T23:44:09.770Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 50,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

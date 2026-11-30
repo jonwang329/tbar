@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-29T20:45:14.582Z",
+  "updatedAt": "2026-11-30T02:15:04.222Z",
   "candidates": [
+    {
+      "id": "cand_4fe10a83738454bf7546",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9909887?from=edn_maintab_index",
+      "title": "本周開盤前 五件國際事不可不知 | 美股動態 | 國際 | 經濟日報",
+      "description": "美股上周五（27日）收高，標普500和那斯達克綜合指數各漲1.6%和2.3%，費城半導體指數更強彈4.7%，不過AI投資及利率疑慮未解，本周有輝達執行長黃仁勳國會作證，以及邁威爾和Salesforce財報，將考驗反彈能否延續。",
+      "publishedAt": "2026-11-30T02:14:33.034Z",
+      "discoveredAt": "2026-11-30T02:14:33.034Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_c08ce9911560a09acc29",
       "sourceLastModified": null,
@@ -10,7 +40,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9909779?from=edn_maintab_index",
-      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制 | 國際焦點 | 國際 | 經濟日報",
+      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制 2026-11-30 00:19",
       "description": "白宮國家經濟委員會（NEC）主任哈塞特（Kevin Hassett）29日在CNN節目上表示，若證實輝達（Nvidia）最先進的AI晶片流入中國，美國將加強高階半導體的出口管制，下一代先進晶片的銷售程序也會更為嚴格。",
       "publishedAt": "2026-11-29T20:45:03.633Z",
       "discoveredAt": "2026-11-29T20:45:03.633Z",
@@ -24,7 +54,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -729,17 +759,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_bcb034e50edfcdc352da",
+      "id": "cand_f5459c29c877e2d46558",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9895257?from=edn_maintab_index",
-      "title": "AI 泡沫一旦破滅 台韓恐受重傷 投銀示警全球20兆美元財富可能蒸發 2026-11-23 02:41",
-      "description": "隨著全球人工智慧（AI）交易風雨飄搖，加上AI資料中心興建熱潮的不確定性愈來愈高，一些策略師已開始設想，若AI支出泡沫破滅，可能對全球市場和經濟造成的衝擊。兩位專家不約而同指出，台灣和南韓受到的衝擊可能不亞於美國。",
-      "publishedAt": "2026-11-22T22:48:38.760Z",
-      "discoveredAt": "2026-11-22T22:48:38.760Z",
+      "url": "https://money.udn.com/money/story/123398/9909929",
+      "title": "亞馬遜要搶 AI 晶片生意 規模上看千億美元 台積電供貨成關鍵 | 美股動態 | 國際 | 經濟日報",
+      "description": "亞馬遜（Amazon）準備對外銷售自研AI晶片，挑戰輝達（NVIDIA）！彭博資訊報導，若將現有的晶片算力租賃業務換算成晶片銷售，並延續目前成長速度，到2027年底首次對外出貨時，可能相當於年營收1,000億美元的規模。但要把生意做大，亞馬遜仍得克服軟體難用、客戶集中等障礙。",
+      "publishedAt": "2026-11-30T02:14:33.034Z",
+      "discoveredAt": "2026-11-30T02:14:33.034Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -750,11 +780,41 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_fa10963fbf224e109584",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9909640?from=edn_hottest_index",
+      "title": "AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆",
+      "description": "",
+      "publishedAt": "2026-11-30T02:14:33.034Z",
+      "discoveredAt": "2026-11-30T02:14:33.034Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -766,7 +826,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9909663?from=edn_maintab_index",
-      "title": "GTC DC 來了！輝達壓軸盛會定錨 AI 市況 傳推貨櫃式運算系統 鴻海進補 | 產業熱點 | 產業 | 經濟日報",
+      "title": "GTC DC 來了！輝達壓軸盛會定錨 AI 市況 傳推貨櫃式運算系統 鴻海進補 2026-11-30 02:53",
       "description": "輝達2026年底壓軸盛會GTC DC將於美東時間11月30日至12月3日於華盛頓舉行，聚焦AI基礎建設創新、算力需求成長、AI代理與加速運算、製造業擴張等議題。業界傳出，輝達將力推貨櫃式AI運算系統DSX POD（Compute Container），主要協力廠鴻海正積極量產，全力搶市。",
       "publishedAt": "2026-11-29T20:45:03.633Z",
       "discoveredAt": "2026-11-29T20:45:03.633Z",
@@ -780,7 +840,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1225,36 +1285,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_aeb6efeb66d091f187ea",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9895242?from=edn_maintab_index",
-      "title": "美擴大 AI 管制 日本新雲端龍頭踩雷 台鏈恐受波及 2026-11-23 02:47",
-      "description": "美國擴大AI管制範疇，新雲端業者（Neocloud）面臨陸資背景客戶抽單危機的壓力四起，日本新雲端龍頭Datasection傳出踩雷，遭陸系大客戶大砍單，為此下修營收目標逾九成，股價短短一周內腰斬，仁寶、技嘉、英業達、永擎等台鏈恐受波及，面臨訂單取消問題。",
-      "publishedAt": "2026-11-22T22:48:38.760Z",
-      "discoveredAt": "2026-11-22T22:48:38.760Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_64930b3e6667de864b40",
       "sourceLastModified": "2026-11-28T17:14:30.468Z",
       "sourceId": "openai-news",
@@ -1519,7 +1549,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1556,7 +1586,7 @@
     },
     {
       "id": "cand_d485926ae9c8c4e1c379",
-      "sourceLastModified": "2026-11-28",
+      "sourceLastModified": "2026-11-30",
       "sourceId": "moda",
       "sourceName": "Taiwan MODA",
       "sourceKind": "government",
@@ -1610,17 +1640,17 @@
       "leaderMatch": true
     },
     {
-      "id": "cand_d265f2be6deaa00b6f6f",
+      "id": "cand_f9faecdb942b67782fe3",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9909779?from=edn_hottest_index",
-      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制",
-      "description": "",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "url": "https://money.udn.com/money/story/5599/9910008",
+      "title": "川普說黃仁勳將推2款新 AI 晶片 先進程度「將使 Blackwell 過時」 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國總統川普表示，輝達執行長黃仁勳即將推出兩款新的AI晶片，這將使得當前最先進AI晶片Blackwell晶片過時。",
+      "publishedAt": "2026-11-30T02:14:33.034Z",
+      "discoveredAt": "2026-11-30T02:14:33.034Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1640,17 +1670,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_b773fbc2e7281c5f17e3",
+      "id": "cand_c8058ddc0707807a767c",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9909779?from=edn_newest_index",
-      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制",
-      "description": "",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "url": "https://money.udn.com/money/story/5607/9910000?from=edn_maintab_index",
+      "title": "台股開盤飆升逾1,300點！台積電、聯發科領軍重返4萬大關 | 市場焦點 | 證券 | 經濟日報",
+      "description": "美股四大指數上周五在AI概念股領軍下全面收高，費半指數勁揚4.69%，台積電（2330）ADR同步上漲3.21%，激勵台股30日強勢開高，上漲595.99點、以39,904.07點開出。隨後在台積電領軍、五大權值股聯袂走揚，加上南亞（1303）、欣興（3037）、南亞科（2408）、智邦（2345）、台光電（2383）等電子股接力助攻，大盤漲勢持續擴大，頻頻漲逾1,300點，強勢重返4萬點大關。ETF方面，主動中信台灣收益（00406A）、元大台灣50正2（00631L）及群益臺灣加權正2（00685L）交投熱絡。",
+      "publishedAt": "2026-11-30T02:14:33.034Z",
+      "discoveredAt": "2026-11-30T02:14:33.034Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1670,47 +1700,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_21c59ffb9c3da02e4ca4",
+      "id": "cand_61966c77253b9e3d76b0",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9909755?from=edn_newest_index",
-      "title": "輝達 GTC DC 要來了 貨櫃式 AI 運算系統有望躍亮點 鴻海、東元成贏家",
-      "description": "",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_5ee34cd874949fb5c361",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/122381/9909497?from=edn_bloomberg_index_side",
-      "title": "AI 搶飯碗 陸青年成「失落一代」",
-      "description": "",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "url": "https://money.udn.com/money/story/5599/9909986?from=edn_maintab_index",
+      "title": "AI 股買盤回流帶動亞股！韓股漲3.5% 日股升近2% 這波反彈能走多遠？ | 國際焦點 | 國際 | 經濟日報",
+      "description": "AI股反彈力道增強，帶動亞股與美股指數期貨同步走高。韓股勁揚3.5%，市場關注南韓金融業是否將股市護盤基金規模擴大近一倍，至20兆韓元（約150億美元）。",
+      "publishedAt": "2026-11-30T02:14:33.034Z",
+      "discoveredAt": "2026-11-30T02:14:33.034Z",
       "topics": [
         "Taiwan business",
         "investment",

@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T02:15:04.222Z",
+  "updatedAt": "2026-11-30T11:49:26.465Z",
   "candidates": [
+    {
+      "id": "cand_a636b69187d9a62906f7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9911417",
+      "title": "彭博：聯發科擬貸款450億元 用於支持客製化 AI 晶片業務 | 產業熱點 | 產業 | 經濟日報",
+      "description": "彭博報導，聯發科（2454）正在與銀行洽談一宗約450億台幣（14億美元）的聯貸案，有此資金需求，是因公司加大力道拓展供資料中心使用的客製化人工智慧（AI）晶片業務。",
+      "publishedAt": "2026-11-30T11:49:13.223Z",
+      "discoveredAt": "2026-11-30T11:49:13.223Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_4c9307e5740e56473771",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9911417?from=edn_maintab_index",
+      "title": "彭博：聯發科擬貸款450億元 用於支持客製化 AI 晶片業務 | 產業熱點 | 產業 | 經濟日報",
+      "description": "彭博報導，聯發科（2454）正在與銀行洽談一宗約450億台幣（14億美元）的聯貸案，有此資金需求，是因公司加大力道拓展供資料中心使用的客製化人工智慧（AI）晶片業務。",
+      "publishedAt": "2026-11-30T11:49:13.223Z",
+      "discoveredAt": "2026-11-30T11:49:13.223Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_4fe10a83738454bf7546",
       "sourceLastModified": null,
@@ -653,93 +713,6 @@
       "description": "SpaceX執行長馬斯克警告，明年人工智慧（AI）公司的現金短缺情況將會很誇張，資金缺口恐怕高達數千億美元，因為AI業者必須等候創造營收的資料中心建設完成並且上線運行，而現在資料中心的建設已被延誤。",
       "publishedAt": "2026-11-23T13:26:00.332Z",
       "discoveredAt": "2026-11-23T13:26:00.332Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ab416e4c21edd0700ca8",
-      "sourceLastModified": "2026-11-23T08:02:05.872Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
-      "title": "Scaling Kubernetes to 7,500 nodes",
-      "description": "We’ve scaled Kubernetes clusters to 7,500 nodes, producing a scalable infrastructure for large models like GPT-3, CLIP, and DALL·E, but also for rapid small-scale iterative research such as Scaling Laws for Neural Language Models.",
-      "publishedAt": "2026-11-23T08:02:05.872Z",
-      "discoveredAt": "2026-11-23T13:26:00.332Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1ca0f3e77055eb6b4a9f",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9895865",
-      "title": "台股強震逾千點記憶體卻逆勢反攻！創見、群聯觸漲停 法人揭布局時機 | 市場焦點 | 證券 | 經濟日報",
-      "description": "台股23日開盤一度重挫近600點，隨後陷入劇烈震盪，記憶體族群卻率先出現反彈！南亞科（2408）、華邦電（2344）盤中翻紅，群聯（8299）、創見（2451）等更強攻漲停。儘管法人仍看好DRAM明年供需，但NAND報價轉弱、AI投資疑慮及融資賣壓未除，記憶體行情能否止跌，仍待觀察。",
-      "publishedAt": "2026-11-23T03:23:23.086Z",
-      "discoveredAt": "2026-11-23T03:23:23.086Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_dde36807bcfba8467582",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9895865?from=edn_maintab_index",
-      "title": "台股強震逾千點記憶體卻逆勢反攻！創見、群聯觸漲停 法人揭布局時機 | 市場焦點 | 證券 | 經濟日報",
-      "description": "台股23日開盤一度重挫近600點，隨後陷入劇烈震盪，記憶體族群卻率先出現反彈！南亞科（2408）、華邦電（2344）盤中翻紅，群聯（8299）、創見（2451）等更強攻漲停。儘管法人仍看好DRAM明年供需，但NAND報價轉弱、AI投資疑慮及融資賣壓未除，記憶體行情能否止跌，仍待觀察。",
-      "publishedAt": "2026-11-23T03:23:23.086Z",
-      "discoveredAt": "2026-11-23T03:23:23.086Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1640,17 +1613,17 @@
       "leaderMatch": true
     },
     {
-      "id": "cand_f9faecdb942b67782fe3",
+      "id": "cand_0ffd7f27fd4878b3de41",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9910008",
-      "title": "川普說黃仁勳將推2款新 AI 晶片 先進程度「將使 Blackwell 過時」 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國總統川普表示，輝達執行長黃仁勳即將推出兩款新的AI晶片，這將使得當前最先進AI晶片Blackwell晶片過時。",
-      "publishedAt": "2026-11-30T02:14:33.034Z",
-      "discoveredAt": "2026-11-30T02:14:33.034Z",
+      "url": "https://money.udn.com/money/story/5599/9911326",
+      "title": "美元指數在20個月高點盤旋 但12月緊箍咒就要落下... | 國際焦點 | 國際 | 經濟日報",
+      "description": "美元指數在11月的最後一天於近20個月高點附近盤旋，人工智慧（AI）驅動的股市反彈、以及市場預期美國聯準會（Fed）將升息，都是帶動美元上升的因素。追蹤一籃子六種主要貨幣兌美元走勢的美元指數，30日一度上漲0.23%，至104.26；如果漲勢維持到收盤，11月單月漲幅可望達到2.26%，是月線連續第三個月收紅。",
+      "publishedAt": "2026-11-30T11:49:13.223Z",
+      "discoveredAt": "2026-11-30T11:49:13.223Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1670,17 +1643,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_c8058ddc0707807a767c",
+      "id": "cand_76e578d74be9e5f53e52",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9910000?from=edn_maintab_index",
-      "title": "台股開盤飆升逾1,300點！台積電、聯發科領軍重返4萬大關 | 市場焦點 | 證券 | 經濟日報",
-      "description": "美股四大指數上周五在AI概念股領軍下全面收高，費半指數勁揚4.69%，台積電（2330）ADR同步上漲3.21%，激勵台股30日強勢開高，上漲595.99點、以39,904.07點開出。隨後在台積電領軍、五大權值股聯袂走揚，加上南亞（1303）、欣興（3037）、南亞科（2408）、智邦（2345）、台光電（2383）等電子股接力助攻，大盤漲勢持續擴大，頻頻漲逾1,300點，強勢重返4萬點大關。ETF方面，主動中信台灣收益（00406A）、元大台灣50正2（00631L）及群益臺灣加權正2（00685L）交投熱絡。",
-      "publishedAt": "2026-11-30T02:14:33.034Z",
-      "discoveredAt": "2026-11-30T02:14:33.034Z",
+      "url": "https://money.udn.com/money/story/5612/9911356?from=edn_maintab_index",
+      "title": "電信龍頭受 AI 駭客攻擊 中華電：部分資料疑似遭未授權存取 但未外洩 | 產業熱點 | 產業 | 經濟日報",
+      "description": "AI時代降低AI駭客門檻，銀行、電商也陸續傳出遭受AI駭客攻擊的狀況，電信龍頭中華電信（2412）也受到AI駭客攻擊，30日公告，部分資料疑似遭未授權存取，目前尚無具體事證顯示相關個人資料已遭外洩不當利用，更強調本事件未涉及客戶帳號密碼、信用卡號或其他付款資訊。",
+      "publishedAt": "2026-11-30T11:49:13.223Z",
+      "discoveredAt": "2026-11-30T11:49:13.223Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1700,23 +1673,52 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_61966c77253b9e3d76b0",
+      "id": "cand_2bcbdcebf84a8fcb368b",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9909986?from=edn_maintab_index",
-      "title": "AI 股買盤回流帶動亞股！韓股漲3.5% 日股升近2% 這波反彈能走多遠？ | 國際焦點 | 國際 | 經濟日報",
-      "description": "AI股反彈力道增強，帶動亞股與美股指數期貨同步走高。韓股勁揚3.5%，市場關注南韓金融業是否將股市護盤基金規模擴大近一倍，至20兆韓元（約150億美元）。",
-      "publishedAt": "2026-11-30T02:14:33.034Z",
-      "discoveredAt": "2026-11-30T02:14:33.034Z",
+      "url": "https://money.udn.com/money/story/5599/9910008?from=edn_hottest_index",
+      "title": "川普說黃仁勳將推2款新 AI 晶片 先進程度「將使 Blackwell 過時」",
+      "description": "",
+      "publishedAt": "2026-11-30T11:49:13.223Z",
+      "discoveredAt": "2026-11-30T11:49:13.223Z",
       "topics": [
         "Taiwan business",
         "investment",
         "semiconductor",
         "AI",
         "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9954f07673d1ec76ca7a",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/focus/indep/1008167",
+      "title": "AI 幾秒就能給出答案，孩子該學什麼？ 弋果美語魏玉萍：說得出「為什麼」，才是帶得走的能力",
+      "description": "",
+      "publishedAt": "2026-11-30T11:49:13.223Z",
+      "discoveredAt": "2026-11-30T11:49:13.223Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
       ],
       "countries": [
         "Taiwan"

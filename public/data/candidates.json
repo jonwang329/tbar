@@ -1,7 +1,64 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30T11:49:26.465Z",
+  "updatedAt": "2026-12-01T00:44:25.806Z",
   "candidates": [
+    {
+      "id": "cand_c994b9920c36860a920d",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9912005?from=edn_maintab_index",
+      "title": "輝達大規模布局以色列 AI 設施 計劃配置逾20萬顆 GPU | 美股動態 | 國際 | 經濟日報",
+      "description": "人工智慧（AI）晶片大廠輝達今天表示，公司正與相關合作夥伴在以色列大規模興建AI基礎設施，這些AI設施將配置超過20萬顆...",
+      "publishedAt": "2026-12-01T00:44:07.987Z",
+      "discoveredAt": "2026-12-01T00:44:07.987Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_814030b3db9c170542c1",
+      "sourceLastModified": null,
+      "sourceId": "nvidia-news",
+      "sourceName": "NVIDIA Newsroom",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "description": "NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI.",
+      "publishedAt": "Mon, 30 Nov 2026 17:00:00 GMT",
+      "discoveredAt": "2026-12-01T00:44:07.987Z",
+      "topics": [
+        "GPU",
+        "AI infrastructure",
+        "networking",
+        "data center"
+      ],
+      "countries": [],
+      "freshnessScore": 82,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
     {
       "id": "cand_a636b69187d9a62906f7",
       "sourceLastModified": null,
@@ -702,17 +759,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_1cf16abe315ff95b6914",
+      "id": "cand_12aa342f41f9a4f8798b",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9896836",
-      "title": "馬斯克：資料中心建設延誤 將令 AI 公司明年資金嚴重短缺 | 美股動態 | 國際 | 經濟日報",
-      "description": "SpaceX執行長馬斯克警告，明年人工智慧（AI）公司的現金短缺情況將會很誇張，資金缺口恐怕高達數千億美元，因為AI業者必須等候創造營收的資料中心建設完成並且上線運行，而現在資料中心的建設已被延誤。",
-      "publishedAt": "2026-11-23T13:26:00.332Z",
-      "discoveredAt": "2026-11-23T13:26:00.332Z",
+      "url": "https://money.udn.com/money/story/5629/9911768?from=edn_course_index",
+      "title": "劉佩真 / 台經院產經資料庫總監、APIAA院士 陸 AI 大廠自研晶片的戰略抉擇",
+      "description": "",
+      "publishedAt": "2026-12-01T00:44:07.987Z",
+      "discoveredAt": "2026-12-01T00:44:07.987Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -727,7 +784,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1258,8 +1315,38 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_d12e8813a593c65ae1f6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9912122",
+      "title": "Anthropic 股價狂飆16% 密碼學有重大突破、與 OpenAI 齊呼控管 AI 發展 | 美股動態 | 國際 | 經濟日報",
+      "description": "AI業者Anthropic股價周一（30日）收盤狂飆近16%，是近期上市以來重新站回100美元大關，受諸多利多消息帶動，除了傳出在密碼學領域有重大突破外，Anthropic也宣布將下一代AI模型研發工作延後至少六周以提升防護，並與OpenAI再度呼籲立法者與業界設法限制先進AI的發展，被外界視為是主動強化安全與監管護城河。",
+      "publishedAt": "2026-12-01T00:44:07.987Z",
+      "discoveredAt": "2026-12-01T00:44:07.987Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_64930b3e6667de864b40",
-      "sourceLastModified": "2026-11-28T17:14:30.468Z",
+      "sourceLastModified": "2026-11-30T21:33:31.893Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1267,7 +1354,7 @@
       "url": "https://openai.com/index/combatting-adversarial-distillation",
       "title": "Combatting adversarial distillation",
       "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "publishedAt": "2026-11-28T17:14:30.468Z",
+      "publishedAt": "2026-11-30T21:33:31.893Z",
       "discoveredAt": "2026-11-20T21:00:55.199Z",
       "topics": [
         "AI",
@@ -1276,7 +1363,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 90,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1586,44 +1673,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_4633807f8d54d14bbe54",
-      "sourceLastModified": null,
-      "sourceId": "nvidia-news",
-      "sourceName": "NVIDIA Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-      "description": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board.",
-      "publishedAt": "Mon, 23 Nov 2026 13:55:00 GMT",
-      "discoveredAt": "2026-11-24T01:07:44.537Z",
-      "topics": [
-        "GPU",
-        "AI infrastructure",
-        "networking",
-        "data center"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": true
-    },
-    {
-      "id": "cand_0ffd7f27fd4878b3de41",
+      "id": "cand_2d84771899dbe22853df",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9911326",
-      "title": "美元指數在20個月高點盤旋 但12月緊箍咒就要落下... | 國際焦點 | 國際 | 經濟日報",
-      "description": "美元指數在11月的最後一天於近20個月高點附近盤旋，人工智慧（AI）驅動的股市反彈、以及市場預期美國聯準會（Fed）將升息，都是帶動美元上升的因素。追蹤一籃子六種主要貨幣兌美元走勢的美元指數，30日一度上漲0.23%，至104.26；如果漲勢維持到收盤，11月單月漲幅可望達到2.26%，是月線連續第三個月收紅。",
-      "publishedAt": "2026-11-30T11:49:13.223Z",
-      "discoveredAt": "2026-11-30T11:49:13.223Z",
+      "url": "https://money.udn.com/money/story/5599/9912084",
+      "title": "輝達晶片受限！中國 AI 往哪走？分析師點名機器人、製造與物流 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國收緊AI晶片管制，可能對中國大陸科技業發展重心造成什麼樣的影響？財經網站CNBC報導，分析師預期，中國將更重視提高算力效率，以及機器人、製造與物流等實際應用，減少一味追求更大模型、更多算力的做法。",
+      "publishedAt": "2026-12-01T00:44:07.987Z",
+      "discoveredAt": "2026-12-01T00:44:07.987Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1643,82 +1703,23 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_76e578d74be9e5f53e52",
+      "id": "cand_15da08a385d8449c97d3",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9911356?from=edn_maintab_index",
-      "title": "電信龍頭受 AI 駭客攻擊 中華電：部分資料疑似遭未授權存取 但未外洩 | 產業熱點 | 產業 | 經濟日報",
-      "description": "AI時代降低AI駭客門檻，銀行、電商也陸續傳出遭受AI駭客攻擊的狀況，電信龍頭中華電信（2412）也受到AI駭客攻擊，30日公告，部分資料疑似遭未授權存取，目前尚無具體事證顯示相關個人資料已遭外洩不當利用，更強調本事件未涉及客戶帳號密碼、信用卡號或其他付款資訊。",
-      "publishedAt": "2026-11-30T11:49:13.223Z",
-      "discoveredAt": "2026-11-30T11:49:13.223Z",
+      "url": "https://money.udn.com/money/story/5599/9912084?from=edn_maintab_index",
+      "title": "輝達晶片受限！中國 AI 往哪走？分析師點名機器人、製造與物流 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國收緊AI晶片管制，可能對中國大陸科技業發展重心造成什麼樣的影響？財經網站CNBC報導，分析師預期，中國將更重視提高算力效率，以及機器人、製造與物流等實際應用，減少一味追求更大模型、更多算力的做法。",
+      "publishedAt": "2026-12-01T00:44:07.987Z",
+      "discoveredAt": "2026-12-01T00:44:07.987Z",
       "topics": [
         "Taiwan business",
         "investment",
         "semiconductor",
         "AI",
         "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_2bcbdcebf84a8fcb368b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9910008?from=edn_hottest_index",
-      "title": "川普說黃仁勳將推2款新 AI 晶片 先進程度「將使 Blackwell 過時」",
-      "description": "",
-      "publishedAt": "2026-11-30T11:49:13.223Z",
-      "discoveredAt": "2026-11-30T11:49:13.223Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9954f07673d1ec76ca7a",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/focus/indep/1008167",
-      "title": "AI 幾秒就能給出答案，孩子該學什麼？ 弋果美語魏玉萍：說得出「為什麼」，才是帶得走的能力",
-      "description": "",
-      "publishedAt": "2026-11-30T11:49:13.223Z",
-      "discoveredAt": "2026-11-30T11:49:13.223Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
       ],
       "countries": [
         "Taiwan"

@@ -1,7 +1,94 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-04T17:53:00.602Z",
+  "updatedAt": "2026-12-05T00:29:24.203Z",
   "candidates": [
+    {
+      "id": "cand_2cd2ed982d66f43430eb",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9921403",
+      "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求 | 產業熱點 | 產業 | 經濟日報",
+      "description": "台積電（2330）於美國時間4日舉行亞利桑那州鳳凰城Fab21 P5動土典禮，董事長魏哲家在演講致詞中表示，現在產能仍供不應求，加上美國客戶需求，台積電鳳凰城廠區已經是全美國最大的投資計劃，預計累計投資金額將上看2,650億美元，後續將持續擴充產能，滿足AI時代能需求。",
+      "publishedAt": "2026-12-05T00:29:09.256Z",
+      "discoveredAt": "2026-12-05T00:29:09.256Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_39846cd8df67c583d35b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9921403?from=edn_maintab_index",
+      "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求 | 產業熱點 | 產業 | 經濟日報",
+      "description": "台積電（2330）於美國時間4日舉行亞利桑那州鳳凰城Fab21 P5動土典禮，董事長魏哲家在演講致詞中表示，現在產能仍供不應求，加上美國客戶需求，台積電鳳凰城廠區已經是全美國最大的投資計劃，預計累計投資金額將上看2,650億美元，後續將持續擴充產能，滿足AI時代能需求。",
+      "publishedAt": "2026-12-05T00:29:09.256Z",
+      "discoveredAt": "2026-12-05T00:29:09.256Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_13e8d186b3c1febbed22",
+      "sourceLastModified": "2026-12-04T21:22:50.177Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-04T21:22:50.177Z",
+      "discoveredAt": "2026-12-01T16:41:38.063Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
     {
       "id": "cand_bb6b866e822728ebe8f6",
       "sourceLastModified": null,
@@ -108,7 +195,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -135,7 +222,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -166,33 +253,6 @@
       "importanceScore": 82,
       "confidenceScore": 72,
       "leaderMatch": true
-    },
-    {
-      "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-03T16:20:31.998Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-03T16:20:31.998Z",
-      "discoveredAt": "2026-12-01T16:41:38.063Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
     },
     {
       "id": "cand_0215f891b3c3cebe1765",
@@ -822,6 +882,63 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_fc9e00b0690415f1b54f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9921306?from=edn_maintab_index",
+      "title": "OpenAI 營收成長停滯 打擊市場信心 AI 鏈又引爆賣壓 | 美股動態 | 國際 | 經濟日報",
+      "description": "華爾街日報引述知情人士報導，OpenAI截至11月底的年化營收約500億美元，與兩個月前大致持平，比內部對第4季的預期低近20%，引發AI獲利疑慮，影響可能波及整個AI供應鏈，引發全球AI類股全面重挫。",
+      "publishedAt": "2026-12-05T00:29:09.256Z",
+      "discoveredAt": "2026-12-05T00:29:09.256Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_d824066f975ae1918208",
+      "sourceLastModified": "2026-12-04T21:20:17.994Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/detecting-wildfires-early",
+      "title": "Using ChatGPT to detect wildfires early",
+      "description": "How college freshman Ryan Honary used ChatGPT to turn a science project into SensoRy AI, a sensor network that detects wildfires early.",
+      "publishedAt": "2026-12-04T21:20:17.994Z",
+      "discoveredAt": "2026-09-14T19:19:43.848Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_76b943b9b2f0358cc627",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1351,6 +1468,33 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_9e1976e3ea3823c533c9",
+      "sourceLastModified": "2026-12-04T21:10:21.130Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/legora",
+      "title": "Legora is building the agentic operating system for legal work",
+      "description": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
+      "publishedAt": "2026-12-04T21:10:21.130Z",
+      "discoveredAt": "2026-10-30T05:38:20.794Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_d2b1b9b170c83fc55700",
       "sourceLastModified": "2026-12-04T05:31:24.392Z",
       "sourceId": "openai-news",
@@ -1566,150 +1710,6 @@
       "taiwanScore": 35,
       "businessScore": 60,
       "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_5ced0454ce6ffb4f74cf",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9920860?from=edn_maintab_index",
-      "title": "周末鬼故事多一則！AI 開發商開始發現自己租太多算力 想轉售他人 2026-12-04 18:12",
-      "description": "",
-      "publishedAt": "2026-12-04T17:52:44.132Z",
-      "discoveredAt": "2026-12-04T17:52:44.132Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_73fa7537f3305593f078",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9918722?from=edn_hottest_index",
-      "title": "AI 破解加密擔憂蔓延 比特幣「天崩開局」暴跌至兩年低 金價轉機來了",
-      "description": "",
-      "publishedAt": "2026-12-04T09:00:07.010Z",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_fcf9bd64b12062108ae8",
-      "sourceLastModified": "2026-12-04T05:31:23.459Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/cred-swamy-seetharaman",
-      "title": "How CRED is tapping AI to deliver premium customer experiences",
-      "description": "CRED is improving premium customer experiences in India with OpenAI, using GPT-powered tools to boost support accuracy, cut response times, and raise customer satisfaction.",
-      "publishedAt": "2026-12-04T05:31:23.459Z",
-      "discoveredAt": "2026-09-10T22:30:47.916Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_d68a71889330b6d73331",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9918991?from=edn_maintab_index",
-      "title": "美股早盤／加密安全性疑慮拖累大盤 資安股噴漲 台積電ADR漲近1% | 美股動態 | 國際 | 經濟日報",
-      "description": "美股三大指數3日早盤下跌，主因受到輝達下跌拖累，以及人工智慧（AI）可能威脅現有的數位基礎建設，也引發擔憂。",
-      "publishedAt": "2026-12-03T16:37:02.562Z",
-      "discoveredAt": "2026-12-03T16:37:02.562Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_626ca9b2a6ec8ab24e5c",
-      "sourceLastModified": null,
-      "sourceId": "nvidia-news",
-      "sourceName": "NVIDIA Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "description": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
-      "publishedAt": "Thu, 03 Dec 2026 16:00:33 GMT",
-      "discoveredAt": "2026-12-03T16:37:02.562Z",
-      "topics": [
-        "GPU",
-        "AI infrastructure",
-        "networking",
-        "data center"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
       "confidenceScore": 95,
       "leaderMatch": false
     }

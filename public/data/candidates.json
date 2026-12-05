@@ -1,10 +1,10 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-05T17:21:47.090Z",
+  "updatedAt": "2026-12-05T23:21:43.955Z",
   "candidates": [
     {
       "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-05T11:42:05.826Z",
+      "sourceLastModified": "2026-12-05T19:36:51.583Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -12,7 +12,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-05T11:42:05.826Z",
+      "publishedAt": "2026-12-05T19:36:51.583Z",
       "discoveredAt": "2026-12-01T16:41:38.063Z",
       "topics": [
         "AI",
@@ -411,7 +411,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -822,17 +822,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_9315bc16cd0a340b7f31",
+      "id": "cand_f1b69916120cf400856a",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9908310?from=edn_maintab_index",
-      "title": "美晶片股強彈 本周就業報告、黃仁勳作證與科技業財報考驗反彈能否延續 2026-11-29 02:05",
-      "description": "晶片股27日強彈，帶動美股收高，那斯達克綜合指數創下七個月來最大單周漲幅。但AI投資及利率疑慮未解，本周就業報告、黃仁勳國會作證，以及邁威爾（Marvell）和Salesforce財報，將考驗反彈能否延續。",
-      "publishedAt": "2026-11-28T22:48:34.474Z",
-      "discoveredAt": "2026-11-28T22:48:34.474Z",
+      "url": "https://money.udn.com/money/story/123398/9922555?from=edn_maintab_index",
+      "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國股市4日重挫，OpenAI營收成長不如預期，加上黃仁勳國會證詞未能化解疑慮、輝達延後申報季報，再度打擊AI股信心。本周聯準會（Fed）決策、博通財報及通膨數據接連公布，將考驗AI獲利能否支撐股價，以及市場能否承受進一步升息。",
+      "publishedAt": "2026-12-05T23:21:31.666Z",
+      "discoveredAt": "2026-12-05T23:21:31.666Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -843,26 +843,26 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
     {
-      "id": "cand_453f4c21f8962578e39f",
+      "id": "cand_75ba6c2987d90d89a86e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9908311?from=edn_maintab_index",
-      "title": "Google 擬向 SpaceX 租更多算力 馬斯克發文： GPU 平均租金上漲 2026-11-29 02:03",
-      "description": "",
-      "publishedAt": "2026-11-28T22:48:34.474Z",
-      "discoveredAt": "2026-11-28T22:48:34.474Z",
+      "url": "https://money.udn.com/money/story/5612/9922558?from=edn_maintab_index",
+      "title": "科技 CEO 三天王向台積要產能 凸顯 AI 訂單需求強勁 | 產業熱點 | 產業 | 經濟日報",
+      "description": "台積電4日舉行新廠動土典禮，超微執行長蘇姿丰、博通執行長陳福陽、高通執行長艾蒙等客戶上台致詞，直接開口向台積電董事長魏哲家「要產能」，顯示台積電先進製程、先進封裝產能相當搶手，AI帶來的訂單供不應求。",
+      "publishedAt": "2026-12-05T23:21:31.666Z",
+      "discoveredAt": "2026-12-05T23:21:31.666Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -873,11 +873,11 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -960,7 +960,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1438,36 +1438,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f7c17d6fdfaa23de6b66",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9908366?from=edn_maintab_index",
-      "title": "六都新局動起來 衝經濟拚科技 /「台北」蔣萬安 設 AI 、生技創新中心 2026-11-29 02:33",
-      "description": "首都市長之戰由爭取連任的市長蔣萬安勝出，開啟下一個四年執政，蔣萬安昨（28）日表示，台北有一個共同目標，繼續大步向前，只要對台北好，對手所提寶貴建議也會全力落實，未來將與新北市長當選人李四川合作，攜手向前，為市民創造更大福祉。",
-      "publishedAt": "2026-11-28T22:48:34.474Z",
-      "discoveredAt": "2026-11-28T22:48:34.474Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9e1976e3ea3823c533c9",
       "sourceLastModified": "2026-12-04T21:10:21.130Z",
       "sourceId": "openai-news",
@@ -1486,7 +1456,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1513,7 +1483,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1567,7 +1537,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1594,7 +1564,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1711,6 +1681,33 @@
       "businessScore": 60,
       "importanceScore": 82,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_269e8df599a6d7cfc01a",
+      "sourceLastModified": "2026-12-05T19:47:04.749Z",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "discoveredAt": "2026-12-05T17:21:35.795Z",
+      "topics": [
+        "AI",
+        "models",
+        "agents",
+        "enterprise"
+      ],
+      "countries": [],
+      "freshnessScore": 70,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

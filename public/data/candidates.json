@@ -1,7 +1,34 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-06T13:22:31.058Z",
+  "updatedAt": "2026-12-06T21:25:09.375Z",
   "candidates": [
+    {
+      "id": "cand_13e8d186b3c1febbed22",
+      "sourceLastModified": "2026-12-06T19:26:21.279Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-06T19:26:21.279Z",
+      "discoveredAt": "2026-12-01T16:41:38.063Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
     {
       "id": "cand_1a6a36ea15f5ad2154a8",
       "sourceLastModified": null,
@@ -30,33 +57,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-06T12:52:46.511Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-06T12:52:46.511Z",
-      "discoveredAt": "2026-12-01T16:41:38.063Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -762,47 +762,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_c08ce9911560a09acc29",
+      "id": "cand_3caa5bccfca4a2d3a97d",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9909779?from=edn_maintab_index",
-      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制 2026-11-30 00:19",
-      "description": "白宮國家經濟委員會（NEC）主任哈塞特（Kevin Hassett）29日在CNN節目上表示，若證實輝達（Nvidia）最先進的AI晶片流入中國，美國將加強高階半導體的出口管制，下一代先進晶片的銷售程序也會更為嚴格。",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_62455debc8d0aa07bfed",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9909640?from=edn_maintab_index",
-      "title": "AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆 | 產業熱點 | 產業 | 經濟日報",
-      "description": "台積電衝刺先進製程，迎接人工智慧（AI）多元應用需求商機。台灣、美國與日本廠區同步推動擴產，可望驅動未來五年營收獲利持續創高。業界推估，台積電最快2029年將挑戰年營收3,000億美元（約新台幣9.9兆元）大關。",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
+      "url": "https://money.udn.com/money/story/5612/9923826?from=edn_maintab_index",
+      "title": "蘋果攻光通訊有望帶動 CPO 快速崛起 鴻海將成大贏家 | 產業熱點 | 產業 | 經濟日報",
+      "description": "蘋果光通訊大進擊，近期公開招募相關人才，涵蓋矽光子、光學I／O及先進光學封裝等領域，要組建自有光通訊團隊。業界看好，蘋果加入後，可望帶動共同封裝光學（CPO）快速崛起，鴻海是蘋果AI伺服器供應商，也是輝達CPO交換器組裝廠，成為大贏家。",
+      "publishedAt": "2026-12-06T21:24:37.749Z",
+      "discoveredAt": "2026-12-06T21:24:37.749Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -817,7 +787,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -990,7 +960,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1408,66 +1378,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f900ea18a3418649ccba",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9909663?from=edn_maintab_index",
-      "title": "GTC DC 來了！輝達壓軸盛會定錨 AI 市況 傳推貨櫃式運算系統 鴻海進補 2026-11-30 02:53",
-      "description": "輝達2026年底壓軸盛會GTC DC將於美東時間11月30日至12月3日於華盛頓舉行，聚焦AI基礎建設創新、算力需求成長、AI代理與加速運算、製造業擴張等議題。業界傳出，輝達將力推貨櫃式AI運算系統DSX POD（Compute Container），主要協力廠鴻海正積極量產，全力搶市。",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_65214ea042f5f78f9e54",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/11162/9909645?from=edn_maintab_index",
-      "title": "輝達年底盛會 GTC DC 本周登場 破天荒聚焦資安議題 | 科技產業 | 產業 | 經濟日報",
-      "description": "輝達2026年底壓軸盛會GTC DC本周登場，首度將AI時代的資安議題列入大會議程，凸顯AI資安發展重要性，零壹、精誠、華經、驊宏資、中華資安等台系資安廠後市可期。",
-      "publishedAt": "2026-11-29T20:45:03.633Z",
-      "discoveredAt": "2026-11-29T20:45:03.633Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9e1976e3ea3823c533c9",
       "sourceLastModified": "2026-12-04T21:10:21.130Z",
       "sourceId": "openai-news",
@@ -1486,7 +1396,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1513,7 +1423,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1710,6 +1620,96 @@
       "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_d9700e85ede9f3ae692f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9923880?from=edn_maintab_index",
+      "title": "防範駭客攻擊！AI 巨頭加速布局「後量子密碼學」 | 美股動態 | 國際 | 經濟日報",
+      "description": "人工智慧（AI）巨頭Anthropic與OpenAI於5日罕見發布聯合聲明表示，「積極」加速升級安全系統，加快轉向「後量子密碼學」（Post-Quantum Cryptography, PQC）的加密技術新標準，遷移時程提前到明年上半年，以防範新技術對加密系統的威脅。",
+      "publishedAt": "2026-12-06T21:24:37.749Z",
+      "discoveredAt": "2026-12-06T21:24:37.749Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_3e4e0294b30706df6fda",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9924028?from=edn_newest_index",
+      "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+      "description": "",
+      "publishedAt": "2026-12-06T21:24:37.749Z",
+      "discoveredAt": "2026-12-06T21:24:37.749Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_c0931a424b4dfeb8e4ca",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9923251?from=edn_hottest_index",
+      "title": "輝達 AI 伺服器暫停出貨？華碩與仁寶回應了 2026-12-06 13:56",
+      "description": "外電報導指出，輝達（NVIDIA）要求華碩（2357）與仁寶（2324）暫停出貨搭載其先進晶片之AI伺服器。華碩與仁寶6日公告表示，並無外電報導所述之情事，伺服器業務營運正常。",
+      "publishedAt": "2026-12-06T13:22:20.887Z",
+      "discoveredAt": "2026-12-06T13:22:20.887Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 82,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     }

@@ -1,10 +1,10 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-05T23:21:43.955Z",
+  "updatedAt": "2026-12-06T04:07:17.318Z",
   "candidates": [
     {
       "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-05T19:36:51.583Z",
+      "sourceLastModified": "2026-12-06T02:15:05.069Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -12,7 +12,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-05T19:36:51.583Z",
+      "publishedAt": "2026-12-06T02:15:05.069Z",
       "discoveredAt": "2026-12-01T16:41:38.063Z",
       "topics": [
         "AI",
@@ -21,7 +21,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 95,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -225,7 +225,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -252,7 +252,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -384,7 +384,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -829,7 +829,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9922555?from=edn_maintab_index",
-      "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據 | 美股動態 | 國際 | 經濟日報",
+      "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據 2026-12-06 02:21",
       "description": "美國股市4日重挫，OpenAI營收成長不如預期，加上黃仁勳國會證詞未能化解疑慮、輝達延後申報季報，再度打擊AI股信心。本周聯準會（Fed）決策、博通財報及通膨數據接連公布，將考驗AI獲利能否支撐股價，以及市場能否承受進一步升息。",
       "publishedAt": "2026-12-05T23:21:31.666Z",
       "discoveredAt": "2026-12-05T23:21:31.666Z",
@@ -843,7 +843,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -859,7 +859,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9922558?from=edn_maintab_index",
-      "title": "科技 CEO 三天王向台積要產能 凸顯 AI 訂單需求強勁 | 產業熱點 | 產業 | 經濟日報",
+      "title": "科技 CEO 三天王向台積要產能 凸顯 AI 訂單需求強勁 2026-12-06 02:13",
       "description": "台積電4日舉行新廠動土典禮，超微執行長蘇姿丰、博通執行長陳福陽、高通執行長艾蒙等客戶上台致詞，直接開口向台積電董事長魏哲家「要產能」，顯示台積電先進製程、先進封裝產能相當搶手，AI帶來的訂單供不應求。",
       "publishedAt": "2026-12-05T23:21:31.666Z",
       "discoveredAt": "2026-12-05T23:21:31.666Z",
@@ -873,7 +873,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1702,7 +1702,7 @@
         "enterprise"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

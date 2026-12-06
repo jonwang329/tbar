@@ -1,10 +1,40 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-06T04:07:17.318Z",
+  "updatedAt": "2026-12-06T13:22:31.058Z",
   "candidates": [
     {
+      "id": "cand_1a6a36ea15f5ad2154a8",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9922997?from=edn_maintab_index",
+      "title": "美學者：黃仁勳作證始終避答這1題 美10年資安設防時間恐泡湯 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國智庫「外交關係協會」專家麥奎爾（Chris McGuire）5日撰文指出，輝達執行長黃仁勳本周兩度赴美國國會接受質詢，卻始終未能交代究竟有多少先進AI晶片流入中國大陸，使美國難以評估國家安全受到多大程度的損害。他警告，隨著AI技術已威脅現行網路加密系統，美國在AI領域領先中國多久，便有多少時間強化自身網路安全防護，而各界原本以為有10年時間可以完成的加密技術升級工程，如今恐須大幅加快腳步。",
+      "publishedAt": "2026-12-06T13:22:20.887Z",
+      "discoveredAt": "2026-12-06T13:22:20.887Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-06T02:15:05.069Z",
+      "sourceLastModified": "2026-12-06T12:52:46.511Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -12,7 +42,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-06T02:15:05.069Z",
+      "publishedAt": "2026-12-06T12:52:46.511Z",
       "discoveredAt": "2026-12-01T16:41:38.063Z",
       "topics": [
         "AI",
@@ -21,7 +51,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 100,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -198,7 +228,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -792,17 +822,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_23168f59bd8327ae9e9c",
+      "id": "cand_98066885e0a6f1d86571",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9909393",
-      "title": "台電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？ | 政經焦點 | 要聞 | 經濟日報",
-      "description": "今（2026）年以來中東戰爭影響，國際油氣價格飆漲，立法院在九合一選舉前通過台電711億元撥補，對台電財務猶如及時雨。經濟部將在12月再次召開電價費率審議會，台電表示，將在電價審議會上仍如實提報燃料成本；經濟部已表態支持民生電價凍漲；另據了解，針對半導體及AI資料中心電價調整也會擱置。",
-      "publishedAt": "2026-11-29T12:21:27.855Z",
-      "discoveredAt": "2026-11-29T12:21:27.855Z",
+      "url": "https://money.udn.com/money/story/5599/9922824?from=edn_maintab_index",
+      "title": "銀行交易受威脅！OpenAI、Anthropic 罕見聯手示警：AI 已找出加密弱點 | 國際焦點 | 國際 | 經濟日報",
+      "description": "路透報導，全球兩大AI巨頭OpenAI與Anthropic 5日罕見發布聯合聲明，證實在測試尚未公開的AI模型時，發現現行網路加密技術存在弱點，這些技術正廣泛用於保護銀行交易、私人通訊及政府機密資訊等。兩家公司強調，目前尚未對公眾構成立即威脅，但已著手加強安全防護，防止旗下AI模型被用來攻擊密碼系統，並呼籲各界加速採用新一代加密技術。",
+      "publishedAt": "2026-12-06T13:22:20.887Z",
+      "discoveredAt": "2026-12-06T13:22:20.887Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -817,7 +847,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -873,7 +903,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1107,7 +1137,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1510,7 +1540,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1681,33 +1711,6 @@
       "businessScore": 60,
       "importanceScore": 82,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_269e8df599a6d7cfc01a",
-      "sourceLastModified": "2026-12-05T19:47:04.749Z",
-      "sourceId": "anthropic-news",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "discoveredAt": "2026-12-05T17:21:35.795Z",
-      "topics": [
-        "AI",
-        "models",
-        "agents",
-        "enterprise"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

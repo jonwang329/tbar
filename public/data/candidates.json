@@ -1,7 +1,94 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-07T02:45:25.808Z",
+  "updatedAt": "2026-12-07T12:11:28.638Z",
   "candidates": [
+    {
+      "id": "cand_8738280e840938ab460b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9925160",
+      "title": "比特幣的反彈仍然脆弱 AI 擔憂揮之不去 | 國際焦點 | 國際 | 經濟日報",
+      "description": "【彭博】-- 在加密貨幣行業高層尋求安撫投資人，強調他們為應對AI和量子計算相關威脅做好準備之際，比特幣在周末止跌後，周一仍未站穩腳跟。",
+      "publishedAt": "2026-12-07T12:11:17.063Z",
+      "discoveredAt": "2026-12-07T12:11:17.063Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f33492d75cacd8897129",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9925580",
+      "title": "AI 成長動能減緩？ 林啟超：台股2027年仍有機會上看5.4萬點 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股7日重挫2,077.18點，從基本面來看已明顯超跌，國泰資產管理／國泰世華銀行首席經濟學家林啟超指出，全球AI資本支出今年成長見頂，明年仍高但動能減緩，加上AI資料中心建置延遲、輝達（NVIDIA）事件等變數，市場對2028年企業獲利的不確定性升高，因而壓抑股市評價；不過以台股10年平均本益比約16倍推估，明年指數區間仍可望落在4.8萬至5.4萬點，上市櫃獲利挑戰10兆元。",
+      "publishedAt": "2026-12-07T12:11:17.063Z",
+      "discoveredAt": "2026-12-07T12:11:17.063Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_13e8d186b3c1febbed22",
+      "sourceLastModified": "2026-12-07T08:34:17.883Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-07T08:34:17.883Z",
+      "discoveredAt": "2026-12-01T16:41:38.063Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
     {
       "id": "cand_394f8a4e4c86b6a2b171",
       "sourceLastModified": null,
@@ -90,33 +177,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-07T01:30:16.366Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-07T01:30:16.366Z",
-      "discoveredAt": "2026-12-01T16:41:38.063Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 95,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -759,66 +819,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_a636b69187d9a62906f7",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9911417",
-      "title": "彭博：聯發科擬貸款450億元 用於支持客製化 AI 晶片業務 | 產業熱點 | 產業 | 經濟日報",
-      "description": "彭博報導，聯發科（2454）正在與銀行洽談一宗約450億台幣（14億美元）的聯貸案，有此資金需求，是因公司加大力道拓展供資料中心使用的客製化人工智慧（AI）晶片業務。",
-      "publishedAt": "2026-11-30T11:49:13.223Z",
-      "discoveredAt": "2026-11-30T11:49:13.223Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_4c9307e5740e56473771",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9911417?from=edn_maintab_index",
-      "title": "彭博：聯發科擬貸款450億元 用於支持客製化 AI 晶片業務 | 產業熱點 | 產業 | 經濟日報",
-      "description": "彭博報導，聯發科（2454）正在與銀行洽談一宗約450億台幣（14億美元）的聯貸案，有此資金需求，是因公司加大力道拓展供資料中心使用的客製化人工智慧（AI）晶片業務。",
-      "publishedAt": "2026-11-30T11:49:13.223Z",
-      "discoveredAt": "2026-11-30T11:49:13.223Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
@@ -1654,17 +1654,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_0fb551fa6527773fe552",
+      "id": "cand_458712d1fbbdad86ba49",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9924186",
-      "title": "救黃仁勳的「祭品」？美商務部長盧特尼克遭逼宮 恐失權丟官 | 國際焦點 | 國際 | 經濟日報",
-      "description": "紐約時報報導，輝達執行長黃仁勳上周暫時結束國會作證後，調查矛頭逐漸指向美國商務部長盧特尼克。跨黨派議員6日公開質疑商務部執行晶片出口管制不力，要求盧特尼克解釋為何先進AI晶片仍大量流入中國大陸。共和黨議員不僅揚言收回盧特尼克的出口管制權限，更有人直接要求他下台，民主黨議員則考慮凍結商務部經費。",
-      "publishedAt": "2026-12-07T02:45:15.203Z",
-      "discoveredAt": "2026-12-07T02:45:15.203Z",
+      "url": "https://money.udn.com/money/story/5607/9925626?from=edn_newest_index",
+      "title": "今日最夯股／AI 技術進步推動資安需求 立端跟著水漲船高",
+      "description": "",
+      "publishedAt": "2026-12-07T12:11:17.063Z",
+      "discoveredAt": "2026-12-07T12:11:17.063Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1684,17 +1684,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_d9700e85ede9f3ae692f",
+      "id": "cand_0fb551fa6527773fe552",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9923880?from=edn_maintab_index",
-      "title": "防範駭客攻擊！AI 巨頭加速布局「後量子密碼學」 | 美股動態 | 國際 | 經濟日報",
-      "description": "人工智慧（AI）巨頭Anthropic與OpenAI於5日罕見發布聯合聲明表示，「積極」加速升級安全系統，加快轉向「後量子密碼學」（Post-Quantum Cryptography, PQC）的加密技術新標準，遷移時程提前到明年上半年，以防範新技術對加密系統的威脅。",
-      "publishedAt": "2026-12-06T21:24:37.749Z",
-      "discoveredAt": "2026-12-06T21:24:37.749Z",
+      "url": "https://money.udn.com/money/story/5599/9924186",
+      "title": "救黃仁勳的「祭品」？美商務部長盧特尼克遭逼宮 恐失權丟官 | 國際焦點 | 國際 | 經濟日報",
+      "description": "紐約時報報導，輝達執行長黃仁勳上周暫時結束國會作證後，調查矛頭逐漸指向美國商務部長盧特尼克。跨黨派議員6日公開質疑商務部執行晶片出口管制不力，要求盧特尼克解釋為何先進AI晶片仍大量流入中國大陸。共和黨議員不僅揚言收回盧特尼克的出口管制權限，更有人直接要求他下台，民主黨議員則考慮凍結商務部經費。",
+      "publishedAt": "2026-12-07T02:45:15.203Z",
+      "discoveredAt": "2026-12-07T02:45:15.203Z",
       "topics": [
         "Taiwan business",
         "investment",

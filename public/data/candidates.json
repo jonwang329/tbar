@@ -1,10 +1,100 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-06T21:25:09.375Z",
+  "updatedAt": "2026-12-07T02:45:25.808Z",
   "candidates": [
     {
+      "id": "cand_394f8a4e4c86b6a2b171",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9924300",
+      "title": "AI 疑慮甩不開 日韓股、美股期指翻黑 再迎 Fed 與輝達考驗 | 國際焦點 | 國際 | 經濟日報",
+      "description": "亞洲股市和美股期指周一早盤漲勢消退，投資人在上周五AI行情疑慮再起引發的賣壓後，仍難止穩。比特幣則在近日重挫後止跌。",
+      "publishedAt": "2026-12-07T02:45:15.203Z",
+      "discoveredAt": "2026-12-07T02:45:15.203Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_ec5a354ed4193ceab5e9",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9924300?from=edn_maintab_index",
+      "title": "AI 疑慮甩不開 日韓股、美股期指翻黑 再迎 Fed 與輝達考驗 | 國際焦點 | 國際 | 經濟日報",
+      "description": "亞洲股市和美股期指周一早盤漲勢消退，投資人在上周五AI行情疑慮再起引發的賣壓後，仍難止穩。比特幣則在近日重挫後止跌。",
+      "publishedAt": "2026-12-07T02:45:15.203Z",
+      "discoveredAt": "2026-12-07T02:45:15.203Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_265355baec5642ae1759",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9924263?from=edn_maintab_index",
+      "title": "台股暴跌逾2,000點摜破4萬點及年線！台積電重挫、力旺逆勢漲停 | 市場焦點 | 證券 | 經濟日報",
+      "description": "美股科技股上周五遭遇重挫，AI投資回報疑慮再起，費半指數暴跌6.40%，輝達、超微、博通跌幅均逾7%，台積電ADR同步重挫4.69%。台股7日開盤下跌506.79點，以40,456.67點開出，隨後賣壓持續湧現，台積電（2330）領軍五大權值股全面走弱，南亞（1303）、台光電（2383）、欣興（3037）、奇鋐（3017）、南亞科（2408）等電子指標股也同步下挫，拖累大盤跌點迅速擴大至逾2,000點，最低下探38,905.65點，不僅摜破4萬點整數關卡，也跌破年線支撐。千金股僅力旺（3529）逆勢攻上漲停；ETF方面，主動中信台灣收益（00406A）、元大台灣50反1（00632R）及元大台灣50正2（00631L）成交熱絡。",
+      "publishedAt": "2026-12-07T02:45:15.203Z",
+      "discoveredAt": "2026-12-07T02:45:15.203Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-06T19:26:21.279Z",
+      "sourceLastModified": "2026-12-07T01:30:16.366Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -12,7 +102,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-06T19:26:21.279Z",
+      "publishedAt": "2026-12-07T01:30:16.366Z",
       "discoveredAt": "2026-12-01T16:41:38.063Z",
       "topics": [
         "AI",
@@ -732,17 +822,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_4fe10a83738454bf7546",
+      "id": "cand_a4209f0260ba9ba69d6e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9909887?from=edn_maintab_index",
-      "title": "本周開盤前 五件國際事不可不知 | 美股動態 | 國際 | 經濟日報",
-      "description": "美股上周五（27日）收高，標普500和那斯達克綜合指數各漲1.6%和2.3%，費城半導體指數更強彈4.7%，不過AI投資及利率疑慮未解，本周有輝達執行長黃仁勳國會作證，以及邁威爾和Salesforce財報，將考驗反彈能否延續。",
-      "publishedAt": "2026-11-30T02:14:33.034Z",
-      "discoveredAt": "2026-11-30T02:14:33.034Z",
+      "url": "https://money.udn.com/money/story/11074/9924322",
+      "title": "34檔千金股唯一逆勢突圍！力旺跳空漲停 2027年成長動能曝光 | 櫃買動態 | 證券 | 經濟日報",
+      "description": "受美股科技股重挫、費半指數暴跌6.4%衝擊，台股7日賣壓全面湧現，集中市場指數盤中重挫2,057.81點，失守4萬點整數關卡及年線支撐，34檔千金股幾乎全面走弱。不過，矽智財（IP）大廠力旺（3529）卻逆勢突圍，開盤跳空漲停以2,850元開出，大漲255元，成為盤面唯一亮燈漲停的千金股。在AI概念股遭遇沉重賣壓之際，力旺的強勢表現，也讓市場重新聚焦AI運算架構升級背後的晶片安全商機。",
+      "publishedAt": "2026-12-07T02:45:15.203Z",
+      "discoveredAt": "2026-12-07T02:45:15.203Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -757,7 +847,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1318,66 +1408,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f5459c29c877e2d46558",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9909929",
-      "title": "亞馬遜要搶 AI 晶片生意 規模上看千億美元 台積電供貨成關鍵 | 美股動態 | 國際 | 經濟日報",
-      "description": "亞馬遜（Amazon）準備對外銷售自研AI晶片，挑戰輝達（NVIDIA）！彭博資訊報導，若將現有的晶片算力租賃業務換算成晶片銷售，並延續目前成長速度，到2027年底首次對外出貨時，可能相當於年營收1,000億美元的規模。但要把生意做大，亞馬遜仍得克服軟體難用、客戶集中等障礙。",
-      "publishedAt": "2026-11-30T02:14:33.034Z",
-      "discoveredAt": "2026-11-30T02:14:33.034Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_fa10963fbf224e109584",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9909640?from=edn_hottest_index",
-      "title": "AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆",
-      "description": "",
-      "publishedAt": "2026-11-30T02:14:33.034Z",
-      "discoveredAt": "2026-11-30T02:14:33.034Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9e1976e3ea3823c533c9",
       "sourceLastModified": "2026-12-04T21:10:21.130Z",
       "sourceId": "openai-news",
@@ -1624,6 +1654,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_0fb551fa6527773fe552",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9924186",
+      "title": "救黃仁勳的「祭品」？美商務部長盧特尼克遭逼宮 恐失權丟官 | 國際焦點 | 國際 | 經濟日報",
+      "description": "紐約時報報導，輝達執行長黃仁勳上周暫時結束國會作證後，調查矛頭逐漸指向美國商務部長盧特尼克。跨黨派議員6日公開質疑商務部執行晶片出口管制不力，要求盧特尼克解釋為何先進AI晶片仍大量流入中國大陸。共和黨議員不僅揚言收回盧特尼克的出口管制權限，更有人直接要求他下台，民主黨議員則考慮凍結商務部經費。",
+      "publishedAt": "2026-12-07T02:45:15.203Z",
+      "discoveredAt": "2026-12-07T02:45:15.203Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_d9700e85ede9f3ae692f",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1646,66 +1706,6 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_3e4e0294b30706df6fda",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9924028?from=edn_newest_index",
-      "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
-      "description": "",
-      "publishedAt": "2026-12-06T21:24:37.749Z",
-      "discoveredAt": "2026-12-06T21:24:37.749Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_c0931a424b4dfeb8e4ca",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9923251?from=edn_hottest_index",
-      "title": "輝達 AI 伺服器暫停出貨？華碩與仁寶回應了 2026-12-06 13:56",
-      "description": "外電報導指出，輝達（NVIDIA）要求華碩（2357）與仁寶（2324）暫停出貨搭載其先進晶片之AI伺服器。華碩與仁寶6日公告表示，並無外電報導所述之情事，伺服器業務營運正常。",
-      "publishedAt": "2026-12-06T13:22:20.887Z",
-      "discoveredAt": "2026-12-06T13:22:20.887Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,

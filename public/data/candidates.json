@@ -1,7 +1,94 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T00:03:15.145Z",
+  "updatedAt": "2026-12-09T11:06:28.829Z",
   "candidates": [
+    {
+      "id": "cand_83a052ddae734fe2a3b7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9930257",
+      "title": "記憶體晶片超級周期顯現裂痕 分析師預期價格一年內將觸頂 | 國際焦點 | 國際 | 經濟日報",
+      "description": "市場原本預期由人工智慧（AI）驅動的記憶體晶片超級周期將會持續至2030年之前，但隨著近來人工智慧（AI）基礎設施的興建與資料中心融資的疑慮加劇，投資人的信心已開始鬆動，分析師預測，記憶體晶片價格將會在一年內觸頂。",
+      "publishedAt": "2026-12-09T11:06:08.423Z",
+      "discoveredAt": "2026-12-09T11:06:08.423Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_6e11cd92be7cc79390fb",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9930257?from=edn_maintab_index",
+      "title": "記憶體晶片超級周期顯現裂痕 分析師預期價格一年內將觸頂 | 國際焦點 | 國際 | 經濟日報",
+      "description": "市場原本預期由人工智慧（AI）驅動的記憶體晶片超級周期將會持續至2030年之前，但隨著近來人工智慧（AI）基礎設施的興建與資料中心融資的疑慮加劇，投資人的信心已開始鬆動，分析師預測，記憶體晶片價格將會在一年內觸頂。",
+      "publishedAt": "2026-12-09T11:06:08.423Z",
+      "discoveredAt": "2026-12-09T11:06:08.423Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f529f1863a4f935d044b",
+      "sourceLastModified": "2026-12-09T09:43:29.904Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/polimill",
+      "title": "Polimill builds Japan&#x27;s next-generation public AI infrastructure",
+      "description": "Polimill uses OpenAI GPT models and Codex to help municipalities search and use administrative knowledge while accelerating development.",
+      "publishedAt": "2026-12-09T09:43:29.904Z",
+      "discoveredAt": "2026-08-31T23:25:58.196Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
     {
       "id": "cand_7882cc75c1475a78b7b3",
       "sourceLastModified": "2026-12-08T23:57:18.008Z",
@@ -48,7 +135,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -81,6 +168,35 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5801240cd4861e9c0eb2",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/business/blog/3023731",
+      "title": "特斯拉、SpaceX史上最大合併案告吹！3大破局原因一次看－商周頭條｜商周",
+      "description": "合併機率一度高達9成，最後還是破局。特斯拉要溢價，SpaceX嫌太貴，而在特斯拉，連馬斯克都作不了主。破局之後，特斯拉股價單日重挫逾10％，但真正的麻煩可能在SpaceX：AI資料中心的龐大支出，少了",
+      "publishedAt": "2026-12-08T10:41:52+08:00",
+      "discoveredAt": "2026-12-09T11:06:08.423Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 50,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
@@ -654,30 +770,59 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_b05116c56571d73004c7",
-      "sourceLastModified": null,
-      "sourceId": "nvidia-news",
-      "sourceName": "NVIDIA Newsroom",
+      "id": "cand_ca3389fa190e3cdecfa3",
+      "sourceLastModified": "2026-12-09T09:43:29.436Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
       "sourceKind": "primary",
       "sourcePriority": "P1",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-      "publishedAt": "Wed, 02 Dec 2026 01:19:00 GMT",
-      "discoveredAt": "2026-12-02T14:09:41.178Z",
+      "url": "https://openai.com/index/endava-frontiers",
+      "title": "How Endava is redesigning software delivery around AI agents",
+      "description": "Learn how Endava is using AI agents, ChatGPT Enterprise, and Codex to accelerate software delivery, automate workflows, and build an AI-native culture across the enterprise.",
+      "publishedAt": "2026-12-09T09:43:29.436Z",
+      "discoveredAt": "2026-08-14T00:02:00.209Z",
       "topics": [
-        "GPU",
-        "AI infrastructure",
-        "networking",
-        "data center"
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 10,
+      "freshnessScore": 95,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9232fc515d3a99747aac",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/business/indep/1008291",
+      "title": "告別單打獨鬥！經濟部中企署打造「AI賦能新生態」｜商周",
+      "description": "經濟部中企署攜手商研院推動「中小企業創新經濟開拓市場計畫」，串聯藥業、旅遊、生技、設計及食品五大產業群聚，透過AI應用、數據整合與跨域合作，協助中小企業突破經營瓶頸、創新商業模式，打造AI賦能新生態",
+      "publishedAt": "2026-12-09T09:30:00+08:00",
+      "discoveredAt": "2026-12-09T11:06:08.423Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 82,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
@@ -1547,7 +1692,7 @@
     },
     {
       "id": "cand_aa4884492a19a377606c",
-      "sourceLastModified": "2026-12-04T21:02:02.433Z",
+      "sourceLastModified": "2026-12-09T09:43:17.197Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1564,155 +1709,11 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
       "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_d2b1b9b170c83fc55700",
-      "sourceLastModified": "2026-12-04T05:31:24.392Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/safetykit",
-      "title": "SafetyKit scales risk agents with OpenAI’s most capable models",
-      "description": "Discover how SafetyKit leverages OpenAI GPT-5 to enhance content moderation, enforce compliance, and outpace legacy safety systems with greater accuracy .",
-      "publishedAt": "2026-12-04T05:31:24.392Z",
-      "discoveredAt": "2026-08-17T20:57:18.215Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_2eb64cfa0c802e4b6f23",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9928375?from=edn_maintab_index",
-      "title": "AI 通膨燒向車市 國產車明年恐全面漲價 Toyota 開第一槍 | 產業熱點 | 產業 | 經濟日報",
-      "description": "AI通膨燒向民生消費，國產車明年恐全面漲價，和泰車旗下Toyota評估明年第1季調漲國產車售價，熱門車款平均漲幅約2%，現代、NISSAN等品牌不排除跟進，國內車市恐爆發2023年以來最大一波漲價潮。",
-      "publishedAt": "2026-12-09T00:02:57.252Z",
-      "discoveredAt": "2026-12-09T00:02:57.252Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_4fca859bfa3bdb168d5d",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9928402?from=edn_maintab_index",
-      "title": "今年經濟高速成長 鴻海董座劉揚偉示警：AI 競爭...空前強勁 | 產業熱點 | 產業 | 經濟日報",
-      "description": "經濟部昨（8）日舉辦「經濟及產業發展諮詢會」。對於今年經濟高速成長，電電公會理事長、鴻海董事長劉揚偉表達「一則以喜，一則以憂」，未來台灣面臨的AI競爭也會是空前強勁。工總榮譽理事長許勝雄則表示，須因應傳產發展失衡議題。",
-      "publishedAt": "2026-12-09T00:02:57.252Z",
-      "discoveredAt": "2026-12-09T00:02:57.252Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_7d90250e413adb09ba0e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/122381/9927598?from=edn_VIP_index_side",
-      "title": "AI 熱潮何時轉彎？「礦坑裡的金絲雀」下周公布財報 市場緊盯預警訊號",
-      "description": "",
-      "publishedAt": "2026-12-09T00:02:57.252Z",
-      "discoveredAt": "2026-12-09T00:02:57.252Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_eb74c7a18a069a994bf7",
-      "sourceLastModified": "2026-12-08T23:57:04.462Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/uber",
-      "title": "Uber uses OpenAI to help people earn smarter and book faster",
-      "description": "Uber uses OpenAI to power AI assistants and voice features that help drivers earn smarter and riders book faster across a global real-time marketplace.",
-      "publishedAt": "2026-12-08T23:57:04.462Z",
-      "discoveredAt": "2026-09-21T22:18:04.544Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
       "confidenceScore": 95,
       "leaderMatch": false
     }

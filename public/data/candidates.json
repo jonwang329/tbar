@@ -1,10 +1,181 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-10T15:57:05.999Z",
+  "updatedAt": "2026-12-11T07:58:35.613Z",
   "candidates": [
     {
+      "id": "cand_1e7a56e127e6ac219e77",
+      "sourceId": "wechat-curated",
+      "sourceName": "WeChat Curated Intelligence",
+      "sourceKind": "curated",
+      "sourcePriority": "P1",
+      "url": "https://weixin.qq.com/sph/AIhUoYRH12",
+      "title": "WeChat video: Jensen Huang on AI compute financing and the $500B infrastructure buildout",
+      "description": "Curated video shared for TBAR review. Topic: NVIDIA/Jensen Huang, AI factories as investable infrastructure, more than $500B of third-party capital, depreciation/economic-life assumptions, and compute revenue economics. Verify financial claims against NVIDIA and other primary sources before publishing conclusions.",
+      "publishedAt": "2026-12-11T07:58:35.613Z",
+      "discoveredAt": "2026-12-11T07:58:35.613Z",
+      "topics": [
+        "AI leader clips",
+        "Chinese summaries"
+      ],
+      "countries": [],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 72,
+      "leaderMatch": true
+    },
+    {
+      "id": "cand_48fc57193c5d5951597d",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9934564",
+      "title": "外資大賣501億元！三大法人聯手賣超707億元 台股重挫2,065點、137檔跌停 | 市場焦點 | 證券 | 經濟日報",
+      "description": "美國AI資料中心建設接連遭遇政策、電力與資金阻力，市場對AI投資熱潮疑慮升高，台股11日賣壓全面引爆，集中市場指數終場大跌2,065.73點，收36,814.39點，跌幅達5.31%，成交值縮減至5,762億元。盤面集中市場與櫃買市場合計僅150家上漲，下跌家數高達1,840家，另有137檔跌停、僅11檔漲停，市場賣壓從大型電子股一路擴散至中小型股。三大法人聯手賣超707.9億元。",
+      "publishedAt": "2026-12-11T07:58:12.221Z",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_4ff911c010c12ad62d6e",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9934564?from=edn_maintab_index",
+      "title": "外資大賣501億元！三大法人聯手賣超707億元 台股重挫2,065點、137檔跌停 | 市場焦點 | 證券 | 經濟日報",
+      "description": "美國AI資料中心建設接連遭遇政策、電力與資金阻力，市場對AI投資熱潮疑慮升高，台股11日賣壓全面引爆，集中市場指數終場大跌2,065.73點，收36,814.39點，跌幅達5.31%，成交值縮減至5,762億元。盤面集中市場與櫃買市場合計僅150家上漲，下跌家數高達1,840家，另有137檔跌停、僅11檔漲停，市場賣壓從大型電子股一路擴散至中小型股。三大法人聯手賣超707.9億元。",
+      "publishedAt": "2026-12-11T07:58:12.221Z",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5475866d719f3b6258e2",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9934242?from=edn_maintab_index",
+      "title": "AI 泡沫化？林憲銘：全世界沒有國際大企業不用 AI 緯創在台投資將比美國多 2026-12-11 13:19",
+      "description": "",
+      "publishedAt": "2026-12-11T07:58:12.221Z",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_196b0fc0a316c891a696",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9934231?from=edn_maintab_index",
+      "title": "星展預測台灣明年 GDP 規模逼近1.2兆美元 AI 投資若退燒恐少4個百分點 2026-12-11 13:15",
+      "description": "",
+      "publishedAt": "2026-12-11T07:58:12.221Z",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_1faee4bc857789c660dc",
+      "sourceLastModified": "2026-12-10T20:37:06.679Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
+      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
+      "description": "OpenAI is expanding support for journalism with tools, training, and partnerships for students, educators, journalists, and news organizations.",
+      "publishedAt": "2026-12-10T20:37:06.679Z",
+      "discoveredAt": "2026-09-09T22:52:01.880Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 82,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_38d6f1fa61e53d7b5cff",
-      "sourceLastModified": "2026-12-10T13:26:15.812Z",
+      "sourceLastModified": "2026-12-10T20:35:34.884Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -21,7 +192,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -61,7 +232,7 @@
     },
     {
       "id": "cand_db1bc2dc096bdd7f7745",
-      "sourceLastModified": "2026-12-09T20:23:59.324Z",
+      "sourceLastModified": "2026-12-10T20:35:34.527Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -78,7 +249,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -107,7 +278,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -277,7 +448,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -312,33 +483,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1faee4bc857789c660dc",
-      "sourceLastModified": "2026-12-10T13:26:02.843Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/supporting-journalism-from-classrooms-to-newsrooms",
-      "title": "OpenAI expands initiatives to support journalism from classrooms to newsrooms",
-      "description": "OpenAI is expanding support for journalism with tools, training, and partnerships for students, educators, journalists, and news organizations.",
-      "publishedAt": "2026-12-08T02:05:06.510Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -699,113 +843,8 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_85b70c896c004fa80207",
-      "sourceLastModified": "2026-12-04T05:31:43.479Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/cisco-cyber",
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "description": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-      "publishedAt": "2026-12-04T05:31:43.479Z",
-      "discoveredAt": "2026-11-04T04:08:30.843Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_78c4f54a7bbb1963a990",
-      "sourceLastModified": null,
-      "sourceId": "nvidia-news",
-      "sourceName": "NVIDIA Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "description": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-      "publishedAt": "Thu, 03 Dec 2026 23:53:06 GMT",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "GPU",
-        "AI infrastructure",
-        "networking",
-        "data center"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e4f842b116aa377d9977",
-      "sourceLastModified": null,
-      "sourceId": "nvidia-news",
-      "sourceName": "NVIDIA Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "description": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
-      "publishedAt": "Thu, 03 Dec 2026 23:41:53 GMT",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "GPU",
-        "AI infrastructure",
-        "networking",
-        "data center"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1e7a56e127e6ac219e77",
-      "sourceId": "wechat-curated",
-      "sourceName": "WeChat Curated Intelligence",
-      "sourceKind": "curated",
-      "sourcePriority": "P1",
-      "url": "https://weixin.qq.com/sph/AIhUoYRH12",
-      "title": "WeChat video: Jensen Huang on AI compute financing and the $500B infrastructure buildout",
-      "description": "Curated video shared for TBAR review. Topic: NVIDIA/Jensen Huang, AI factories as investable infrastructure, more than $500B of third-party capital, depreciation/economic-life assumptions, and compute revenue economics. Verify financial claims against NVIDIA and other primary sources before publishing conclusions.",
-      "publishedAt": "2026-12-03T16:37:22.939Z",
-      "discoveredAt": "2026-12-03T16:37:22.939Z",
-      "topics": [
-        "AI leader clips",
-        "Chinese summaries"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 88,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 72,
-      "leaderMatch": true
-    },
-    {
       "id": "cand_6841ccd456ad6623b799",
-      "sourceLastModified": "2026-12-10T13:26:13.275Z",
+      "sourceLastModified": "2026-12-10T20:35:59.202Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -822,12 +861,41 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9d38f794b80600cb4d9a",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/business/blog/3023746",
+      "title": "張忠謀談台積電海外布局！美國廠成本高一倍，營運核心仍在台灣－中央社｜商周",
+      "description": "台積電創辦人張忠謀接受《哈佛商業評論》專訪，坦言美國廠產品單位成本較台灣高約一倍，但營運核心仍在台灣。他也談及全球化、矽盾、AI泡沫及企業領導者應具備的特質。",
+      "publishedAt": "2026-12-10T10:06:39+08:00",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 50,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
@@ -1448,123 +1516,8 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_5f5944dd5fe41f89e335",
-      "sourceLastModified": "2026-12-04T05:32:01.050Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/unive",
-      "title": "Univé builds an AI-ready workforce",
-      "description": "See how Univé built an AI-ready workforce with ChatGPT Enterprise by combining leadership, responsible governance, and employee-led innovation to transform work at scale.",
-      "publishedAt": "2026-12-04T05:32:01.050Z",
-      "discoveredAt": "2026-08-13T12:35:46.831Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_cd55b0a818bf17c4debe",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9918722?from=edn_maintab_index",
-      "title": "AI 破解加密擔憂蔓延 比特幣「天崩開局」暴跌至兩年低 金價轉機來了 | 國際焦點 | 國際 | 經濟日報",
-      "description": "Anthropic、蘋果等八家主要科技公司響應美國政府呼籲改革加密技術運作的倡議，引發了對數位資產未來安全性的擔憂。比特幣應聲暴跌，國際金價則上漲2.4%至每英兩3,747.57美元。",
-      "publishedAt": "2026-12-03T16:37:02.562Z",
-      "discoveredAt": "2026-12-03T16:37:02.562Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1bee56336e74c073b1ad",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/careers/indep/1008268",
-      "title": "亞洲大學深化IBM Quantum合作 提出未來量子AI研發藍圖",
-      "description": "亞洲大學深化IBM Quantum合作 提出未來量子AI研發藍圖蔡進發校長率團赴日研議量子運算與智慧醫療合作，串聯大阪大學、橫濱國立大學、慶應義塾大學及日本頂尖科研機構",
-      "publishedAt": "2026-12-04T00:00:00+08:00",
-      "discoveredAt": "2026-12-03T16:37:02.562Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 30,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_911c480d93f8b48a646e",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/indep/1008277",
-      "title": "打破國際大廠寡占！晶焱科技借力「晶創IC補助計畫」，以高隔離感測技術搶攻 AI 與車用高階供應鏈",
-      "description": "晶焱科技透過經濟部產業發展署「晶創IC補助計畫」及「晶創生態圈」資源，開發兼具高隔離、誤差1%內及微型化優勢的高精密霍爾電流感測晶片，搶攻AI伺服器、電動車與人形機器人高階市場。",
-      "publishedAt": "2026-12-04T00:00:00+08:00",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 10,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_f0a5726eeaf111adc018",
-      "sourceLastModified": "2026-12-10T00:03:47.847Z",
+      "sourceLastModified": "2026-12-10T22:13:52.414Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1572,7 +1525,7 @@
       "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
       "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
       "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
-      "publishedAt": "2026-12-10T00:03:47.847Z",
+      "publishedAt": "2026-12-10T22:13:52.414Z",
       "discoveredAt": "2026-09-14T22:36:42.476Z",
       "topics": [
         "AI",
@@ -1581,7 +1534,34 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_7094112115d8dad48b88",
+      "sourceLastModified": "2026-12-10T20:37:23.055Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/chatgpt-for-academic-researchers",
+      "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
+      "description": "OpenAI is giving 100,000 academic researchers free access to ChatGPT&#x27;s most advanced AI models to accelerate scientific research, collaboration, and discovery.",
+      "publishedAt": "2026-12-10T20:37:23.055Z",
+      "discoveredAt": "2026-09-10T09:55:18.421Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1722,6 +1702,36 @@
       "businessScore": 60,
       "importanceScore": 82,
       "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_badb8b5fd88a4520d52a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9934270",
+      "title": "AI熱潮燒進內需 大摩預測台灣明年成長8.7% 央行升息兩次 | 國際焦點 | 國際 | 經濟日報",
+      "description": "摩根士丹利預測，台灣由AI帶動的經濟成長將擴及台灣內需市場，使通膨持續高於央行目標區間。為此台灣央行可能在2027年6月前升息兩次，每次半碼（0.125個百分點），將政策利率調高至2.25%，之後維持緊縮立場至2028年底。",
+      "publishedAt": "2026-12-11T07:58:12.221Z",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     }
   ]

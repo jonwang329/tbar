@@ -1,7 +1,97 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-12T01:26:04.689Z",
+  "updatedAt": "2026-12-12T15:55:08.056Z",
   "candidates": [
+    {
+      "id": "cand_0c54ecc9bd6514886c7d",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5613/9935903?from=edn_maintab_index",
+      "title": "比特幣何時熊轉牛？專家揭後市三大觀察指標 | 金融脈動 | 金融 | 經濟日報",
+      "description": "聯準會升息並釋出偏鷹訊號，加上美國11月消費者物價指數（CPI）年增率仍處高檔，市場對明年1月再度升息的預期升高，比特幣面臨修正壓力。市場除關注利率走勢及資金流向，也擔憂AI與量子運算發展對現行密碼學可能構成的潛在威脅，進一步影響投資信心。專家認為，比特幣目前仍未出現明確的空頭結束訊號，後續須觀察通膨、ETF資金流向及市場技術結構是否改善。",
+      "publishedAt": "2026-12-12T15:54:55.681Z",
+      "discoveredAt": "2026-12-12T15:54:55.681Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_6e79d20acf6b94a2bfba",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9934305?from=edn_maintab_index",
+      "title": "輝達 10-Q 點名有台廠涉嫌違規 張忠謀指出台灣缺電……本周不可不知的五件財經大事 | 產業熱點 | 產業 | 經濟日報",
+      "description": "輝達10-Q季報點名有台廠涉及違規；聯準會升息1碼；張忠謀不認為台積電是矽盾，並指出台灣缺電。以下是本周最值得回顧的五件財經要聞： 一、輝達點名有台廠涉及違規 10-Q 季報增列近 7,000 字風險因素 輝達（NVIDIA）9日在最後期限前提交10-Q季報，整體財報數字未變，並提及來自台灣的營收占比穩定維持約四分之一，且高度集中於五大代工廠，但增列近7,000字的風險因素，同時表示「合理可能」因在台灣向一家客戶交付晶片，面臨「重大」罰款。 輝達並未揭露五大台灣直接客戶，但市場仍可推敲出，鴻海（2317）、廣達（2382）及緯創（3231）等台灣的ODM/OEM供應鏈，在輝達營收結構占重要地位。這些業者多將輝達GPU及網路產品整合為完整的伺服器、筆記型電腦及電競系統。 在出口管制部分，輝達直接表示，「我們持續審視涉及一家客戶在台灣的受管制產品特定交付情況，」若這些交付（產品）違反相應的出口管制法規與規範，將自行通報，也可能遭到罰款與懲罰，我們認為這項出口管制法遵的相關事宜，合理可能面臨潛在的罰款與懲罰，且可能很重大」。這是輝達首度揭露與台灣業務及單一客戶有關的潛在重大罰款。 對此，經濟",
+      "publishedAt": "2026-12-12T15:54:55.681Z",
+      "discoveredAt": "2026-12-12T15:54:55.681Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_fc795e8dac520214a274",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9935378?from=edn_hottest_index",
+      "title": "AI 資料中心遇「完美風暴」 資金、電力、政策、晶片列管都成阻礙",
+      "description": "",
+      "publishedAt": "2026-12-12T15:54:55.681Z",
+      "discoveredAt": "2026-12-12T15:54:55.681Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_80896ce2d71709d895b9",
       "sourceLastModified": null,
@@ -138,7 +228,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -312,7 +402,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -813,36 +903,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_bccfcd033d3f552a7db9",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124921/9916669",
-      "title": "金控總座看2027年 1／AI讓台灣經濟一路旺到2027年？金控提醒：真正考驗才要開始 5大風險浮現 | 專題報導 | 專題 | 經濟日報",
-      "description": "2026年在AI投資熱潮下大幅墊高成長基期，展望2027年總體經濟及金融市場走勢，多家金控近期陸續在法說會釋出前瞻性觀點，其中，在高基期因素下，明年經濟成長率可能放緩，但AI需求仍支撐經濟成長動能，產業發展延續K型分化格局；多家業者也提到，包括AI投資效益、地緣政治、貿易政策、高利率、高油價等五大風險，成為明年度景氣及市場的觀察重點。",
-      "publishedAt": "2026-12-05T08:20:58.136Z",
-      "discoveredAt": "2026-12-05T08:20:58.136Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_6841ccd456ad6623b799",
       "sourceLastModified": "2026-12-11T19:05:43.248Z",
       "sourceId": "openai-news",
@@ -861,7 +921,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1309,36 +1369,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_bc7be1626e18154a7c6b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9921896?from=edn_maintab_index",
-      "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗 AI 信心 2026-12-05 12:07",
-      "description": "美國股市周五重挫，OpenAI營收成長不如預期，加上黃仁勳國會證詞未能化解疑慮、輝達延後申報季報，再度打擊AI股信心。下周聯準會（Fed）決策、博通（Broadcom）財報及通膨數據接連公布，將考驗AI獲利能否支撐股價，以及市場能否承受進一步升息。",
-      "publishedAt": "2026-12-05T08:20:58.136Z",
-      "discoveredAt": "2026-12-05T08:20:58.136Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_5af31b2f3c85063cdcad",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1441,7 +1471,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1468,7 +1498,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1558,17 +1588,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_046bfcb11f1f3ef58f1b",
+      "id": "cand_418e0948380b4e18eb4e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9935347?from=edn_maintab_index",
-      "title": "台積先進晶圓暫停銷陸 外資看後市不同調 | 市場焦點 | 證券 | 經濟日報",
-      "description": "近期AI圈風風雨雨不斷，對台積電營運影響備受關注，外資圈看法分歧。高盛、摩根大通（小摩）證券最新報告，力挺台積電目標價皆維持3,300元。而台積電暫停出貨中國客戶先進製程晶圓，伯恩斯坦（Bernstein）研究公司認為衝擊出貨，小摩則認為影響有限。",
-      "publishedAt": "2026-12-12T01:25:27.570Z",
-      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "url": "https://money.udn.com/money/story/5599/9936422?from=edn_maintab_index",
+      "title": "別人問 AI 唯獨他問馬 Anthropic 執行長做重大決定前都向愛駒請益 | 國際焦點 | 國際 | 經濟日報",
+      "description": "Anthropic執行長阿莫戴時常示警，他所打造的人工智慧（AI）可能將摧毀全人類，而他傾訴這些沉重憂慮的「神祕顧問」，竟然是一匹馬。",
+      "publishedAt": "2026-12-12T15:54:55.681Z",
+      "discoveredAt": "2026-12-12T15:54:55.681Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1588,35 +1618,68 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_ba97e18be2bf16393c0a",
-      "sourceLastModified": "2026-12-12T01:03:27.248Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
+      "id": "cand_ff139908ff8007cdd734",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/transforming-athlete-training",
-      "title": "Breaking world records with ChatGPT",
-      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
-      "publishedAt": "2026-12-12T01:03:27.248Z",
-      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "url": "https://money.udn.com/money/story/123398/9936351?from=edn_maintab_index",
+      "title": "下周輪由美光甲骨文財報考驗 AI 下周開盤前 五件值得留意的國際大事 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國股市周五在國際油價大跌帶動之下止跌，但反彈集中在科技股，未能扭轉整周頹勢。下周市場將從甲骨文（Oracle）和美光（Micron）財報，檢驗AI建設是否仍有足夠資金和訂單支撐。以下是下周開盤前，最值得回顧的五件國際要聞：",
+      "publishedAt": "2026-12-12T15:54:55.681Z",
+      "discoveredAt": "2026-12-12T15:54:55.681Z",
       "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
         "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
+        "data center"
       ],
-      "countries": [],
+      "countries": [
+        "Taiwan"
+      ],
       "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 65,
-      "confidenceScore": 95,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_dff9e083563ac17d5567",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9936192?from=edn_hottest_index",
+      "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答 AI 疑慮",
+      "description": "",
+      "publishedAt": "2026-12-12T15:54:55.681Z",
+      "discoveredAt": "2026-12-12T15:54:55.681Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
       "id": "cand_e8ea22d6624d61571aba",
-      "sourceLastModified": "2026-12-11T23:06:04.210Z",
+      "sourceLastModified": "2026-12-12T10:21:13.691Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1624,7 +1687,7 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "publishedAt": "2026-12-11T23:06:04.210Z",
+      "publishedAt": "2026-12-12T10:21:13.691Z",
       "discoveredAt": "2026-12-10T01:27:14.742Z",
       "topics": [
         "AI",
@@ -1633,7 +1696,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 90,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1642,47 +1705,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_badb8b5fd88a4520d52a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9934270",
-      "title": "AI熱潮燒進內需 大摩預測台灣明年成長8.7% 央行升息兩次 | 國際焦點 | 國際 | 經濟日報",
-      "description": "摩根士丹利預測，台灣由AI帶動的經濟成長將擴及台灣內需市場，使通膨持續高於央行目標區間。為此台灣央行可能在2027年6月前升息兩次，每次半碼（0.125個百分點），將政策利率調高至2.25%，之後維持緊縮立場至2028年底。",
-      "publishedAt": "2026-12-11T07:58:12.221Z",
-      "discoveredAt": "2026-12-11T07:58:12.221Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_55fb0700f038ce75d0ee",
-      "sourceLastModified": "2026-12-11T19:06:56.275Z",
+      "id": "cand_ba97e18be2bf16393c0a",
+      "sourceLastModified": "2026-12-12T03:43:31.352Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "title": "Helping caregivers use AI in everyday life",
-      "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-      "publishedAt": "2026-12-10T20:37:25.883Z",
-      "discoveredAt": "2026-11-11T00:03:54.307Z",
+      "url": "https://openai.com/index/transforming-athlete-training",
+      "title": "Breaking world records with ChatGPT",
+      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
+      "publishedAt": "2026-12-12T03:43:31.352Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
       "topics": [
         "AI",
         "models",
@@ -1690,34 +1723,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_499f086d1efd92d36148",
-      "sourceLastModified": "2026-12-11T00:24:09.783Z",
-      "sourceId": "anthropic-news",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "discoveredAt": "2026-12-11T07:58:12.221Z",
-      "topics": [
-        "AI",
-        "models",
-        "agents",
-        "enterprise"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

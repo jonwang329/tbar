@@ -1,7 +1,127 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-11T07:58:35.613Z",
+  "updatedAt": "2026-12-12T01:26:04.689Z",
   "candidates": [
+    {
+      "id": "cand_80896ce2d71709d895b9",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9935378?from=edn_maintab_index",
+      "title": "AI 資料中心遇「完美風暴」 資金、電力、政策、晶片列管都成阻礙 | 國際焦點 | 國際 | 經濟日報",
+      "description": "人工智慧（AI）資料中心建設接連卡關，不僅面臨電力、資金及政策等三大阻礙，現在連先進晶片取得的管道都遭列管，形同碰上「完美風暴」，加深市場對AI建設熱潮能否持續的疑慮。",
+      "publishedAt": "2026-12-12T01:25:27.570Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_3d88d4b62dbb6f3114b0",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/7307/9935374?from=edn_maintab_index",
+      "title": "總統：十年投資3.3兆建先進算力 三大支柱發展主權 AI 模型 | 政經焦點 | 要聞 | 經濟日報",
+      "description": "賴清德總統昨（11）日宣布推出「台灣智慧國家行動方案」，規劃未來十年內，透過公私協力帶動1,000億美元（約新台幣3.3兆元）投資，建置至少2GW（百萬瓩）規模先進算力基礎設施；同步發展主權AI模型與應用平台，提升自主發展AI能力。",
+      "publishedAt": "2026-12-12T01:25:27.570Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_d5287808b5e7cd885c29",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9934242?from=edn_hottest_index",
+      "title": "AI 泡沫化？林憲銘：全世界沒有國際大企業不用 AI 緯創在台投資將比美國多",
+      "description": "",
+      "publishedAt": "2026-12-12T01:25:27.570Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_db6ec64460ee05a10105",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/122381/9934081?from=edn_VIP_index_side",
+      "title": "AI 資料中心遇上完美風暴？合約在手卻卡在資金、用電 如今晶片也列管",
+      "description": "",
+      "publishedAt": "2026-12-12T01:25:27.570Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_1e7a56e127e6ac219e77",
       "sourceId": "wechat-curated",
@@ -18,7 +138,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -148,7 +268,7 @@
     },
     {
       "id": "cand_1faee4bc857789c660dc",
-      "sourceLastModified": "2026-12-10T20:37:06.679Z",
+      "sourceLastModified": "2026-12-11T19:05:47.832Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -165,7 +285,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -175,7 +295,7 @@
     },
     {
       "id": "cand_38d6f1fa61e53d7b5cff",
-      "sourceLastModified": "2026-12-10T20:35:34.884Z",
+      "sourceLastModified": "2026-12-11T19:05:59.779Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -192,7 +312,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -547,7 +667,7 @@
     },
     {
       "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-10T13:25:43.745Z",
+      "sourceLastModified": "2026-12-11T19:05:32.507Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -564,7 +684,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -723,128 +843,8 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_2cd2ed982d66f43430eb",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9921403",
-      "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求 | 產業熱點 | 產業 | 經濟日報",
-      "description": "台積電（2330）於美國時間4日舉行亞利桑那州鳳凰城Fab21 P5動土典禮，董事長魏哲家在演講致詞中表示，現在產能仍供不應求，加上美國客戶需求，台積電鳳凰城廠區已經是全美國最大的投資計劃，預計累計投資金額將上看2,650億美元，後續將持續擴充產能，滿足AI時代能需求。",
-      "publishedAt": "2026-12-05T00:29:09.256Z",
-      "discoveredAt": "2026-12-05T00:29:09.256Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_39846cd8df67c583d35b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9921403?from=edn_maintab_index",
-      "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求 | 產業熱點 | 產業 | 經濟日報",
-      "description": "台積電（2330）於美國時間4日舉行亞利桑那州鳳凰城Fab21 P5動土典禮，董事長魏哲家在演講致詞中表示，現在產能仍供不應求，加上美國客戶需求，台積電鳳凰城廠區已經是全美國最大的投資計劃，預計累計投資金額將上看2,650億美元，後續將持續擴充產能，滿足AI時代能需求。",
-      "publishedAt": "2026-12-05T00:29:09.256Z",
-      "discoveredAt": "2026-12-05T00:29:09.256Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_bb6b866e822728ebe8f6",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5613/9919640",
-      "title": "2026年全球億萬富豪人數3,302人 台灣63人年增24%高於均值 | 金融脈動 | 金融 | 經濟日報",
-      "description": "全球億萬富豪財富再創歷史新高！瑞銀（UBS）最新發布的2026年《億萬富豪報告》指出，全球億萬富豪財富總額今年大增近25%，攀升至19.7兆美元，億萬富豪人數首度突破3,000人，達3,302人。其中，前沿科技成為富豪布局新焦點，近四分之三受訪者計畫未來15年增加相關投資配置，人工智慧（AI）更被視為未來創造財富及推動社會轉型的最大動力。",
-      "publishedAt": "2026-12-04T09:00:07.010Z",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9e9bf9567ad0fca4174f",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9920686?from=edn_newest_index",
-      "title": "摩根大通看好台、韓持續受惠AI投資擴張",
-      "description": "",
-      "publishedAt": "2026-12-04T09:00:07.010Z",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_6841ccd456ad6623b799",
-      "sourceLastModified": "2026-12-10T20:35:59.202Z",
+      "sourceLastModified": "2026-12-11T19:05:43.248Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -861,7 +861,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1150,7 +1150,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1339,17 +1339,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_fc9e00b0690415f1b54f",
+      "id": "cand_5af31b2f3c85063cdcad",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9921306?from=edn_maintab_index",
-      "title": "OpenAI 營收成長停滯 打擊市場信心 AI 鏈又引爆賣壓 | 美股動態 | 國際 | 經濟日報",
-      "description": "華爾街日報引述知情人士報導，OpenAI截至11月底的年化營收約500億美元，與兩個月前大致持平，比內部對第4季的預期低近20%，引發AI獲利疑慮，影響可能波及整個AI供應鏈，引發全球AI類股全面重挫。",
-      "publishedAt": "2026-12-05T00:29:09.256Z",
-      "discoveredAt": "2026-12-05T00:29:09.256Z",
+      "url": "https://money.udn.com/money/story/5612/9935313?from=edn_maintab_index",
+      "title": "台塑、富邦強強聯手 進軍 AI 基建 共同建設大型運算中心 | 產業熱點 | 產業 | 經濟日報",
+      "description": "台塑集團與富邦金控強強聯手，進軍人工智慧（AI）基礎建設。瞄準人工智慧運算中心需求商機，台化、南亞昨（11）日宣布，兩家公司合計斥資43.5億元，參與富邦金控子公司「富邦智能運算公司」現金增資案，該公司登記資本總額達300億元。",
+      "publishedAt": "2026-12-12T01:25:27.570Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1363,155 +1363,8 @@
       "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_d824066f975ae1918208",
-      "sourceLastModified": "2026-12-04T21:20:17.994Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/detecting-wildfires-early",
-      "title": "Using ChatGPT to detect wildfires early",
-      "description": "How college freshman Ryan Honary used ChatGPT to turn a science project into SensoRy AI, a sensor network that detects wildfires early.",
-      "publishedAt": "2026-12-04T21:20:17.994Z",
-      "discoveredAt": "2026-09-14T19:19:43.848Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_76b943b9b2f0358cc627",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5618/9920986?from=edn_maintab_index",
-      "title": "今日最夯 ETF／台股重挫1,079點 00686R 逆勢漲3.8% | 基金天地 | 理財 | 經濟日報",
-      "description": "美股科技與半導體股走強，費半勁揚3.9%，帶動4日台股早盤跳空開高、一度大漲逾423點；惟盤中獲利了結賣壓湧現，電子權值、AI及電子零組件族群轉弱，指數由紅翻黑，終場重挫1,079點，收在40,963點；成交量8795.6億元。值得注意的是，群益臺灣加權反1（00686R）價漲量增，單日漲3.8%、成交量達20,110張。",
-      "publishedAt": "2026-12-04T17:52:44.132Z",
-      "discoveredAt": "2026-12-04T17:52:44.132Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f5db66519b75d81b2110",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124512/9920504?from=edn_maintab_index",
-      "title": "整理包／Meta「AI 電子雞」Muse Charm 來了！售價、規格、功能一次看 台灣買得到嗎？ | 整理包 | 專題 | 經濟日報",
-      "description": "Meta搶攻人工智慧（AI）硬體市場，推出外型神似電子雞的掌上型AI裝置Muse Charm，售價299美元，主打讓使用者不必拿出手機，就能與個人AI代理Muse互動，交辦會議紀錄、行程安排、商品比價及網路購物等任務。 Meta技術長博斯沃斯（Andrew Bosworth）透露，Muse Charm開賣初期銷售已超出預期，公司也正積極探索多款後續產品。這個Muse的新家Muse Charm能做什麼？能否取代智慧型手機？Meta在布什麼局？《經濟日報》整理相關資訊，帶讀者一次掌握。 一、Meta Muse Charm是什麼？ Muse Charm是Meta在今年9月Connect 2026開發者大會上發表的掌上型AI裝置，也是首款專為個人AI代理（AI Agent）Muse打造的硬體產品。 Muse Charm外型類似電子雞，機身僅掌心大小，可放入口袋、掛在鑰匙圈或扣在包包上。使用者只需按下機身按鍵，就能透過語音與Muse互動，不必經過拿出手機、解鎖及開啟App等步驟。 而Muse則是Meta於今年9月推出的個人AI代理，與一般AI聊天機器人不同，除了回答問題，也能串接應用程",
-      "publishedAt": "2026-12-04T17:52:44.132Z",
-      "discoveredAt": "2026-12-04T17:52:44.132Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_0db34ff015ef97e31340",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124512/9920504",
-      "title": "整理包／Meta「AI 電子雞」Muse Charm 來了！售價、規格、功能一次看 台灣買得到嗎？ | 整理包 | 專題 | 經濟日報",
-      "description": "Meta搶攻人工智慧（AI）硬體市場，推出外型神似電子雞的掌上型AI裝置Muse Charm，售價299美元，主打讓使用者不必拿出手機，就能與個人AI代理Muse互動，交辦會議紀錄、行程安排、商品比價及網路購物等任務。 Meta技術長博斯沃斯（Andrew Bosworth）透露，Muse Charm開賣初期銷售已超出預期，公司也正積極探索多款後續產品。這個Muse的新家Muse Charm能做什麼？能否取代智慧型手機？Meta在布什麼局？《經濟日報》整理相關資訊，帶讀者一次掌握。 一、Meta Muse Charm是什麼？ Muse Charm是Meta在今年9月Connect 2026開發者大會上發表的掌上型AI裝置，也是首款專為個人AI代理（AI Agent）Muse打造的硬體產品。 Muse Charm外型類似電子雞，機身僅掌心大小，可放入口袋、掛在鑰匙圈或扣在包包上。使用者只需按下機身按鍵，就能透過語音與Muse互動，不必經過拿出手機、解鎖及開啟App等步驟。 而Muse則是Meta於今年9月推出的個人AI代理，與一般AI聊天機器人不同，除了回答問題，也能串接應用程",
-      "publishedAt": "2026-12-04T09:00:07.010Z",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1c2714cb9f61778f5f9a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9920395?from=edn_maintab_index",
-      "title": "OpenAI 營收踩煞車 AI 股反彈踢鐵板 7,500億美元採購承諾牽動供應鏈 | 美股動態 | 國際 | 經濟日報",
-      "description": "微軟、甲骨文及軟銀集團與OpenAI關係密切，股價卻落後這波AI股反彈。如今OpenAI營收未達內部目標，顯示最新模型未能帶動預期成長，也讓這三家公司再受打擊。",
-      "publishedAt": "2026-12-04T09:00:07.010Z",
-      "discoveredAt": "2026-12-04T09:00:07.010Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
+      "businessScore": 60,
+      "importanceScore": 82,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1544,7 +1397,7 @@
     },
     {
       "id": "cand_7094112115d8dad48b88",
-      "sourceLastModified": "2026-12-10T20:37:23.055Z",
+      "sourceLastModified": "2026-12-11T19:05:34.215Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1561,7 +1414,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1571,7 +1424,7 @@
     },
     {
       "id": "cand_64930b3e6667de864b40",
-      "sourceLastModified": "2026-12-08T02:35:43.430Z",
+      "sourceLastModified": "2026-12-11T19:39:21.080Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1588,7 +1441,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1598,7 +1451,7 @@
     },
     {
       "id": "cand_ea6805945837c9ffc5bd",
-      "sourceLastModified": "2026-12-10T13:25:39.670Z",
+      "sourceLastModified": "2026-12-11T19:05:37.060Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1696,11 +1549,95 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
       "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_046bfcb11f1f3ef58f1b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9935347?from=edn_maintab_index",
+      "title": "台積先進晶圓暫停銷陸 外資看後市不同調 | 市場焦點 | 證券 | 經濟日報",
+      "description": "近期AI圈風風雨雨不斷，對台積電營運影響備受關注，外資圈看法分歧。高盛、摩根大通（小摩）證券最新報告，力挺台積電目標價皆維持3,300元。而台積電暫停出貨中國客戶先進製程晶圓，伯恩斯坦（Bernstein）研究公司認為衝擊出貨，小摩則認為影響有限。",
+      "publishedAt": "2026-12-12T01:25:27.570Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_ba97e18be2bf16393c0a",
+      "sourceLastModified": "2026-12-12T01:03:27.248Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/transforming-athlete-training",
+      "title": "Breaking world records with ChatGPT",
+      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
+      "publishedAt": "2026-12-12T01:03:27.248Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 100,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e8ea22d6624d61571aba",
+      "sourceLastModified": "2026-12-11T23:06:04.210Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "publishedAt": "2026-12-11T23:06:04.210Z",
+      "discoveredAt": "2026-12-10T01:27:14.742Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
       "confidenceScore": 95,
       "leaderMatch": false
     },
@@ -1732,6 +1669,60 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_55fb0700f038ce75d0ee",
+      "sourceLastModified": "2026-12-11T19:06:56.275Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "title": "Helping caregivers use AI in everyday life",
+      "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
+      "publishedAt": "2026-12-10T20:37:25.883Z",
+      "discoveredAt": "2026-11-11T00:03:54.307Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 50,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_499f086d1efd92d36148",
+      "sourceLastModified": "2026-12-11T00:24:09.783Z",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "discoveredAt": "2026-12-11T07:58:12.221Z",
+      "topics": [
+        "AI",
+        "models",
+        "agents",
+        "enterprise"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-13T06:15:02.563Z",
+  "updatedAt": "2026-12-13T21:54:48.449Z",
   "candidates": [
+    {
+      "id": "cand_77527cfd8c4fe40b728b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9937574?from=edn_hottest_index",
+      "title": "周末精選／股市灰犀牛卻比黑天鵝更可怕！AI 資料中心遇「完美風暴」...台股接下來怎麼辦？",
+      "description": "",
+      "publishedAt": "2026-12-13T21:54:31.878Z",
+      "discoveredAt": "2026-12-13T21:54:31.878Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_0c54ecc9bd6514886c7d",
       "sourceLastModified": null,
@@ -228,7 +258,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -873,17 +903,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_1a6a36ea15f5ad2154a8",
+      "id": "cand_53eaefd00ae42e7314c9",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9922997?from=edn_maintab_index",
-      "title": "美學者：黃仁勳作證始終避答這1題 美10年資安設防時間恐泡湯 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國智庫「外交關係協會」專家麥奎爾（Chris McGuire）5日撰文指出，輝達執行長黃仁勳本周兩度赴美國國會接受質詢，卻始終未能交代究竟有多少先進AI晶片流入中國大陸，使美國難以評估國家安全受到多大程度的損害。他警告，隨著AI技術已威脅現行網路加密系統，美國在AI領域領先中國多久，便有多少時間強化自身網路安全防護，而各界原本以為有10年時間可以完成的加密技術升級工程，如今恐須大幅加快腳步。",
-      "publishedAt": "2026-12-06T13:22:20.887Z",
-      "discoveredAt": "2026-12-06T13:22:20.887Z",
+      "url": "https://money.udn.com/money/story/5612/9937893?from=edn_maintab_index",
+      "title": "晶圓代工、IC 設計報價 明年Q1還會漲 半導體市場需求仍旺 | 產業熱點 | 產業 | 經濟日報",
+      "description": "供應鏈傳出，台積電下季成熟製程價格漲幅約一成，IC設計業者反映成本，也將對客戶調價，網通晶片大廠瑞昱即為代表廠商之一。現階段AI市況雜音不斷，晶圓代工與IC設計明年第1季還是要漲價，意味整體半導體市場需求仍旺，「還是處於賣方市場」，有助化解市場疑慮。",
+      "publishedAt": "2026-12-13T21:54:31.878Z",
+      "discoveredAt": "2026-12-13T21:54:31.878Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -898,7 +928,97 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_82994ddb956c471c0198",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9937936?from=edn_maintab_index",
+      "title": "Google：破解比特幣…還做不到 加密幣市場鬆口氣 | 產業熱點 | 產業 | 經濟日報",
+      "description": "Google量子運算團隊（Google Quantum AI）發表最新論文，證實比特幣理論上可被破解，但以目前的量子電腦技術還無法做到，加密貨幣市場鬆口氣，迎來一波反彈。不過隨理論性破解方法問世，台廠也開始提早布局，研發後量子密碼（PQC）加密技術，力旺、普鴻、創泓、華電網等資安軟硬體業者持續衝刺。",
+      "publishedAt": "2026-12-13T21:54:31.878Z",
+      "discoveredAt": "2026-12-13T21:54:31.878Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_06c19972cea7878585cb",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9937939?from=edn_maintab_index",
+      "title": "AI 市場雜音不斷 記憶體盛況看見消退跡象 將牽動南亞科、華邦等後市 | 產業熱點 | 產業 | 經濟日報",
+      "description": "AI市場雜音不斷，即便晶圓代工、IC設計下季報價仍將上漲，記憶體價格卻可能開始出現「漲勢趨緩」甚至「漲不動」的狀況。半導體研究機構SemiAnalysis最新報告示警，AI客戶已減少記憶體廠採購量，一線記憶體廠毛利率衝90%的盛況恐難持久。",
+      "publishedAt": "2026-12-13T21:54:31.878Z",
+      "discoveredAt": "2026-12-13T21:54:31.878Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_0cfdc39343d1464424aa",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9937522?from=edn_hottest_index",
+      "title": "股價照殺！AI 疑慮壓過11月營收創高利多 凱基示警台股恐再探35,442點",
+      "description": "",
+      "publishedAt": "2026-12-13T21:54:31.878Z",
+      "discoveredAt": "2026-12-13T21:54:31.878Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1309,66 +1429,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_3caa5bccfca4a2d3a97d",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9923826?from=edn_maintab_index",
-      "title": "蘋果攻光通訊有望帶動 CPO 快速崛起 鴻海將成大贏家 | 產業熱點 | 產業 | 經濟日報",
-      "description": "蘋果光通訊大進擊，近期公開招募相關人才，涵蓋矽光子、光學I／O及先進光學封裝等領域，要組建自有光通訊團隊。業界看好，蘋果加入後，可望帶動共同封裝光學（CPO）快速崛起，鴻海是蘋果AI伺服器供應商，也是輝達CPO交換器組裝廠，成為大贏家。",
-      "publishedAt": "2026-12-06T21:24:37.749Z",
-      "discoveredAt": "2026-12-06T21:24:37.749Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_98066885e0a6f1d86571",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9922824?from=edn_maintab_index",
-      "title": "銀行交易受威脅！OpenAI、Anthropic 罕見聯手示警：AI 已找出加密弱點 | 國際焦點 | 國際 | 經濟日報",
-      "description": "路透報導，全球兩大AI巨頭OpenAI與Anthropic 5日罕見發布聯合聲明，證實在測試尚未公開的AI模型時，發現現行網路加密技術存在弱點，這些技術正廣泛用於保護銀行交易、私人通訊及政府機密資訊等。兩家公司強調，目前尚未對公眾構成立即威脅，但已著手加強安全防護，防止旗下AI模型被用來攻擊密碼系統，並呼籲各界加速採用新一代加密技術。",
-      "publishedAt": "2026-12-06T13:22:20.887Z",
-      "discoveredAt": "2026-12-06T13:22:20.887Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9984d0bd5c694985ea73",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1618,17 +1678,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_076b88cc57e5abf9d29c",
+      "id": "cand_f49cb2c3a9445eca7034",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9936695?from=edn_maintab_index",
-      "title": "費半反彈 台積電 ADR 漲2% 美股本周盯四數據 | 美股動態 | 國際 | 經濟日報",
-      "description": "美國股市11日在國際油價大跌帶動之下止跌，但反彈集中在科技股，未能扭轉整周頹勢。未來一周市場將從甲骨文（Oracle）和美光（Micron）財報，檢驗AI建設是否仍有足夠資金和訂單支撐；美國生產者物價指數（PPI）及零售銷售數據，則攸關對聯準會（Fed）明年升息的預期。",
-      "publishedAt": "2026-12-13T06:14:49.524Z",
-      "discoveredAt": "2026-12-13T06:14:49.524Z",
+      "url": "https://money.udn.com/money/story/5599/9938090?from=edn_newest_index",
+      "title": "金融時報：川習G20會晤前夕 美中AI對話陷入停滯",
+      "description": "",
+      "publishedAt": "2026-12-13T21:54:31.878Z",
+      "discoveredAt": "2026-12-13T21:54:31.878Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1648,17 +1708,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_e8ea22d6624d61571aba",
-      "sourceLastModified": "2026-12-12T17:18:13.132Z",
+      "id": "cand_ba97e18be2bf16393c0a",
+      "sourceLastModified": "2026-12-13T21:05:10.587Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "publishedAt": "2026-12-12T17:18:13.132Z",
-      "discoveredAt": "2026-12-10T01:27:14.742Z",
+      "url": "https://openai.com/index/transforming-athlete-training",
+      "title": "Breaking world records with ChatGPT",
+      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
+      "publishedAt": "2026-12-13T21:05:10.587Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
       "topics": [
         "AI",
         "models",
@@ -1666,72 +1726,12 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 100,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_418e0948380b4e18eb4e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9936422?from=edn_maintab_index",
-      "title": "別人問 AI 唯獨他問馬 Anthropic 執行長做重大決定前都向愛駒請益 | 國際焦點 | 國際 | 經濟日報",
-      "description": "Anthropic執行長阿莫戴時常示警，他所打造的人工智慧（AI）可能將摧毀全人類，而他傾訴這些沉重憂慮的「神祕顧問」，竟然是一匹馬。",
-      "publishedAt": "2026-12-12T15:54:55.681Z",
-      "discoveredAt": "2026-12-12T15:54:55.681Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ff139908ff8007cdd734",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9936351?from=edn_maintab_index",
-      "title": "下周輪由美光甲骨文財報考驗 AI 下周開盤前 五件值得留意的國際大事 | 美股動態 | 國際 | 經濟日報",
-      "description": "美國股市周五在國際油價大跌帶動之下止跌，但反彈集中在科技股，未能扭轉整周頹勢。下周市場將從甲骨文（Oracle）和美光（Micron）財報，檢驗AI建設是否仍有足夠資金和訂單支撐。以下是下周開盤前，最值得回顧的五件國際要聞：",
-      "publishedAt": "2026-12-12T15:54:55.681Z",
-      "discoveredAt": "2026-12-12T15:54:55.681Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
       "leaderMatch": false
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-12T15:55:08.056Z",
+  "updatedAt": "2026-12-13T06:15:02.563Z",
   "candidates": [
     {
       "id": "cand_0c54ecc9bd6514886c7d",
@@ -375,7 +375,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -658,7 +658,7 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -899,6 +899,66 @@
       "taiwanScore": 90,
       "businessScore": 85,
       "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_6cc3e1a229e2097d7793",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9936698?from=edn_maintab_index",
+      "title": "OpenAI 搏翻身 急推新模型 要證明業績足以支撐算力支出 | 美股動態 | 國際 | 經濟日報",
+      "description": "美媒報導OpenAI上月多項業務營收落後內部目標，該公司11日則推出新一代AI模型GPT-6.3 Astra，盼能挽回前一版模型反應不佳造成的影響，讓營收重新加快成長。這次改版也攸關該公司能否在籌資、規畫上市之際，證明營收足以支撐龐大的算力支出。",
+      "publishedAt": "2026-12-13T06:14:49.524Z",
+      "discoveredAt": "2026-12-13T06:14:49.524Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e11ab952c50dd6b7ad1d",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9936651?from=edn_maintab_index",
+      "title": "AI 助攻 特化廠迎豐收年 勝一、永光等高階產品放量出貨 | 產業熱點 | 產業 | 經濟日報",
+      "description": "特用化學產業今年迎接收成，隨台灣成為全球半導體及人工智慧（AI）製造核心，今年高階產品出貨放量，半導體、印刷電路板（PCB）上游材料營收占比普遍提升，帶動營收成長，挹注獲利，成為重要成長引擎。",
+      "publishedAt": "2026-12-13T06:14:49.524Z",
+      "discoveredAt": "2026-12-13T06:14:49.524Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1309,17 +1369,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f1b69916120cf400856a",
+      "id": "cand_9984d0bd5c694985ea73",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9922555?from=edn_maintab_index",
-      "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據 2026-12-06 02:21",
-      "description": "美國股市4日重挫，OpenAI營收成長不如預期，加上黃仁勳國會證詞未能化解疑慮、輝達延後申報季報，再度打擊AI股信心。本周聯準會（Fed）決策、博通財報及通膨數據接連公布，將考驗AI獲利能否支撐股價，以及市場能否承受進一步升息。",
-      "publishedAt": "2026-12-05T23:21:31.666Z",
-      "discoveredAt": "2026-12-05T23:21:31.666Z",
+      "url": "https://money.udn.com/money/story/5599/9936680?from=edn_maintab_index",
+      "title": "大摩：美中 AI 競賽明年將進入關鍵期 恐重燃貿易戰 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國總統川普日前宣布將延長美中貿易休兵，但據日媒報導，美中人工智慧（AI）安全高層會談已陷入停滯，摩根士丹利（大摩）也警告，美中AI競賽將在2027年進入關鍵階段，若美國在前沿AI取得領先優勢，恐促使北京限制關鍵礦物出口，重燃雙方貿易戰火。",
+      "publishedAt": "2026-12-13T06:14:49.524Z",
+      "discoveredAt": "2026-12-13T06:14:49.524Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1330,41 +1390,11 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_75ba6c2987d90d89a86e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9922558?from=edn_maintab_index",
-      "title": "科技 CEO 三天王向台積要產能 凸顯 AI 訂單需求強勁 2026-12-06 02:13",
-      "description": "台積電4日舉行新廠動土典禮，超微執行長蘇姿丰、博通執行長陳福陽、高通執行長艾蒙等客戶上台致詞，直接開口向台積電董事長魏哲家「要產能」，顯示台積電先進製程、先進封裝產能相當搶手，AI帶來的訂單供不應求。",
-      "publishedAt": "2026-12-05T23:21:31.666Z",
-      "discoveredAt": "2026-12-05T23:21:31.666Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
+      "businessScore": 60,
+      "importanceScore": 82,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1444,7 +1474,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1588,6 +1618,63 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_076b88cc57e5abf9d29c",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9936695?from=edn_maintab_index",
+      "title": "費半反彈 台積電 ADR 漲2% 美股本周盯四數據 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國股市11日在國際油價大跌帶動之下止跌，但反彈集中在科技股，未能扭轉整周頹勢。未來一周市場將從甲骨文（Oracle）和美光（Micron）財報，檢驗AI建設是否仍有足夠資金和訂單支撐；美國生產者物價指數（PPI）及零售銷售數據，則攸關對聯準會（Fed）明年升息的預期。",
+      "publishedAt": "2026-12-13T06:14:49.524Z",
+      "discoveredAt": "2026-12-13T06:14:49.524Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e8ea22d6624d61571aba",
+      "sourceLastModified": "2026-12-12T17:18:13.132Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "publishedAt": "2026-12-12T17:18:13.132Z",
+      "discoveredAt": "2026-12-10T01:27:14.742Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 70,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_418e0948380b4e18eb4e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1645,90 +1732,6 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_dff9e083563ac17d5567",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9936192?from=edn_hottest_index",
-      "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答 AI 疑慮",
-      "description": "",
-      "publishedAt": "2026-12-12T15:54:55.681Z",
-      "discoveredAt": "2026-12-12T15:54:55.681Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e8ea22d6624d61571aba",
-      "sourceLastModified": "2026-12-12T10:21:13.691Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "publishedAt": "2026-12-12T10:21:13.691Z",
-      "discoveredAt": "2026-12-10T01:27:14.742Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 90,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ba97e18be2bf16393c0a",
-      "sourceLastModified": "2026-12-12T03:43:31.352Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/transforming-athlete-training",
-      "title": "Breaking world records with ChatGPT",
-      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
-      "publishedAt": "2026-12-12T03:43:31.352Z",
-      "discoveredAt": "2026-12-12T01:25:27.570Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

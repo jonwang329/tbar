@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-13T21:54:48.449Z",
+  "updatedAt": "2026-12-14T09:50:48.109Z",
   "candidates": [
     {
       "id": "cand_77527cfd8c4fe40b728b",
@@ -786,123 +786,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_13e8d186b3c1febbed22",
-      "sourceLastModified": "2026-12-11T19:05:32.507Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "publishedAt": "2026-12-07T08:34:17.883Z",
-      "discoveredAt": "2026-12-01T16:41:38.063Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_394f8a4e4c86b6a2b171",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9924300",
-      "title": "AI 疑慮甩不開 日韓股、美股期指翻黑 再迎 Fed 與輝達考驗 | 國際焦點 | 國際 | 經濟日報",
-      "description": "亞洲股市和美股期指周一早盤漲勢消退，投資人在上周五AI行情疑慮再起引發的賣壓後，仍難止穩。比特幣則在近日重挫後止跌。",
-      "publishedAt": "2026-12-07T02:45:15.203Z",
-      "discoveredAt": "2026-12-07T02:45:15.203Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ec5a354ed4193ceab5e9",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9924300?from=edn_maintab_index",
-      "title": "AI 疑慮甩不開 日韓股、美股期指翻黑 再迎 Fed 與輝達考驗 | 國際焦點 | 國際 | 經濟日報",
-      "description": "亞洲股市和美股期指周一早盤漲勢消退，投資人在上周五AI行情疑慮再起引發的賣壓後，仍難止穩。比特幣則在近日重挫後止跌。",
-      "publishedAt": "2026-12-07T02:45:15.203Z",
-      "discoveredAt": "2026-12-07T02:45:15.203Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_265355baec5642ae1759",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9924263?from=edn_maintab_index",
-      "title": "台股暴跌逾2,000點摜破4萬點及年線！台積電重挫、力旺逆勢漲停 | 市場焦點 | 證券 | 經濟日報",
-      "description": "美股科技股上周五遭遇重挫，AI投資回報疑慮再起，費半指數暴跌6.40%，輝達、超微、博通跌幅均逾7%，台積電ADR同步重挫4.69%。台股7日開盤下跌506.79點，以40,456.67點開出，隨後賣壓持續湧現，台積電（2330）領軍五大權值股全面走弱，南亞（1303）、台光電（2383）、欣興（3037）、奇鋐（3017）、南亞科（2408）等電子指標股也同步下挫，拖累大盤跌點迅速擴大至逾2,000點，最低下探38,905.65點，不僅摜破4萬點整數關卡，也跌破年線支撐。千金股僅力旺（3529）逆勢攻上漲停；ETF方面，主動中信台灣收益（00406A）、元大台灣50反1（00632R）及元大台灣50正2（00631L）成交熱絡。",
-      "publishedAt": "2026-12-07T02:45:15.203Z",
-      "discoveredAt": "2026-12-07T02:45:15.203Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_53eaefd00ae42e7314c9",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1399,36 +1282,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_a4209f0260ba9ba69d6e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/11074/9924322",
-      "title": "34檔千金股唯一逆勢突圍！力旺跳空漲停 2027年成長動能曝光 | 櫃買動態 | 證券 | 經濟日報",
-      "description": "受美股科技股重挫、費半指數暴跌6.4%衝擊，台股7日賣壓全面湧現，集中市場指數盤中重挫2,057.81點，失守4萬點整數關卡及年線支撐，34檔千金股幾乎全面走弱。不過，矽智財（IP）大廠力旺（3529）卻逆勢突圍，開盤跳空漲停以2,850元開出，大漲255元，成為盤面唯一亮燈漲停的千金股。在AI概念股遭遇沉重賣壓之際，力旺的強勢表現，也讓市場重新聚焦AI運算架構升級背後的晶片安全商機。",
-      "publishedAt": "2026-12-07T02:45:15.203Z",
-      "discoveredAt": "2026-12-07T02:45:15.203Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9984d0bd5c694985ea73",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1678,6 +1531,123 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_8ef871a5479a8b564c46",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5648/9939502",
+      "title": "Meta 旗下服務中午後大當機 目前傳出逐步恢復 | 熱門話題 | 要聞 | 經濟日報",
+      "description": "Meta集團旗下臉書（Facebook）與IG、Threads、WhatsApp及新上線的Muse AI今天中午開始一同傳出當機事件，官方未公布確切當機原因、影響範圍或完整修復時間。但根據監測網站Downdetector顯示，Whatsapp、Muse AI、Threads服務已恢復正常，IG、FB仍有問題。",
+      "publishedAt": "2026-12-14T09:50:33.220Z",
+      "discoveredAt": "2026-12-14T09:50:33.220Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_82187ca1659fc5abd7f5",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5648/9939502?from=edn_maintab_index",
+      "title": "Meta 旗下服務中午後大當機 目前傳出逐步恢復 | 熱門話題 | 要聞 | 經濟日報",
+      "description": "Meta集團旗下臉書（Facebook）與IG、Threads、WhatsApp及新上線的Muse AI今天中午開始一同傳出當機事件，官方未公布確切當機原因、影響範圍或完整修復時間。但根據監測網站Downdetector顯示，Whatsapp、Muse AI、Threads服務已恢復正常，IG、FB仍有問題。",
+      "publishedAt": "2026-12-14T09:50:33.220Z",
+      "discoveredAt": "2026-12-14T09:50:33.220Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_22ed2c79feeccc53a6b2",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/7307/9939590?from=edn_newest_index",
+      "title": "厚植 AI 與永續人才新動能 20家標竿企業引領轉型 2026-12-14 17:46",
+      "description": "",
+      "publishedAt": "2026-12-14T09:50:33.220Z",
+      "discoveredAt": "2026-12-14T09:50:33.220Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_ba97e18be2bf16393c0a",
+      "sourceLastModified": "2026-12-14T02:08:07.170Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/transforming-athlete-training",
+      "title": "Breaking world records with ChatGPT",
+      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
+      "publishedAt": "2026-12-14T02:08:07.170Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 82,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_f49cb2c3a9445eca7034",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1708,17 +1678,46 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_ba97e18be2bf16393c0a",
-      "sourceLastModified": "2026-12-13T21:05:10.587Z",
+      "id": "cand_6fcf60af150674a7c16e",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/style/indep/1008326",
+      "title": "AI洪流來襲，歌劇院Arts NOVA重新定義體驗經濟｜商周",
+      "description": "AI洪流來襲，歌劇院Arts NOVA重新定義體驗經濟",
+      "publishedAt": "2026-12-14T00:00:00+08:00",
+      "discoveredAt": "2026-12-14T09:50:33.220Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 70,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e8ea22d6624d61571aba",
+      "sourceLastModified": "2026-12-12T17:18:13.132Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/transforming-athlete-training",
-      "title": "Breaking world records with ChatGPT",
-      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
-      "publishedAt": "2026-12-13T21:05:10.587Z",
-      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "publishedAt": "2026-12-12T17:18:13.132Z",
+      "discoveredAt": "2026-12-10T01:27:14.742Z",
       "topics": [
         "AI",
         "models",
@@ -1726,7 +1725,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

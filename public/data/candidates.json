@@ -1,7 +1,96 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-16T22:13:48.974Z",
+  "updatedAt": "2026-12-17T02:29:52.039Z",
   "candidates": [
+    {
+      "id": "cand_03eb72cebfeb95094ba2",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9945209",
+      "title": "輝達股價反彈 麻煩卻愈來愈多！黃仁勳去留未卜、GPU 恐供過於求 | 美股動態 | 國際 | 經濟日報",
+      "description": "輝達（NVIDIA）股價周三反彈3.4%，但這家AI晶片龍頭面臨的挑戰卻愈來愈多。美國商務部長盧特尼克（Howard Lutnick）即將出席國會聽證會，證詞可能牽動執行長黃仁勳的去留。華爾街分析師還警告，繪圖處理器（GPU）最快2028年就可能供過於求。",
+      "publishedAt": "2026-12-17T02:29:37.647Z",
+      "discoveredAt": "2026-12-17T02:29:37.647Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_6a61c72a472175a039dd",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9945209?from=edn_maintab_index",
+      "title": "輝達股價反彈 麻煩卻愈來愈多！黃仁勳去留未卜、GPU 恐供過於求 | 美股動態 | 國際 | 經濟日報",
+      "description": "輝達（NVIDIA）股價周三反彈3.4%，但這家AI晶片龍頭面臨的挑戰卻愈來愈多。美國商務部長盧特尼克（Howard Lutnick）即將出席國會聽證會，證詞可能牽動執行長黃仁勳的去留。華爾街分析師還警告，繪圖處理器（GPU）最快2028年就可能供過於求。",
+      "publishedAt": "2026-12-17T02:29:37.647Z",
+      "discoveredAt": "2026-12-17T02:29:37.647Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_efb455bf432f7e2af03d",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/focus/indep/1008327",
+      "title": "AI Agents 翻轉 SaaS！投資人千萬美元押注 Omnichat｜商周",
+      "description": "走進 Omnichat 位在台北的辦公室，入口牆上寫著一行字：「Convert visitors to customers through chat」，透過對話，把訪客變成顧客。",
+      "publishedAt": "2026-12-17T10:00:00+08:00",
+      "discoveredAt": "2026-12-17T02:29:37.647Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_4eeef9826330f75f089e",
       "sourceLastModified": null,
@@ -70,7 +159,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://www.businessweekly.com.tw/business/blog/3023791",
-      "title": "輝達讓亞馬遜晚364天付款，多空兩派怎麼看？－商周頭條｜商周",
+      "title": "輝達讓亞馬遜晚364天付款，多空兩派怎麼看？",
       "description": "《金融時報》報導，輝達允許亞馬遜在收到GPU後364天內付款，Meta也拿到90天帳期。輝達應收帳款9個月翻倍，這是用資產負債表加深護城河，還是重演朗訊式賣方融資的警訊？多空論點一次看。",
       "publishedAt": "2026-12-16T11:01:27+08:00",
       "discoveredAt": "2026-12-16T22:13:26.414Z",
@@ -590,17 +679,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_0c9559414c2ca34eac0a",
+      "id": "cand_b7e235c79d183b04f6be",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9931156",
-      "title": "未談妥輝達擔保融資 新雲端 Nscale 資料中心暫停工 取消165億美元併購 | 國際焦點 | 國際 | 經濟日報",
-      "description": "英國新興雲端業者Nscale資金吃緊，除放棄16.5億美元的收購案外，又因融資未到位，準備暫停美國西維吉尼亞州一座資料中心的興建工程，可能牽動Anthropic六年450億美元合約。",
-      "publishedAt": "2026-12-10T01:27:14.742Z",
-      "discoveredAt": "2026-12-10T01:27:14.742Z",
+      "url": "https://money.udn.com/money/story/5599/9945113?from=edn_maintab_index",
+      "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由台積電代工 | 國際焦點 | 國際 | 經濟日報",
+      "description": "馬斯克旗下SpaceX據傳正和博通（Broadcom）合作開發人工智慧（AI）晶片，並計劃委由台積電（2330）代工，可望降低SpaceX對輝達（NVIDIA）的依賴。",
+      "publishedAt": "2026-12-17T02:29:37.647Z",
+      "discoveredAt": "2026-12-17T02:29:37.647Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -615,8 +704,35 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_061f7405e31f57149d9d",
+      "sourceLastModified": "2026-12-17T01:07:31.202Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "publishedAt": "2026-12-17T01:07:31.202Z",
+      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -700,39 +816,12 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-16T22:06:52.907Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-16T22:06:52.907Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -754,7 +843,7 @@
         "enterprise"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -970,37 +1059,8 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_9d38f794b80600cb4d9a",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/blog/3023746",
-      "title": "張忠謀談台積電海外布局！美國廠成本高一倍，營運核心仍在台灣－中央社｜商周",
-      "description": "台積電創辦人張忠謀接受《哈佛商業評論》專訪，坦言美國廠產品單位成本較台灣高約一倍，但營運核心仍在台灣。他也談及全球化、矽盾、AI泡沫及企業領導者應具備的特質。",
-      "publishedAt": "2026-12-10T10:06:39+08:00",
-      "discoveredAt": "2026-12-11T07:58:12.221Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 50,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_26d8fdede1175e6a19c9",
-      "sourceLastModified": "2026-12-16T20:52:04.077Z",
+      "sourceLastModified": "2026-12-16T22:43:35.940Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1017,7 +1077,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1027,7 +1087,7 @@
     },
     {
       "id": "cand_370bb157078b342ba584",
-      "sourceLastModified": "2026-12-16T20:51:56.243Z",
+      "sourceLastModified": "2026-12-16T22:43:30.844Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1071,7 +1131,7 @@
         "enterprise"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1250,6 +1310,141 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_4d407b822aa3463e0a96",
+      "sourceLastModified": "2026-12-17T02:26:33.044Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "publishedAt": "2026-12-17T02:26:33.044Z",
+      "discoveredAt": "2026-12-15T07:12:47.645Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 100,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_440d34687694164dab79",
+      "sourceLastModified": "2026-12-16T22:43:52.652Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment",
+      "title": "Corrupt Comment: Anti-corruption foundation criticism",
+      "description": "OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption foundation and related figures.",
+      "publishedAt": "2026-12-16T22:43:52.652Z",
+      "discoveredAt": "2026-10-06T00:21:45.533Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_aee3cecb6177282fdaec",
+      "sourceLastModified": "2026-12-16T22:43:45.628Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
+      "title": "“Tech and Tariffs” Campaign: Influence activity targeting US tech policy",
+      "description": "OpenAI banned likely PRC-origin accounts using AI to create comments and cartoons about US tech policy, tariffs, and trade restrictions.",
+      "publishedAt": "2026-12-16T22:43:45.628Z",
+      "discoveredAt": "2026-09-16T21:30:02.391Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_53a630a7b4f358bdc477",
+      "sourceLastModified": "2026-12-16T22:43:45.533Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
+      "title": "Cyber threat actors: AI-assisted intrusion research",
+      "description": "OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.",
+      "publishedAt": "2026-12-16T22:43:45.533Z",
+      "discoveredAt": "2026-09-23T00:41:28.041Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_7bb018ab82cb96acc026",
+      "sourceLastModified": "2026-12-16T22:43:43.774Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
+      "title": "Operation “Sneer Review”: China-origin influence activity",
+      "description": "OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media influencer and related US topics.",
+      "publishedAt": "2026-12-16T22:43:43.774Z",
+      "discoveredAt": "2026-09-16T18:23:25.625Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_4f16bdca8981b251e81d",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1281,7 +1476,7 @@
     },
     {
       "id": "cand_19f4adfef9b3b974b1d6",
-      "sourceLastModified": "2026-12-16T20:52:12.161Z",
+      "sourceLastModified": "2026-12-16T22:43:43.306Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1298,7 +1493,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 90,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1308,7 +1503,7 @@
     },
     {
       "id": "cand_4aa4020356e8526f2262",
-      "sourceLastModified": "2026-12-16T20:52:11.983Z",
+      "sourceLastModified": "2026-12-16T22:43:34.605Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1325,7 +1520,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 90,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1335,7 +1530,7 @@
     },
     {
       "id": "cand_679b44dc977567ba8a4f",
-      "sourceLastModified": "2026-12-16T20:52:10.874Z",
+      "sourceLastModified": "2026-12-16T22:43:34.423Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1352,7 +1547,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 90,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1389,7 +1584,7 @@
     },
     {
       "id": "cand_b58b22ca24c7128aed60",
-      "sourceLastModified": "2026-12-16T20:52:07.604Z",
+      "sourceLastModified": "2026-12-16T22:43:29.720Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1406,7 +1601,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 90,
       "sourceQualityScore": 96,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1445,35 +1640,8 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_aee3cecb6177282fdaec",
-      "sourceLastModified": "2026-12-16T20:51:57.202Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
-      "title": "“Tech and Tariffs” Campaign: Influence activity targeting US tech policy",
-      "description": "OpenAI banned likely PRC-origin accounts using AI to create comments and cartoons about US tech policy, tariffs, and trade restrictions.",
-      "publishedAt": "2026-12-16T13:37:06.347Z",
-      "discoveredAt": "2026-09-16T21:30:02.391Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 82,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_75552ead112a11329e68",
-      "sourceLastModified": "2026-12-16T20:51:51.030Z",
+      "sourceLastModified": "2026-12-16T22:43:32.768Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1490,34 +1658,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_53a630a7b4f358bdc477",
-      "sourceLastModified": "2026-12-16T20:51:58.590Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
-      "title": "Cyber threat actors: AI-assisted intrusion research",
-      "description": "OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.",
-      "publishedAt": "2026-12-16T13:37:04.602Z",
-      "discoveredAt": "2026-09-23T00:41:28.041Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1583,151 +1724,6 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_03952150a4645408e5a8",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9941249?from=edn_hottest_index",
-      "title": "輝達百億大單生變？驚傳已通知中國客戶暫停出貨多款合規 AI 晶片",
-      "description": "",
-      "publishedAt": "2026-12-16T02:57:57.811Z",
-      "discoveredAt": "2026-12-16T02:57:57.811Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_4b683294109e78291b27",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5629/9942365?from=edn_course_index",
-      "title": "盧希鵬 / 台灣科技大學資訊管理系特聘教授 C2B2B 逆商業 AI 時代的來臨",
-      "description": "",
-      "publishedAt": "2026-12-16T02:57:57.811Z",
-      "discoveredAt": "2026-12-16T02:57:57.811Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_6cbd1f388838a463de63",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/indep/1008302",
-      "title": "卡關風險提前預警！DHL如何用AI導入物流場景，有效化解關稅、清關難題？",
-      "description": "",
-      "publishedAt": "2026-12-16T02:57:57.811Z",
-      "discoveredAt": "2026-12-16T02:57:57.811Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ebdc8b2094313ae8cc9b",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/blog/3023781",
-      "title": "2027全球經濟8大變數！AI泡沫、台海戰爭⋯彭博示警台灣恐受重創",
-      "description": "",
-      "publishedAt": "2026-12-16T02:57:57.811Z",
-      "discoveredAt": "2026-12-16T02:57:57.811Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_87f09b1797bf94c7e572",
-      "sourceLastModified": "2026-12-16T20:52:00.062Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025",
-      "title": "Operation “Stop News”: Recidivist influence activity",
-      "description": "OpenAI banned accounts linked to a Russia-origin operation we dubbed “Stop News”, using AI to generate recidivist influence content targeting Africa and the UK.",
-      "publishedAt": "2026-12-16T02:40:50.935Z",
-      "discoveredAt": "2026-09-16T18:23:25.625Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

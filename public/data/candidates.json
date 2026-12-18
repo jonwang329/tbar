@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-18T15:24:04.557Z",
+  "updatedAt": "2026-12-18T19:56:08.103Z",
   "candidates": [
+    {
+      "id": "cand_4a7c94a4b62315a4194a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/124921/9947848?from=index_special_cards",
+      "title": "AI泡沫破滅之日1／比網路泡沫更痛？AI投資若崩盤 美國恐陷衰退 亞洲經濟首當其衝 | 專題報導 | 專題 | 經濟日報",
+      "description": "全球人工智慧（AI）熱潮正遭遇利率攀升、電力與供應產能受限等阻礙，如今還多了政治與監管阻力，在在引發AI泡沫破滅的憂慮。",
+      "publishedAt": "2026-12-18T19:55:52.129Z",
+      "discoveredAt": "2026-12-18T19:55:52.129Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_1cf2a731d411f576b627",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9949655?from=edn_newest_index",
+      "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈 | 國際焦點 | 國際 | 經濟日報",
+      "description": "三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）...",
+      "publishedAt": "2026-12-18T19:55:52.129Z",
+      "discoveredAt": "2026-12-18T19:55:52.129Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_1e7a56e127e6ac219e77",
       "sourceId": "wechat-curated",
@@ -796,6 +856,60 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_061f7405e31f57149d9d",
+      "sourceLastModified": "2026-12-18T17:32:38.295Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "publishedAt": "2026-12-18T17:32:38.295Z",
+      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_fa311c54de0986ab3ae3",
+      "sourceLastModified": "2026-12-18T16:39:02.487Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/mixi",
+      "title": "MIXI reimagines communication with ChatGPT",
+      "description": "Discover how MIXI, a leader in digital entertainment and lifestyle services in Japan, uses ChatGPT Enterprise to transform productivity, boost AI adoption across teams, and create a secure environment for innovation.",
+      "publishedAt": "2026-12-18T16:39:02.487Z",
+      "discoveredAt": "2026-10-21T22:16:50.180Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_a734695070afe82af9e0",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -833,7 +947,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9949449?from=edn_maintab_index",
-      "title": "想查到祖宗十八代？輝達正要求AI雲端服務商監管其客戶的客戶 | 國際焦點 | 國際 | 經濟日報",
+      "title": "想查到祖宗十八代？輝達正要求AI雲端服務商監管其客戶的客戶 2026-12-18 22:51",
       "description": "在本月初舉行的參議院銀行委員會聽證會上，輝達（Nvidia）執行長黃仁勳表示，晶片製造商要掌握供應鏈下游數層之外究竟是誰在使用其晶片，幾乎是「不可能的任務」，但現在該公司正試圖做到這件事。",
       "publishedAt": "2026-12-18T15:23:49.808Z",
       "discoveredAt": "2026-12-18T15:23:49.808Z",
@@ -847,7 +961,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -877,39 +991,12 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-18T14:13:56.965Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-18T14:13:56.965Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 95,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -1023,7 +1110,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1388,6 +1475,33 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_e301021d0acf0deaa3d5",
+      "sourceLastModified": "2026-12-18T16:38:41.143Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/unify",
+      "title": "Unify engineers growth by using the right model for every task",
+      "description": "Unify, an AI-powered GTM platform, uses OpenAI’s o3, GPT-4.1, and CUA to automate prospecting, research, and outreach. With hyper-personalized messaging and an always-on workflow, Unify helps teams generate pipeline at scale while focusing on high-impact customer interactions.",
+      "publishedAt": "2026-12-18T16:38:41.143Z",
+      "discoveredAt": "2026-09-10T22:30:47.916Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_370bb157078b342ba584",
       "sourceLastModified": "2026-12-18T08:55:01.470Z",
       "sourceId": "openai-news",
@@ -1623,131 +1737,12 @@
         "data center"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 82,
       "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_410ec00f251aefeb9fd4",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/indep/1008330",
-      "title": "中信銀行獲頒「2026國家人才發展獎」傑出個案獎，推動「AI驅動職系重構」，打造金融業AI人才發展體系｜商周",
-      "description": "中信銀行榮獲獲勞動部主辦「2026國家人才發展獎」傑出個案獎，為本屆唯一獲獎之金融業者。",
-      "publishedAt": "2026-12-14T00:00:00+08:00",
-      "discoveredAt": "2026-12-15T07:12:47.645Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 50,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9984d0bd5c694985ea73",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9936680?from=edn_maintab_index",
-      "title": "大摩：美中 AI 競賽明年將進入關鍵期 恐重燃貿易戰 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國總統川普日前宣布將延長美中貿易休兵，但據日媒報導，美中人工智慧（AI）安全高層會談已陷入停滯，摩根士丹利（大摩）也警告，美中AI競賽將在2027年進入關鍵階段，若美國在前沿AI取得領先優勢，恐促使北京限制關鍵礦物出口，重燃雙方貿易戰火。",
-      "publishedAt": "2026-12-13T06:14:49.524Z",
-      "discoveredAt": "2026-12-13T06:14:49.524Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_5af31b2f3c85063cdcad",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9935313?from=edn_maintab_index",
-      "title": "台塑、富邦強強聯手 進軍 AI 基建 共同建設大型運算中心 | 產業熱點 | 產業 | 經濟日報",
-      "description": "台塑集團與富邦金控強強聯手，進軍人工智慧（AI）基礎建設。瞄準人工智慧運算中心需求商機，台化、南亞昨（11）日宣布，兩家公司合計斥資43.5億元，參與富邦金控子公司「富邦智能運算公司」現金增資案，該公司登記資本總額達300億元。",
-      "publishedAt": "2026-12-12T01:25:27.570Z",
-      "discoveredAt": "2026-12-12T01:25:27.570Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_6233daba988c1e306f14",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9949474",
-      "title": "美股早盤／美光摔9%引爆賣壓 費半跌2% 分析師：科技股反彈恐曇花一現 | 美股動態 | 國際 | 經濟日報",
-      "description": "美股18日早盤三大指數上漲，但美光欠佳的展望削弱了對AI交易新湧現的樂觀情緒，",
-      "publishedAt": "2026-12-18T15:23:49.808Z",
-      "discoveredAt": "2026-12-18T15:23:49.808Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
       "leaderMatch": false
     }
   ]

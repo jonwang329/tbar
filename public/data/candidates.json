@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-19T08:22:07.186Z",
+  "updatedAt": "2026-12-19T14:26:05.949Z",
   "candidates": [
+    {
+      "id": "cand_dadfc8518c5e6d6f554b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5648/9944708",
+      "title": "AI威脅入門白領職缺 年輕人改學焊接、修車 連富二代也去洗車 | 熱門話題 | 要聞 | 經濟日報",
+      "description": "富裕國家的年輕人，很少像現在這樣對就業前景如此悲觀。即便在2008年金融海嘯或新冠疫情期間，美國年輕人對找到好工作的信心，都比現在高出許多。 經濟合作暨發展組織（OECD）成員國的青年失業率已從2023年中的10.3%升至11.2%；在加拿大，半數18至24歲年輕人擔心未來一年內會丟掉飯碗；在美國，22至27歲大學畢業生的失業率高於全國平均，這在過去幾乎前所未見。 學者指出，目前年輕人求職困難的主因還不能斷言是AI。不過，隨著AI迅速進步，法務助理、初級金融分析師等過去年輕人嚮往的入門白領職位，確實正面臨被取代的威脅。",
+      "publishedAt": "2026-12-19T14:25:52.272Z",
+      "discoveredAt": "2026-12-19T14:25:52.272Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f82da0a22f77b821736a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9950604?from=edn_maintab_index",
+      "title": "華許決心繼續升息對抗通膨 令華爾街投資機構驚惶失措 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國聯準會（Fed）主席華許與Fed決策官員最近發出決心對抗通膨，不惜干冒股市動盪的風險的訊號，顯示Fed面對股市人工智慧（AI）行情激烈震盪，仍準備繼續升息，令川普備感挫折，更令投資機構驚惶失挫。",
+      "publishedAt": "2026-12-19T14:25:52.272Z",
+      "discoveredAt": "2026-12-19T14:25:52.272Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_a10a53bac8bfb5cc809b",
       "sourceLastModified": null,
@@ -51,7 +111,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -78,7 +138,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -105,7 +165,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -279,7 +339,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -937,8 +997,38 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_1633e2b90d0f2336502b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9950688?from=edn_maintab_index",
+      "title": "輝達晶片「只租不賣」更好賺？分析師揭獲利盤算 | 美股動態 | 國際 | 經濟日報",
+      "description": "輝達（NVIDIA）為防止先進人工智慧（AI）晶片被走私到中國大陸，擬對部分海外雲端業者採取「只租不賣」的新商業模式。分析師指出，此舉可能讓輝達賺取更多利潤，但也伴隨新的風險。",
+      "publishedAt": "2026-12-19T14:25:52.272Z",
+      "discoveredAt": "2026-12-19T14:25:52.272Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-19T05:46:22.940Z",
+      "sourceLastModified": "2026-12-19T12:10:44.497Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -946,7 +1036,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "title": "AI use is accelerating. So is the gap between companies.",
       "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-19T05:46:22.940Z",
+      "publishedAt": "2026-12-19T12:10:44.497Z",
       "discoveredAt": "2026-12-16T22:13:26.414Z",
       "topics": [
         "AI",
@@ -982,7 +1072,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1641,7 +1731,7 @@
     },
     {
       "id": "cand_2f18306070d1d6638193",
-      "sourceLastModified": "2026-12-19T08:14:39.658Z",
+      "sourceLastModified": "2026-12-19T12:09:40.028Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1649,7 +1739,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "title": "From better models to faster inference with Etched",
       "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "publishedAt": "2026-12-19T08:14:39.658Z",
+      "publishedAt": "2026-12-19T12:09:40.028Z",
       "discoveredAt": "2026-12-18T23:24:06.832Z",
       "topics": [
         "AI",
@@ -1658,88 +1748,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e301021d0acf0deaa3d5",
-      "sourceLastModified": "2026-12-18T16:38:41.143Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/unify",
-      "title": "Unify engineers growth by using the right model for every task",
-      "description": "Unify, an AI-powered GTM platform, uses OpenAI’s o3, GPT-4.1, and CUA to automate prospecting, research, and outreach. With hyper-personalized messaging and an always-on workflow, Unify helps teams generate pipeline at scale while focusing on high-impact customer interactions.",
-      "publishedAt": "2026-12-18T16:38:41.143Z",
-      "discoveredAt": "2026-09-10T22:30:47.916Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_370bb157078b342ba584",
-      "sourceLastModified": "2026-12-18T08:55:01.470Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
-      "title": "Introducing the Teen Safety Blueprint",
-      "description": "Discover OpenAI’s Teen Safety Blueprint—a roadmap for building AI responsibly with safeguards, age-appropriate design, and collaboration to protect and empower young people online.",
-      "publishedAt": "2026-12-18T08:55:01.470Z",
-      "discoveredAt": "2026-10-17T00:48:21.031Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 82,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_a7ccdd5a7a0aacad167c",
-      "sourceLastModified": "2026-12-18T03:24:05.725Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/will-hurd-joins",
-      "title": "Will Hurd joins OpenAI’s board of directors",
-      "description": "OpenAI is committed to developing general-purpose artificial intelligence that benefits all humanity, and we believe that achieving our goal requires expertise in public policy as well as technology. So, we’re delighted to announce that Congressman Will Hurd has joined our board of directors.",
-      "publishedAt": "2026-12-18T03:24:05.725Z",
-      "discoveredAt": "2026-12-18T08:43:50.460Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 95,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

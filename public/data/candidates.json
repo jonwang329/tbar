@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-19T02:26:24.516Z",
+  "updatedAt": "2026-12-19T08:22:07.186Z",
   "candidates": [
+    {
+      "id": "cand_a10a53bac8bfb5cc809b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9950228?from=edn_maintab_index",
+      "title": "標普三天強彈6% 耶誕老人行情能否趁勢登場？周三通膨數據是關鍵 | 美股動態 | 國際 | 經濟日報",
+      "description": "人工智慧（AI）投資疑慮稍解，美股周五連續三天上漲，標普500指數三天來反彈約6%，創下去年4月關稅風暴以來最大三日漲幅，那斯達克綜合指數也脫離修正區。下周三公布的個人消費支出（PCE）物價指數，攸關市場對聯準會（Fed）明年升息的預期，也牽動美股能否趁勢展開下周四（24日）起的「耶誕老人行情」。",
+      "publishedAt": "2026-12-19T08:21:53.352Z",
+      "discoveredAt": "2026-12-19T08:21:53.352Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_2761692101be79868920",
       "sourceLastModified": "2026-12-19T02:07:02.329Z",
@@ -21,7 +51,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -48,7 +78,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -75,7 +105,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -907,6 +937,33 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_061f7405e31f57149d9d",
+      "sourceLastModified": "2026-12-19T05:46:22.940Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "publishedAt": "2026-12-19T05:46:22.940Z",
+      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_683aece0697148767cc1",
       "sourceLastModified": "2026-12-19T02:07:04.563Z",
       "sourceId": "openai-news",
@@ -925,34 +982,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 100,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-19T00:54:20.255Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-18T23:07:30.387Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -982,7 +1012,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1009,7 +1039,34 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_b6bd907d7578c10651b8",
+      "sourceLastModified": "2026-12-18T16:38:00.513Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/hibob",
+      "title": "HiBob turns 2,500 GPTs into product and team growth",
+      "description": "Discover how HiBob uses ChatGPT Enterprise and custom GPTs to scale AI adoption, boost revenue, streamline HR workflows, and deliver AI-powered features in the Bob platform.",
+      "publishedAt": "2026-12-18T16:38:00.513Z",
+      "discoveredAt": "2026-09-01T20:53:40.360Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1584,7 +1641,7 @@
     },
     {
       "id": "cand_2f18306070d1d6638193",
-      "sourceLastModified": "2026-12-19T02:25:28.859Z",
+      "sourceLastModified": "2026-12-19T08:14:39.658Z",
       "sourceId": "openai-news",
       "sourceName": "OpenAI News",
       "sourceKind": "primary",
@@ -1592,7 +1649,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "title": "From better models to faster inference with Etched",
       "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "publishedAt": "2026-12-19T02:25:28.859Z",
+      "publishedAt": "2026-12-19T08:14:39.658Z",
       "discoveredAt": "2026-12-18T23:24:06.832Z",
       "topics": [
         "AI",
@@ -1628,7 +1685,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1683,60 +1740,6 @@
       ],
       "countries": [],
       "freshnessScore": 90,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_2b623cce27ab96667544",
-      "sourceLastModified": "2026-12-19T01:40:05.251Z",
-      "sourceId": "anthropic-news",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "discoveredAt": "2026-12-19T02:26:09.785Z",
-      "topics": [
-        "AI",
-        "models",
-        "agents",
-        "enterprise"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_aa4884492a19a377606c",
-      "sourceLastModified": "2026-12-17T22:53:56.009Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/asana-browser-agent",
-      "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-      "description": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.",
-      "publishedAt": "2026-12-17T22:53:56.009Z",
-      "discoveredAt": "2026-10-09T18:59:20.418Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 100,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

@@ -1,7 +1,88 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-20T19:42:53.850Z",
+  "updatedAt": "2026-12-20T22:53:09.890Z",
   "candidates": [
+    {
+      "id": "cand_0215f891b3c3cebe1765",
+      "sourceLastModified": "2026-12-20T20:30:51.759Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+      "title": "Building advertising for the way people use AI",
+      "description": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
+      "publishedAt": "2026-12-20T20:30:51.759Z",
+      "discoveredAt": "2026-10-05T18:39:43.651Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_676014fe107b6b35b9e0",
+      "sourceLastModified": "2026-12-20T20:30:49.732Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/introducing-openai-frontier",
+      "title": "Introducing OpenAI Frontier",
+      "description": "OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.",
+      "publishedAt": "2026-12-20T20:30:49.732Z",
+      "discoveredAt": "2026-10-16T22:45:56.847Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_2761692101be79868920",
+      "sourceLastModified": "2026-12-20T20:30:48.654Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/introducing-openai-presence",
+      "title": "Introducing OpenAI Presence",
+      "description": "Introducing OpenAI Presence, a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents for customer and internal workflows.",
+      "publishedAt": "2026-12-20T20:30:48.654Z",
+      "discoveredAt": "2026-09-10T09:55:18.421Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
     {
       "id": "cand_276f1376ccaf197d74f8",
       "sourceLastModified": null,
@@ -30,60 +111,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_676014fe107b6b35b9e0",
-      "sourceLastModified": "2026-12-20T12:11:12.447Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/introducing-openai-frontier",
-      "title": "Introducing OpenAI Frontier",
-      "description": "OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.",
-      "publishedAt": "2026-12-20T12:11:12.447Z",
-      "discoveredAt": "2026-10-16T22:45:56.847Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 82,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_2761692101be79868920",
-      "sourceLastModified": "2026-12-20T12:11:04.497Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/introducing-openai-presence",
-      "title": "Introducing OpenAI Presence",
-      "description": "Introducing OpenAI Presence, a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents for customer and internal workflows.",
-      "publishedAt": "2026-12-20T12:11:04.497Z",
-      "discoveredAt": "2026-09-10T09:55:18.421Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 82,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -384,33 +411,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_0215f891b3c3cebe1765",
-      "sourceLastModified": "2026-12-20T12:11:01.987Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "title": "Building advertising for the way people use AI",
-      "description": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
-      "publishedAt": "2026-12-19T02:06:50.488Z",
-      "discoveredAt": "2026-10-05T18:39:43.651Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -1117,33 +1117,30 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_77527cfd8c4fe40b728b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
+      "id": "cand_683aece0697148767cc1",
+      "sourceLastModified": "2026-12-20T20:30:49.604Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9937574?from=edn_hottest_index",
-      "title": "周末精選／股市灰犀牛卻比黑天鵝更可怕！AI 資料中心遇「完美風暴」...台股接下來怎麼辦？",
-      "description": "",
-      "publishedAt": "2026-12-13T21:54:31.878Z",
-      "discoveredAt": "2026-12-13T21:54:31.878Z",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "title": "OpenAI for Healthcare",
+      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
+      "publishedAt": "2026-12-20T20:30:49.604Z",
+      "discoveredAt": "2026-10-20T13:01:30.650Z",
       "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
         "AI",
-        "data center"
+        "models",
+        "enterprise",
+        "infrastructure"
       ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -1154,7 +1151,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9952092?from=edn_maintab_index",
-      "title": "資安防護關鍵技術！QKD 躍明日之星 光通訊族群大啖商機 | 產業熱點 | 產業 | 經濟日報",
+      "title": "資安防護關鍵技術！QKD 躍明日之星 光通訊族群大啖商機 2026-12-21 02:18",
       "description": "AI與量子運算浪潮引爆資安防護商機，繼PQC（後量子密碼學）引爆熱潮後，國際大廠與歐洲正積極投入QKD（量子金鑰分發）技術，躍資安明日之星。",
       "publishedAt": "2026-12-20T19:42:41.690Z",
       "discoveredAt": "2026-12-20T19:42:41.690Z",
@@ -1168,7 +1165,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1184,7 +1181,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9952122?from=edn_maintab_index",
-      "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數 | 產業熱點 | 產業 | 經濟日報",
+      "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數 2026-12-21 02:00",
       "description": "華碩董事長施崇棠昨（20）日表示，因應美國政策，華碩AI伺服器已暫停出貨東南亞，但因需求很強，訂單與客戶持續增長，將轉到歐美市場，明年AI伺服器營收維持三位數成長目標不變。",
       "publishedAt": "2026-12-20T19:42:41.690Z",
       "discoveredAt": "2026-12-20T19:42:41.690Z",
@@ -1198,7 +1195,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1234,33 +1231,6 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_683aece0697148767cc1",
-      "sourceLastModified": "2026-12-20T12:11:04.991Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-for-healthcare",
-      "title": "OpenAI for Healthcare",
-      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
-      "publishedAt": "2026-12-20T12:11:04.991Z",
-      "discoveredAt": "2026-10-20T13:01:30.650Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 82,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -1462,7 +1432,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1761,6 +1731,33 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_35a3d325c9409bad8872",
+      "sourceLastModified": "2026-12-16T10:59:36.752Z",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic Newsroom",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "description": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "discoveredAt": "2026-12-16T02:57:57.811Z",
+      "topics": [
+        "AI",
+        "models",
+        "agents",
+        "enterprise"
+      ],
+      "countries": [],
+      "freshnessScore": 10,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-20T00:05:32.395Z",
+  "updatedAt": "2026-12-20T04:50:35.603Z",
   "candidates": [
+    {
+      "id": "cand_15e198ae98f5f63f9e2a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9950769?from=edn_hottest_index",
+      "title": "優必達遭納入美國實體管制清單 恐掀寒蟬效應 | 產業熱點 | 產業 | 經濟日報",
+      "description": "優必達為台灣創業家郭榮昌在2007年創立，由無線多媒體起家，後續將版圖延伸到雲端遊戲平台，全球知名的任天堂、SEGA、卡普空、近期風靡全球的GTA 6開發商母公司Take Two都是優必達客戶，AI崛起，優必達更獲得輝達約新台幣1億元策略性投資，衝刺AI算力服務，拓展新版圖。",
+      "publishedAt": "2026-12-20T04:50:23.481Z",
+      "discoveredAt": "2026-12-20T04:50:23.481Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_b1c67c42a2208a948380",
       "sourceLastModified": null,
@@ -10,7 +40,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9950820?from=edn_maintab_index",
-      "title": "2026年美股為何由盛轉衰？因為這4大教訓驚醒投資人",
+      "title": "2026年美股為何由盛轉衰？因為這4大教訓驚醒投資人 2026-12-19 23:24",
       "description": "過去三年來，股市投資人運用一套致勝公式賺得眉開眼笑：搭上科技股熱潮，跌了就逢低買進。在人工智慧（AI）股引領股市節節上漲、勢如破竹之際，市場集中化都不足為慮了，誰還在乎企業董事會結構、公司策略、維護股東權益這些枯燥乏味的事情？",
       "publishedAt": "2026-12-19T18:40:30.090Z",
       "discoveredAt": "2026-12-19T18:40:30.090Z",
@@ -24,7 +54,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -54,7 +84,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -84,7 +114,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -114,7 +144,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -231,7 +261,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -258,7 +288,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -285,7 +315,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -958,7 +988,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1027,6 +1057,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_23cc3041c444929c11ab",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/125086/9915952",
+      "title": "赴美一年存300萬元！騏億鑫從廠務冷衙門崛起 翻轉藍領身價 | AI藍領兵團 | 專題 | 經濟日報",
+      "description": "在台南安定區一片綠油油農田旁，一座鐵皮工廠矗立，這是騏億鑫（7848）的二次配預製廠，距離南科園區僅15分鐘車程，能快速將焊好半成品送進護國神山新廠進行組裝。 廠內工人忙碌地加工鐵管，一位工人戴上面罩焊接，火光此起彼落，另一頭工人在拋光焊點，這些彎曲的水管是二次配製程冷卻水系統中的重要管路，近年騏億鑫更往上做進主系統中的排水系統、製程真空系統、製程冷卻水等業務，由於水管內不能有雜質，否則會嚴重影響製程良率，客戶對焊接品質要求極高。 回專題：AI基建狂潮 藍領兵團出征 騏億鑫因為品質好，交期準確，製程冷卻水系統在一間龍頭半導體客戶新建案占有率高達五成，加上在二次配中拿到6項認證業務，監工熟悉各系統切換順序，使得騏億鑫受邀赴美參與建廠，已是客戶亞利桑那廠主系統跟二次配業務供應商。 最特別是，騏億鑫也首度取得美國廠EUV機台的ICT管路整合工程，一個半月就完成第一台裝機，現在又承接二廠4台，也凸顯二次配業者正積極從單一工程走向多元工程或統包工程商的角色。 一位同業解釋，台灣半導體大廠習慣高強度掌控工程（自己當統包），會將二次配10多項工程發配不同業者，但到美國或日本，當地都是二次配",
+      "publishedAt": "2026-12-20T04:50:23.481Z",
+      "discoveredAt": "2026-12-20T04:50:23.481Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_57242b11a3b59e5ce1df",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1048,7 +1108,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1078,7 +1138,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1108,7 +1168,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1138,7 +1198,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1165,7 +1225,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1192,7 +1252,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1679,66 +1739,6 @@
       "url": "https://money.udn.com/money/story/5612/9937893?from=edn_maintab_index",
       "title": "晶圓代工、IC 設計報價 明年Q1還會漲 半導體市場需求仍旺 | 產業熱點 | 產業 | 經濟日報",
       "description": "供應鏈傳出，台積電下季成熟製程價格漲幅約一成，IC設計業者反映成本，也將對客戶調價，網通晶片大廠瑞昱即為代表廠商之一。現階段AI市況雜音不斷，晶圓代工與IC設計明年第1季還是要漲價，意味整體半導體市場需求仍旺，「還是處於賣方市場」，有助化解市場疑慮。",
-      "publishedAt": "2026-12-13T21:54:31.878Z",
-      "discoveredAt": "2026-12-13T21:54:31.878Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_82994ddb956c471c0198",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9937936?from=edn_maintab_index",
-      "title": "Google：破解比特幣…還做不到 加密幣市場鬆口氣 | 產業熱點 | 產業 | 經濟日報",
-      "description": "Google量子運算團隊（Google Quantum AI）發表最新論文，證實比特幣理論上可被破解，但以目前的量子電腦技術還無法做到，加密貨幣市場鬆口氣，迎來一波反彈。不過隨理論性破解方法問世，台廠也開始提早布局，研發後量子密碼（PQC）加密技術，力旺、普鴻、創泓、華電網等資安軟硬體業者持續衝刺。",
-      "publishedAt": "2026-12-13T21:54:31.878Z",
-      "discoveredAt": "2026-12-13T21:54:31.878Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_06c19972cea7878585cb",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9937939?from=edn_maintab_index",
-      "title": "AI 市場雜音不斷 記憶體盛況看見消退跡象 將牽動南亞科、華邦等後市 | 產業熱點 | 產業 | 經濟日報",
-      "description": "AI市場雜音不斷，即便晶圓代工、IC設計下季報價仍將上漲，記憶體價格卻可能開始出現「漲勢趨緩」甚至「漲不動」的狀況。半導體研究機構SemiAnalysis最新報告示警，AI客戶已減少記憶體廠採購量，一線記憶體廠毛利率衝90%的盛況恐難持久。",
       "publishedAt": "2026-12-13T21:54:31.878Z",
       "discoveredAt": "2026-12-13T21:54:31.878Z",
       "topics": [

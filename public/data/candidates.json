@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-20T04:50:35.603Z",
+  "updatedAt": "2026-12-20T10:31:08.728Z",
   "candidates": [
+    {
+      "id": "cand_ea5b10945433541743e1",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9951657",
+      "title": "把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂 | 國際焦點 | 國際 | 經濟日報",
+      "description": "從2020年至今，台積電在美國累計投資承諾已飆升至2,650億美元，尤其在強大供應鏈群聚效應與當地既有產業基礎的雙重引擎下，鳳凰城這座「沙漠之城」正逐漸蛻變為美國「晶片之都」，亞利桑那州也躍升為決定美國AI競賽勝負的核心戰場。",
+      "publishedAt": "2026-12-20T10:30:59.149Z",
+      "discoveredAt": "2026-12-20T10:30:59.149Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_fa018c8dc964f0098129",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9951657?from=edn_maintab_index",
+      "title": "把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂 | 國際焦點 | 國際 | 經濟日報",
+      "description": "從2020年至今，台積電在美國累計投資承諾已飆升至2,650億美元，尤其在強大供應鏈群聚效應與當地既有產業基礎的雙重引擎下，鳳凰城這座「沙漠之城」正逐漸蛻變為美國「晶片之都」，亞利桑那州也躍升為決定美國AI競賽勝負的核心戰場。",
+      "publishedAt": "2026-12-20T10:30:59.149Z",
+      "discoveredAt": "2026-12-20T10:30:59.149Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_15e198ae98f5f63f9e2a",
       "sourceLastModified": null,
@@ -10,7 +70,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9950769?from=edn_hottest_index",
-      "title": "優必達遭納入美國實體管制清單 恐掀寒蟬效應 | 產業熱點 | 產業 | 經濟日報",
+      "title": "優必達遭納入美國實體管制清單 恐掀寒蟬效應",
       "description": "優必達為台灣創業家郭榮昌在2007年創立，由無線多媒體起家，後續將版圖延伸到雲端遊戲平台，全球知名的任天堂、SEGA、卡普空、近期風靡全球的GTA 6開發商母公司Take Two都是優必達客戶，AI崛起，優必達更獲得輝達約新台幣1億元策略性投資，衝刺AI算力服務，拓展新版圖。",
       "publishedAt": "2026-12-20T04:50:23.481Z",
       "discoveredAt": "2026-12-20T04:50:23.481Z",
@@ -24,7 +84,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -54,7 +114,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -84,7 +144,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -489,7 +549,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1108,7 +1168,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1138,7 +1198,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1695,63 +1755,6 @@
         "Taiwan"
       ],
       "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_35a3d325c9409bad8872",
-      "sourceLastModified": "2026-12-16T10:59:36.752Z",
-      "sourceId": "anthropic-news",
-      "sourceName": "Anthropic Newsroom",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "description": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "discoveredAt": "2026-12-16T02:57:57.811Z",
-      "topics": [
-        "AI",
-        "models",
-        "agents",
-        "enterprise"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_53eaefd00ae42e7314c9",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9937893?from=edn_maintab_index",
-      "title": "晶圓代工、IC 設計報價 明年Q1還會漲 半導體市場需求仍旺 | 產業熱點 | 產業 | 經濟日報",
-      "description": "供應鏈傳出，台積電下季成熟製程價格漲幅約一成，IC設計業者反映成本，也將對客戶調價，網通晶片大廠瑞昱即為代表廠商之一。現階段AI市況雜音不斷，晶圓代工與IC設計明年第1季還是要漲價，意味整體半導體市場需求仍旺，「還是處於賣方市場」，有助化解市場疑慮。",
-      "publishedAt": "2026-12-13T21:54:31.878Z",
-      "discoveredAt": "2026-12-13T21:54:31.878Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-20T15:48:00.487Z",
+  "updatedAt": "2026-12-20T19:42:53.850Z",
   "candidates": [
     {
       "id": "cand_276f1376ccaf197d74f8",
@@ -51,7 +51,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -78,7 +78,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1147,6 +1147,66 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_e8f077a7389fe0acb81a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9952092?from=edn_maintab_index",
+      "title": "資安防護關鍵技術！QKD 躍明日之星 光通訊族群大啖商機 | 產業熱點 | 產業 | 經濟日報",
+      "description": "AI與量子運算浪潮引爆資安防護商機，繼PQC（後量子密碼學）引爆熱潮後，國際大廠與歐洲正積極投入QKD（量子金鑰分發）技術，躍資安明日之星。",
+      "publishedAt": "2026-12-20T19:42:41.690Z",
+      "discoveredAt": "2026-12-20T19:42:41.690Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5e4f8da120f610e98841",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9952122?from=edn_maintab_index",
+      "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數 | 產業熱點 | 產業 | 經濟日報",
+      "description": "華碩董事長施崇棠昨（20）日表示，因應美國政策，華碩AI伺服器已暫停出貨東南亞，但因需求很強，訂單與客戶持續增長，將轉到歐美市場，明年AI伺服器營收維持三位數成長目標不變。",
+      "publishedAt": "2026-12-20T19:42:41.690Z",
+      "discoveredAt": "2026-12-20T19:42:41.690Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_4be0ecd56b2f08c2a6f4",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1195,7 +1255,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1429,7 +1489,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1456,7 +1516,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1685,66 +1745,6 @@
       "description": "輝達（NVIDIA）不僅是全球AI晶片龍頭，更扮演AI產業央行的角色。如今，隨著其他金主紛紛縮手，輝達面臨兩難。新興雲端合作夥伴的融資困境，牽動輝達明年近三成預估營收，但若加碼出錢相救，輝達自身承擔的財務風險也將愈來愈大。",
       "publishedAt": "2026-12-17T08:48:12.988Z",
       "discoveredAt": "2026-12-17T08:48:12.988Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_b7e235c79d183b04f6be",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9945113?from=edn_maintab_index",
-      "title": "馬斯克才說只和輝達合作 SpaceX 傳攜手博通自研 AI 晶片 由台積電代工 | 國際焦點 | 國際 | 經濟日報",
-      "description": "馬斯克旗下SpaceX據傳正和博通（Broadcom）合作開發人工智慧（AI）晶片，並計劃委由台積電（2330）代工，可望降低SpaceX對輝達（NVIDIA）的依賴。",
-      "publishedAt": "2026-12-17T02:29:37.647Z",
-      "discoveredAt": "2026-12-17T02:29:37.647Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_c0d302bb04b1e39cf568",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9944852?from=edn_maintab_index",
-      "title": "台日大突破 簽經濟架構協議 五大領域優先合作 | 政經焦點 | 要聞 | 經濟日報",
-      "description": "台灣與日本昨（16）日簽署「台日經濟架構協議」（EFA），雙方將在數位規範與資安、防災、綠色產業等五大優先領域展開合作，範圍涵蓋AI、半導體、量子科技等關鍵產業，未來並可就這些領域洽簽補充性特定協議，生效後納入EFA。",
-      "publishedAt": "2026-12-16T22:13:26.414Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
       "topics": [
         "Taiwan business",
         "investment",

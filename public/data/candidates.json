@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-22T19:37:15.384Z",
+  "updatedAt": "2026-12-22T23:57:19.924Z",
   "candidates": [
     {
       "id": "cand_f7d34a1c9a0bbd2382c6",
@@ -10,7 +10,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9956567?from=edn_maintab_index",
-      "title": "美加大科技管制要斷陸後路 從實體晶片管到雲端算力 | 國際焦點 | 國際 | 經濟日報",
+      "title": "美加大科技管制要斷陸後路 從實體晶片管到雲端算力 2026-12-23 02:44",
       "description": "美國對中國大陸的科技圍堵，正從「實體晶片」一路延伸至「雲端算力」。為防堵陸企透過租用美國境內資料中心「繞道突圍」，美方除了國會全票通過「出口管制現代化法案」，更醞釀明年揮出更凌厲的管制組合拳，試圖徹底斬斷北京取得高階AI算力所有後門。",
       "publishedAt": "2026-12-22T19:37:00.562Z",
       "discoveredAt": "2026-12-22T19:37:00.562Z",
@@ -24,7 +24,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -40,7 +40,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9956576?from=edn_maintab_index",
-      "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 | 產業熱點 | 產業 | 經濟日報",
+      "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 2026-12-23 02:33",
       "description": "路透引述知情人士報導，英特爾在大陸市場獲得新款AI晶片重大採購承諾，字節跳動、阿里巴巴和騰訊等大陸雲端大咖，已承諾購買逾200萬顆英特爾Crescent Island晶片，潛在商業價值逾200億美元。",
       "publishedAt": "2026-12-22T19:37:00.562Z",
       "discoveredAt": "2026-12-22T19:37:00.562Z",
@@ -54,7 +54,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -291,7 +291,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -318,7 +318,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1387,6 +1387,153 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_cfb9ecc61a62057ad5bd",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9956793",
+      "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌 | 美股動態 | 國際 | 經濟日報",
+      "description": "美股四大指數周二（22日）收黑，標普500和那斯達克指數終結連續四個交易日的上漲趨勢，輝達等大型晶片股領跌，費城半導體指數重挫4.5%。美國眾議院通過了晶片出口管制法案，此舉可能招致北京方面的反制，重新引發了對AI貿易的擔憂並對半導體類股帶來壓力。",
+      "publishedAt": "2026-12-22T23:57:04.592Z",
+      "discoveredAt": "2026-12-22T23:57:04.592Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_ad407cf71006f8a4e416",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9956793?from=edn_maintab_index",
+      "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌 | 美股動態 | 國際 | 經濟日報",
+      "description": "美股四大指數周二（22日）收黑，標普500和那斯達克指數終結連續四個交易日的上漲趨勢，輝達等大型晶片股領跌，費城半導體指數重挫4.5%。美國眾議院通過了晶片出口管制法案，此舉可能招致北京方面的反制，重新引發了對AI貿易的擔憂並對半導體類股帶來壓力。",
+      "publishedAt": "2026-12-22T23:57:04.592Z",
+      "discoveredAt": "2026-12-22T23:57:04.592Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_341f8c33feded20741ae",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9956721?from=edn_maintab_index",
+      "title": "標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失 | 美股動態 | 國際 | 經濟日報",
+      "description": "國際信用評級機構標準普爾今天將美國人工智慧（AI）晶片大廠輝達（Nvidia）的長期信用評等下調1級，由AA降至AA-，...",
+      "publishedAt": "2026-12-22T23:57:04.592Z",
+      "discoveredAt": "2026-12-22T23:57:04.592Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9bc0f0bbd6e17003f9f1",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9955572?from=edn_hottest_index",
+      "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國國會通過法案，進一步管制中國大陸取得高階人工智慧（AI）晶片和半導體設備。美中正設法延續得來不易的貿易休戰協議，此舉恐使雙方關係再度緊張。",
+      "publishedAt": "2026-12-22T23:57:04.592Z",
+      "discoveredAt": "2026-12-22T23:57:04.592Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e580d2bc8269e3a84c4f",
+      "sourceLastModified": "2026-12-22T22:19:30.069Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/holiday-extras",
+      "title": "Building a data-driven, efficient culture with AI",
+      "description": "Holiday Extras rolls out ChatGPT Enterprise across every team, boosting productivity by 500 hours weekly.",
+      "publishedAt": "2026-12-22T22:19:30.069Z",
+      "discoveredAt": "2026-08-14T22:53:52.286Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_5ea15113d46b24063e1d",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1394,7 +1541,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/11162/9956572?from=edn_maintab_index",
-      "title": "黃仁勳發年終員工信 輝達2027要從地球一路延伸到太空 | 科技產業 | 產業 | 經濟日報",
+      "title": "黃仁勳發年終員工信 輝達2027要從地球一路延伸到太空 2026-12-23 01:36",
       "description": "輝達執行長黃仁勳發出年終致員工信曝光，他提出2027年兩大戰略目標，點名貨櫃式AI運算系統DSX POD與太空運算平台Kyber Galaxy將帶領輝達邁向新的疆界：從地球上的AI工廠，一路延伸至太空運算，並允諾「我會全力以赴」。",
       "publishedAt": "2026-12-22T19:37:00.562Z",
       "discoveredAt": "2026-12-22T19:37:00.562Z",
@@ -1408,7 +1555,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1495,7 +1642,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1616,153 +1763,6 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_43773965c6ae060ba6e7",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9954167?from=edn_maintab_index",
-      "title": "OpenAI 籌錢難 算力擴張恐受阻 牽動鴻海、廣達等協力廠出貨 | 產業熱點 | 產業 | 經濟日報",
-      "description": "OpenAI籌錢愈來愈難。繼股權募資碰壁後，貸款機構也因日益擔心這家ChatGPT開發商的償債能力，收緊以晶片為擔保的融資條件。若銀彈籌措不順，恐拖累OpenAI擴張算力腳步，進而降低對鴻海、廣達、緯創等協力廠拉貨力道，不利產業發展。",
-      "publishedAt": "2026-12-21T23:49:31.222Z",
-      "discoveredAt": "2026-12-21T23:49:31.222Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_683aece0697148767cc1",
-      "sourceLastModified": "2026-12-21T19:58:20.888Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-for-healthcare",
-      "title": "OpenAI for Healthcare",
-      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
-      "publishedAt": "2026-12-21T19:58:20.888Z",
-      "discoveredAt": "2026-10-20T13:01:30.650Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_bcdec6f377f5e07f3823",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9954255?from=edn_maintab_index",
-      "title": "OpenAI 和 Anthropic 傳洽談以上億美元出售未公開AI模型的使用權 | 國際焦點 | 國際 | 經濟日報",
-      "description": "Axios引述知情人士報導，OpenAI與Anthropic已對潛在的合作夥伴拋出一個構想，擬以較高費用出售具備強大新能力、尚未公開發布的前沿AI模型的使用權限，顯示兩家公司在營運模式正進行重大改變。",
-      "publishedAt": "2026-12-21T17:44:07.829Z",
-      "discoveredAt": "2026-12-21T17:44:07.829Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e8f077a7389fe0acb81a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9952092?from=edn_maintab_index",
-      "title": "資安防護關鍵技術！QKD 躍明日之星 光通訊族群大啖商機 2026-12-21 02:18",
-      "description": "AI與量子運算浪潮引爆資安防護商機，繼PQC（後量子密碼學）引爆熱潮後，國際大廠與歐洲正積極投入QKD（量子金鑰分發）技術，躍資安明日之星。",
-      "publishedAt": "2026-12-20T19:42:41.690Z",
-      "discoveredAt": "2026-12-20T19:42:41.690Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_5e4f8da120f610e98841",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9952122?from=edn_maintab_index",
-      "title": "華碩董事長施崇棠信心足 明年 AI 伺服器營收拚增三位數 2026-12-21 02:00",
-      "description": "華碩董事長施崇棠昨（20）日表示，因應美國政策，華碩AI伺服器已暫停出貨東南亞，但因需求很強，訂單與客戶持續增長，將轉到歐美市場，明年AI伺服器營收維持三位數成長目標不變。",
-      "publishedAt": "2026-12-20T19:42:41.690Z",
-      "discoveredAt": "2026-12-20T19:42:41.690Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,

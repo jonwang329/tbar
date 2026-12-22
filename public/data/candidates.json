@@ -1,7 +1,127 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-21T23:49:49.263Z",
+  "updatedAt": "2026-12-22T04:59:00.329Z",
   "candidates": [
+    {
+      "id": "cand_31ee26953e70af2ee3be",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9954928",
+      "title": "陸企不用走私！美媒揭在美合法租算力 微軟、谷歌、亞馬遜都曾出租 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國11月限制中國大陸企業透過海外資料中心使用輝達高階晶片，商務部正研擬新規，將管制範圍擴及美國境內資料中心。CBS新聞21日披露，陸企一直利用現行法律漏洞，直接透過美國境內資料中心取得輝達先進晶片的算力，用於人工智慧（AI）專案。",
+      "publishedAt": "2026-12-22T04:58:48.283Z",
+      "discoveredAt": "2026-12-22T04:58:48.283Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_31e17a39193d35679aa6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9955070?from=edn_maintab_index",
+      "title": "AI 投資疑慮升溫！生醫股成避風港？浩鼎逾4,000張排隊搶買、6檔攻漲停 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股近期震盪加劇，部分資金輪動轉向防禦型族群，生技醫療股22日逆勢點火！浩鼎（4174）、中裕（4147）、醫揚（6569）、強生*（4747）、欣大健康（4198）一度同步攻上漲停，北極星藥業-KY（6550）也頻頻亮燈，承業醫（4164）、藥華藥（6446）、漢達（6620）、中天（4128）、合一（4743）等同步走揚，上市生技醫療類股指數盤中漲幅超過2%，成為盤面焦點之一。",
+      "publishedAt": "2026-12-22T04:58:48.283Z",
+      "discoveredAt": "2026-12-22T04:58:48.283Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_c177909cc92316e3fde9",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9954928?from=edn_maintab_index",
+      "title": "陸企不用走私！美媒揭在美合法租算力 微軟、谷歌、亞馬遜都曾出租 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國11月限制中國大陸企業透過海外資料中心使用輝達高階晶片，商務部正研擬新規，將管制範圍擴及美國境內資料中心。CBS新聞21日披露，陸企一直利用現行法律漏洞，直接透過美國境內資料中心取得輝達先進晶片的算力，用於人工智慧（AI）專案。",
+      "publishedAt": "2026-12-22T04:58:48.283Z",
+      "discoveredAt": "2026-12-22T04:58:48.283Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_400b9d1490378a2a71ea",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9954716?from=edn_maintab_index",
+      "title": "AI 盛宴明年還要借近兆美元 晶片資料中心融資翻倍 連算力租金恐都要漲 2026-12-22 10:03",
+      "description": "",
+      "publishedAt": "2026-12-22T04:58:48.283Z",
+      "discoveredAt": "2026-12-22T04:58:48.283Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_f7b7b9953fef95ac507d",
       "sourceLastModified": null,
@@ -81,7 +201,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -108,7 +228,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1207,6 +1327,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_84c123d69e7c68a2d932",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/125086/9915956",
+      "title": "怕缺工！半導體大廠開誓師大會搶人 信紘科靠統包策略突圍 | AI藍領兵團 | 專題 | 經濟日報",
+      "description": "信紘科技在晶圓代工龍頭廠內二次配化學與氣體供應系統市占率高達八到九成，從單一工程起家，2022年跨入機電空調領域，朝統包邁進，目前已取得美商記憶體大廠苗栗銅鑼廠二次配統包業務，這家二次配大廠要如何跟同業化敵為友？ 信紘從化學品供應系統（CDS）、氣體供應系統（GDS）、研磨液供應系統（SDS）起家，2012年成立化學分析、氣體分析及半透膜實驗室，投入特殊廢液處理及製程機能水研發，成功切入前段黃光製程，2019年更拿下半導體龍頭製程機能水技術Golden認證。 經過兩年籌備，2022 年信紘正式成立機電空調事業部，跨入主系統機電統包及二次配統包領域，共同執行長龔楚喬指出，信紘長期的核心目標就是「跨產業、跨工種走向統包工程商（GC）」。 回專題：AI基建狂潮 藍領兵團出征 小辭典：二次配 二次配是AI基建工程中金額雖小但至關重要的項目，在主系統（MEP）及無塵室完工後，上億元的蝕刻機、EUV機台定位前後，水、電、氣等猶如血管、神經、肌肉的管路必須精準連接，牽扯到管線布局、流體氣體壓力跟極限潔淨度，機台才能順利運轉。 從水、電、氣體、化學品、真空、廢排氣、廢排水、訊號傳輸到機台基座等",
+      "publishedAt": "2026-12-22T04:58:48.283Z",
+      "discoveredAt": "2026-12-22T04:58:48.283Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_497ad92542b88faf15f8",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1345,7 +1495,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1372,7 +1522,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1613,150 +1763,6 @@
         "Taiwan"
       ],
       "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1633e2b90d0f2336502b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9950688?from=edn_maintab_index",
-      "title": "輝達晶片「只租不賣」更好賺？分析師揭獲利盤算 2026-12-19 21:32",
-      "description": "輝達（NVIDIA）為防止先進人工智慧（AI）晶片被走私到中國大陸，擬對部分海外雲端業者採取「只租不賣」的新商業模式。分析師指出，此舉可能讓輝達賺取更多利潤，但也伴隨新的風險。",
-      "publishedAt": "2026-12-19T14:25:52.272Z",
-      "discoveredAt": "2026-12-19T14:25:52.272Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 50,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_4a7c94a4b62315a4194a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124921/9947848?from=index_special_cards",
-      "title": "AI泡沫破滅之日",
-      "description": "全球人工智慧（AI）熱潮正遭遇利率攀升、電力與供應產能受限等阻礙，如今還多了政治與監管阻力，在在引發AI泡沫破滅的憂慮。",
-      "publishedAt": "2026-12-18T19:55:52.129Z",
-      "discoveredAt": "2026-12-18T19:55:52.129Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 30,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_fa311c54de0986ab3ae3",
-      "sourceLastModified": "2026-12-18T16:39:02.487Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/mixi",
-      "title": "MIXI reimagines communication with ChatGPT",
-      "description": "Discover how MIXI, a leader in digital entertainment and lifestyle services in Japan, uses ChatGPT Enterprise to transform productivity, boost AI adoption across teams, and create a secure environment for innovation.",
-      "publishedAt": "2026-12-18T16:39:02.487Z",
-      "discoveredAt": "2026-10-21T22:16:50.180Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_b6bd907d7578c10651b8",
-      "sourceLastModified": "2026-12-18T16:38:00.513Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/hibob",
-      "title": "HiBob turns 2,500 GPTs into product and team growth",
-      "description": "Discover how HiBob uses ChatGPT Enterprise and custom GPTs to scale AI adoption, boost revenue, streamline HR workflows, and deliver AI-powered features in the Bob platform.",
-      "publishedAt": "2026-12-18T16:38:00.513Z",
-      "discoveredAt": "2026-09-01T20:53:40.360Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_a734695070afe82af9e0",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9949449",
-      "title": "想查到祖宗十八代？輝達正要求AI雲端服務商監管其客戶的客戶 | 國際焦點 | 國際 | 經濟日報",
-      "description": "在本月初舉行的參議院銀行委員會聽證會上，輝達（Nvidia）執行長黃仁勳表示，晶片製造商要掌握供應鏈下游數層之外究竟是誰在使用其晶片，幾乎是「不可能的任務」，但現在該公司正試圖做到這件事。",
-      "publishedAt": "2026-12-18T15:23:49.808Z",
-      "discoveredAt": "2026-12-18T15:23:49.808Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,

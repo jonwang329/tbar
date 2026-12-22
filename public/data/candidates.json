@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-22T04:59:00.329Z",
+  "updatedAt": "2026-12-22T12:35:22.280Z",
   "candidates": [
+    {
+      "id": "cand_9c3f89fa62f605edd62f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9956117?from=edn_maintab_index",
+      "title": "AI 網攻引爆紙本復甦？影印機大廠全錄飆漲42% 這些公司也可能意外受惠 | 美股動態 | 國際 | 經濟日報",
+      "description": "網路攻擊激增，各家企業正加強應對這類威脅，意外成為紙本復甦的動力。在X上以KawzInvests之名發文的匿名分析師把這股趨勢戲稱為「大紙張超級周期」（Big Paper supercycle），並以開玩笑的方式挑選九檔相關概念股，建議納入2027年投資組合，包含紙廠Sylvamo、惠普（HP）、柯達（Kodak）與Iron Mountain等公司。",
+      "publishedAt": "2026-12-22T12:34:52.602Z",
+      "discoveredAt": "2026-12-22T12:34:52.602Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_31ee26953e70af2ee3be",
       "sourceLastModified": null,
@@ -201,7 +231,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -228,7 +258,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -285,7 +315,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -789,7 +819,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1297,36 +1327,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_6afc94d54d9a6165b67c",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9941231",
-      "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選 | 市場焦點 | 證券 | 經濟日報",
-      "description": "隨半導體產業成長趨緩，法人認為，2027年將出現AI ASIC出貨量可望超越 GPU等六大趨勢，首選個股包括台積電（2330）、聯發科（2454）、日月光投控（3711）、中砂（1560）、南亞科（2408）、研華（2395）、創意（3443）、世芯-KY（3661）、頎邦（6147）、穎崴（6515）及旺矽（6223）。",
-      "publishedAt": "2026-12-15T07:12:47.645Z",
-      "discoveredAt": "2026-12-15T07:12:47.645Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_84c123d69e7c68a2d932",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1495,7 +1495,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1522,7 +1522,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,

@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-22T12:35:22.280Z",
+  "updatedAt": "2026-12-22T19:37:15.384Z",
   "candidates": [
+    {
+      "id": "cand_f7d34a1c9a0bbd2382c6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9956567?from=edn_maintab_index",
+      "title": "美加大科技管制要斷陸後路 從實體晶片管到雲端算力 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國對中國大陸的科技圍堵，正從「實體晶片」一路延伸至「雲端算力」。為防堵陸企透過租用美國境內資料中心「繞道突圍」，美方除了國會全票通過「出口管制現代化法案」，更醞釀明年揮出更凌厲的管制組合拳，試圖徹底斬斷北京取得高階AI算力所有後門。",
+      "publishedAt": "2026-12-22T19:37:00.562Z",
+      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_6c68459247cfdbac63bc",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9956576?from=edn_maintab_index",
+      "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 | 產業熱點 | 產業 | 經濟日報",
+      "description": "路透引述知情人士報導，英特爾在大陸市場獲得新款AI晶片重大採購承諾，字節跳動、阿里巴巴和騰訊等大陸雲端大咖，已承諾購買逾200萬顆英特爾Crescent Island晶片，潛在商業價值逾200億美元。",
+      "publishedAt": "2026-12-22T19:37:00.562Z",
+      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_9c3f89fa62f605edd62f",
       "sourceLastModified": null,
@@ -315,7 +375,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1327,6 +1387,123 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_5ea15113d46b24063e1d",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/11162/9956572?from=edn_maintab_index",
+      "title": "黃仁勳發年終員工信 輝達2027要從地球一路延伸到太空 | 科技產業 | 產業 | 經濟日報",
+      "description": "輝達執行長黃仁勳發出年終致員工信曝光，他提出2027年兩大戰略目標，點名貨櫃式AI運算系統DSX POD與太空運算平台Kyber Galaxy將帶領輝達邁向新的疆界：從地球上的AI工廠，一路延伸至太空運算，並允諾「我會全力以赴」。",
+      "publishedAt": "2026-12-22T19:37:00.562Z",
+      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f98b82582fe6a6ebdf78",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/11162/9956548?from=edn_maintab_index",
+      "title": "輝達攻太空 AI 太陽能廠嗨 元晶、聯合再生、茂迪沾光 | 科技產業 | 產業 | 經濟日報",
+      "description": "輝達執行長黃仁勳發出年終信向員工喊話，宣示輝達運算版圖將從地球上的AI工廠，延伸到太空運算。市場認為，太陽能是太空衛星的主要電力來源，太空AI一旦起飛，元晶、聯合再生、茂迪等供應鏈廠商可望直接受惠。",
+      "publishedAt": "2026-12-22T19:37:00.562Z",
+      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f88340f271bedd1b1722",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/122381/9955595?from=edn_VIP_index_side",
+      "title": "黃仁勳揭2027攻 AI 工廠與太空運算！靠哪兩大產品？哪些台廠沾商機？",
+      "description": "",
+      "publishedAt": "2026-12-22T19:37:00.562Z",
+      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_061f7405e31f57149d9d",
+      "sourceLastModified": "2026-12-22T15:04:13.207Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "publishedAt": "2026-12-22T15:04:13.207Z",
+      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 90,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_84c123d69e7c68a2d932",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1477,33 +1654,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-21T22:01:39.579Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-21T22:01:39.579Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 70,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_683aece0697148767cc1",
       "sourceLastModified": "2026-12-21T19:58:20.888Z",
       "sourceId": "openai-news",
@@ -1613,156 +1763,6 @@
         "Taiwan"
       ],
       "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_4be0ecd56b2f08c2a6f4",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9950775?from=edn_hottest_index",
-      "title": "美認定違規轉供先進半導體、AI 伺服器 國安黑名單驚見十家台廠 | 產業熱點 | 產業 | 經濟日報",
-      "description": "據聯邦公報18日公布的28頁文件，負責監督出口管制的美國商務部以國安及技術轉移風險疑慮為由，將47個對象列入出口管制實體清單。台灣共十家企業與兩名個人入列。",
-      "publishedAt": "2026-12-20T15:47:48.688Z",
-      "discoveredAt": "2026-12-20T15:47:48.688Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_23cc3041c444929c11ab",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/125086/9915952",
-      "title": "赴美一年存300萬元！騏億鑫從廠務冷衙門崛起 翻轉藍領身價 | AI藍領兵團 | 專題 | 經濟日報",
-      "description": "在台南安定區一片綠油油農田旁，一座鐵皮工廠矗立，這是騏億鑫（7848）的二次配預製廠，距離南科園區僅15分鐘車程，能快速將焊好半成品送進護國神山新廠進行組裝。 廠內工人忙碌地加工鐵管，一位工人戴上面罩焊接，火光此起彼落，另一頭工人在拋光焊點，這些彎曲的水管是二次配製程冷卻水系統中的重要管路，近年騏億鑫更往上做進主系統中的排水系統、製程真空系統、製程冷卻水等業務，由於水管內不能有雜質，否則會嚴重影響製程良率，客戶對焊接品質要求極高。 回專題：AI基建狂潮 藍領兵團出征 騏億鑫因為品質好，交期準確，製程冷卻水系統在一間龍頭半導體客戶新建案占有率高達五成，加上在二次配中拿到6項認證業務，監工熟悉各系統切換順序，使得騏億鑫受邀赴美參與建廠，已是客戶亞利桑那廠主系統跟二次配業務供應商。 最特別是，騏億鑫也首度取得美國廠EUV機台的ICT管路整合工程，一個半月就完成第一台裝機，現在又承接二廠4台，也凸顯二次配業者正積極從單一工程走向多元工程或統包工程商的角色。 一位同業解釋，台灣半導體大廠習慣高強度掌控工程（自己當統包），會將二次配10多項工程發配不同業者，但到美國或日本，當地都是二次配",
-      "publishedAt": "2026-12-20T04:50:23.481Z",
-      "discoveredAt": "2026-12-20T04:50:23.481Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_57242b11a3b59e5ce1df",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9950688?from=edn_hottest_index",
-      "title": "輝達晶片「只租不賣」更好賺？分析師揭獲利盤算",
-      "description": "輝達（NVIDIA）為防止先進人工智慧（AI）晶片被走私到中國大陸，擬對部分海外雲端業者採取「只租不賣」的新商業模式。分析師指出，此舉可能讓輝達賺取更多利潤，但也伴隨新的風險。",
-      "publishedAt": "2026-12-19T21:43:02.365Z",
-      "discoveredAt": "2026-12-19T21:43:02.365Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_febc77f7e0f55fb8ec15",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9950775?from=edn_maintab_index",
-      "title": "美認定違規轉供先進半導體、AI 伺服器 國安黑名單驚見十家台廠 2026-12-20 01:33",
-      "description": "據聯邦公報18日公布的28頁文件，負責監督出口管制的美國商務部以國安及技術轉移風險疑慮為由，將47個對象列入出口管制實體清單。台灣共十家企業與兩名個人入列。",
-      "publishedAt": "2026-12-19T18:40:30.090Z",
-      "discoveredAt": "2026-12-19T18:40:30.090Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e1edda9ab38c215040c0",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9950766?from=edn_maintab_index",
-      "title": "誰用晶片？輝達要查客戶的客戶 將要求 AI 雲端商審查供應鏈下游對象 2026-12-20 01:37",
-      "description": "在本月初舉行的參議院銀行委員會聽證會上，輝達（NVIDIA）執行長黃仁勳表示，晶片製造商要掌握供應鏈下游數層之外究竟是誰在使用其晶片，幾乎是「不可能的任務」，但現在該公司正試圖做到這件事。",
-      "publishedAt": "2026-12-19T18:40:30.090Z",
-      "discoveredAt": "2026-12-19T18:40:30.090Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,

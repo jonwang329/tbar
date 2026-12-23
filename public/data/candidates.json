@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-22T23:57:19.924Z",
+  "updatedAt": "2026-12-23T05:32:40.574Z",
   "candidates": [
     {
       "id": "cand_f7d34a1c9a0bbd2382c6",
@@ -1328,17 +1328,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_86716f093f1a61fc6064",
+      "id": "cand_f1844f33b63c5734791c",
       "sourceLastModified": null,
       "sourceId": "businessweekly",
       "sourceName": "商業周刊",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/blog/3023791",
-      "title": "輝達讓亞馬遜晚364天付款，多空兩派怎麼看？",
-      "description": "《金融時報》報導，輝達允許亞馬遜在收到GPU後364天內付款，Meta也拿到90天帳期。輝達應收帳款9個月翻倍，這是用資產負債表加深護城河，還是重演朗訊式賣方融資的警訊？多空論點一次看。",
-      "publishedAt": "2026-12-16T11:01:27+08:00",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "url": "https://www.businessweekly.com.tw/business/indep/1008343",
+      "title": "數位轉型不只是導入 AI！台灣三菱電梯如何攜手伊雲谷，運用 AWS 雲端，從技術傳承到企業知識管理？｜商周",
+      "description": "當資深技術人才陸續退休，企業如何延續數十年的技術經驗？台灣三菱電梯攜手伊雲谷，運用AWS雲端與生成式 AI，從維保流程到企業知識管理，將技術經驗轉化為可持續累積的知識資產，深化數位轉型。",
+      "publishedAt": "2026-12-23T10:00:00+08:00",
+      "discoveredAt": "2026-12-23T05:32:29.480Z",
       "topics": [
         "Taiwan business",
         "AI",
@@ -1348,41 +1348,11 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 70,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_b461d6e8f77ca4b2ca43",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124478/9916161",
-      "title": "AI基建狂潮 台灣藍領兵團征戰全球 2026-12-15 16:57",
-      "description": "美國有照電工年薪竟千萬，台灣技工出國工作年薪300萬元不是夢，他們是AI需求帶動半導體、資料中心一波大建廠潮的幕後英雄；走不進晶圓廠，我們在工程行等他們下班談第一手工作現場……",
-      "publishedAt": "2026-12-16T02:57:57.811Z",
-      "discoveredAt": "2026-12-16T02:57:57.811Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 10,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1484,7 +1454,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9955572?from=edn_hottest_index",
-      "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創 | 國際焦點 | 國際 | 經濟日報",
+      "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
       "description": "美國國會通過法案，進一步管制中國大陸取得高階人工智慧（AI）晶片和半導體設備。美中正設法延續得來不易的貿易休戰協議，此舉恐使雙方關係再度緊張。",
       "publishedAt": "2026-12-22T23:57:04.592Z",
       "discoveredAt": "2026-12-22T23:57:04.592Z",
@@ -1498,7 +1468,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1525,7 +1495,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1642,7 +1612,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1768,6 +1738,33 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_683aece0697148767cc1",
+      "sourceLastModified": "2026-12-21T19:58:20.888Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "title": "OpenAI for Healthcare",
+      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
+      "publishedAt": "2026-12-21T19:58:20.888Z",
+      "discoveredAt": "2026-10-20T13:01:30.650Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 50,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

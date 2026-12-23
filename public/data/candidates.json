@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-23T05:32:40.574Z",
+  "updatedAt": "2026-12-23T12:38:17.913Z",
   "candidates": [
+    {
+      "id": "cand_88ba8d2e6ecb37126875",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5613/9931614",
+      "title": "2026 年度總回顧／金融業十大新聞 | 金融脈動 | 金融 | 經濟日報",
+      "description": "2026年金融市場瞬息萬變，《經濟日報》盤點今年以來發生的十大金融新聞，都讓大家相當有感，市場面部分，今年初以來台股狂漲，引發四貸同堂危機，接著美國期中選舉，川普總統大敗，AI產業風雲變色，引發台、美股狂瀉，國安基金11月6日宣布啟動史上第十次進場護盤；匯市方面，外資出走，新台幣年底失守33元大關，都讓投資人如坐過山車。",
+      "publishedAt": "2026-12-23T12:38:06.434Z",
+      "discoveredAt": "2026-12-23T12:38:06.434Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_f7d34a1c9a0bbd2382c6",
       "sourceLastModified": null,
@@ -1328,6 +1358,66 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_1508f0c7c865e667611b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9958412?from=edn_maintab_index",
+      "title": "台股連兩日跌2,249點 AI 股怎麼操作？分析師揭年底3原則 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股年底行情急轉直下，連續兩個交易日累計下跌2,249.56點。隨著美國科技股走弱、AI半導體出口管制疑慮升高，加上外資陸續進入耶誕假期及本土法人年底結帳，市場短線面臨多重變數。統一投顧分析師陳立委指出，年底操作不宜急著搶反彈，應回歸個股基本面與題材，掌握資金輪動方向，並以「不殺低、不槓桿、不追高」三大原則因應市場震盪。",
+      "publishedAt": "2026-12-23T12:38:06.434Z",
+      "discoveredAt": "2026-12-23T12:38:06.434Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_0b4505e2dcc64913995b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/7307/9958070?from=edn_maintab_index",
+      "title": "墨西哥擬將台廠生產 AI 晶片及伺服器零組件改列台美順差？經部回應了 2026-12-23 15:39",
+      "description": "",
+      "publishedAt": "2026-12-23T12:38:06.434Z",
+      "discoveredAt": "2026-12-23T12:38:06.434Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_f1844f33b63c5734791c",
       "sourceLastModified": null,
       "sourceId": "businessweekly",
@@ -1335,7 +1425,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://www.businessweekly.com.tw/business/indep/1008343",
-      "title": "數位轉型不只是導入 AI！台灣三菱電梯如何攜手伊雲谷，運用 AWS 雲端，從技術傳承到企業知識管理？｜商周",
+      "title": "數位轉型不只是導入 AI！台灣三菱電梯如何攜手伊雲谷，運用 AWS 雲端，從技術傳承到企業知識管理？",
       "description": "當資深技術人才陸續退休，企業如何延續數十年的技術經驗？台灣三菱電梯攜手伊雲谷，運用AWS雲端與生成式 AI，從維保流程到企業知識管理，將技術經驗轉化為可持續累積的知識資產，深化數位轉型。",
       "publishedAt": "2026-12-23T10:00:00+08:00",
       "discoveredAt": "2026-12-23T05:32:29.480Z",
@@ -1348,7 +1438,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1495,7 +1585,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1678,93 +1768,6 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_91a1d87ed457c767e0de",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9954482?from=edn_maintab_index",
-      "title": "美國會通過晶片管制法案！輝達銷陸設限、連台積電產能怎麼用也要管 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國眾議院21日以331票對零票，通過《出口管制現代化法案》（Export Controls Modernization Act）。一旦生效，連輝達（NVIDIA）等業者能賣多少AI晶片給中國大陸、能否動用台積電（2330）等晶圓代工廠的產能供應大陸市場，都將受到法律約束。",
-      "publishedAt": "2026-12-21T23:49:31.222Z",
-      "discoveredAt": "2026-12-21T23:49:31.222Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9301c55c5918a42265bb",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9954208?from=edn_maintab_index",
-      "title": "封堵先進晶片流向大陸 美祭史上最嚴管制 牽動品牌、代工台廠 | 產業熱點 | 產業 | 經濟日報",
-      "description": "美國參議院20日凌晨無異議通過三項出口管制法案，包括封堵Blackwell等先進晶片銷陸的「AI監督法案」、追蹤晶片流向並防範走私的「晶片安全法案」，以及進一步限制中國大陸取得晶片製造設備的「硬體技術控制多邊協調法案」（MATCH法案），接下來送交眾院表決，牽動AI業發展。",
-      "publishedAt": "2026-12-21T23:49:31.222Z",
-      "discoveredAt": "2026-12-21T23:49:31.222Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_683aece0697148767cc1",
-      "sourceLastModified": "2026-12-21T19:58:20.888Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-for-healthcare",
-      "title": "OpenAI for Healthcare",
-      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
-      "publishedAt": "2026-12-21T19:58:20.888Z",
-      "discoveredAt": "2026-10-20T13:01:30.650Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

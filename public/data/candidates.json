@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-23T12:38:17.913Z",
+  "updatedAt": "2026-12-23T19:20:03.964Z",
   "candidates": [
     {
       "id": "cand_88ba8d2e6ecb37126875",
@@ -405,7 +405,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1328,36 +1328,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_ea2e54664df006ad6d42",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9944540?from=edn_maintab_index",
-      "title": "美股今年等得到耶誕老公公行情？策略師：AI 和 Fed 顧慮太誇張 | 美股動態 | 國際 | 經濟日報",
-      "description": "美股標普500指數10月初登上空前新高，此後已回跌11%，主要受人工智慧（AI）投資熱潮後繼乏力和聯準會（Fed）連番升息的顧慮拖累。在這兩大顧慮未消之際，今年年終美股還有耶誕行情可期嗎？",
-      "publishedAt": "2026-12-16T14:11:16.497Z",
-      "discoveredAt": "2026-12-16T14:11:16.497Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_1508f0c7c865e667611b",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1438,7 +1408,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1702,7 +1672,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1768,6 +1738,33 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_683aece0697148767cc1",
+      "sourceLastModified": "2026-12-21T19:58:20.888Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "title": "OpenAI for Healthcare",
+      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
+      "publishedAt": "2026-12-21T19:58:20.888Z",
+      "discoveredAt": "2026-10-20T13:01:30.650Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 50,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

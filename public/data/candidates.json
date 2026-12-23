@@ -1,7 +1,97 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-23T19:20:03.964Z",
+  "updatedAt": "2026-12-23T23:47:23.547Z",
   "candidates": [
+    {
+      "id": "cand_e7876a47099b851bdbfe",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9959254",
+      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% | 美股動態 | 國際 | 經濟日報",
+      "description": "美中同意延長貿易休戰協議半年，美國總統川普也暗示可能否決晶片出口管制法案，帶動投資人重新搶進人工智慧（AI）概念股。儘管美國11月通膨高於預期，市場更加篤定聯準會（Fed）明年1月將再升息，美股三大指數周三（23日）仍全面收高，標普500指數創本月3日以來新高。",
+      "publishedAt": "2026-12-23T23:47:10.339Z",
+      "discoveredAt": "2026-12-23T23:47:10.339Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_be738dd84df4121f7296",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9959254?from=edn_maintab_index",
+      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% | 美股動態 | 國際 | 經濟日報",
+      "description": "美中同意延長貿易休戰協議半年，美國總統川普也暗示可能否決晶片出口管制法案，帶動投資人重新搶進人工智慧（AI）概念股。儘管美國11月通膨高於預期，市場更加篤定聯準會（Fed）明年1月將再升息，美股三大指數周三（23日）仍全面收高，標普500指數創本月3日以來新高。",
+      "publishedAt": "2026-12-23T23:47:10.339Z",
+      "discoveredAt": "2026-12-23T23:47:10.339Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_810c52401a9274e9d7d7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9958956?from=edn_maintab_index",
+      "title": "美最大電網公司 PJM 示警缺電 拖累 AI 基建牽動台鏈出貨 | 產業熱點 | 產業 | 經濟日報",
+      "description": "美國最大電網公司PJM聯合電網公司發出警訊，AI資料中心快速在全美擴張，電力缺口可能高達16.3GW，最早2027年夏季將面臨停電風險，同時民主黨主掌美國國會，AI伺服器市場面臨缺電及政治兩大壓力，恐牽連鴻海、廣達、緯創等供應鏈後續出貨。",
+      "publishedAt": "2026-12-23T23:47:10.339Z",
+      "discoveredAt": "2026-12-23T23:47:10.339Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_88ba8d2e6ecb37126875",
       "sourceLastModified": null,
@@ -321,7 +411,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -348,7 +438,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1298,17 +1388,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_4eeef9826330f75f089e",
+      "id": "cand_1e43fdcab501f34f79d8",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9944851?from=edn_maintab_index",
-      "title": "川普同意銷陸更多晶片 AI 鏈振奮 鴻海、廣達等受惠 | 產業熱點 | 產業 | 經濟日報",
-      "description": "G20峰會美國時間15日落幕，外媒報導，美國總統川普在與中國大陸國家主席習近平會面後，川普同意將向大陸出口更多晶片，並擴大半導體領域合作。",
-      "publishedAt": "2026-12-16T22:13:26.414Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "url": "https://money.udn.com/money/story/5612/9959028?from=edn_maintab_index",
+      "title": "輝達 AI 晶片違規轉運問題延燒 美方追查盯上技嘉、華碩 | 產業熱點 | 產業 | 經濟日報",
+      "description": "外媒《The Information》披露，美國官員在追查輝達AI晶片違規轉運問題過程中，已對三家廠商的AI伺服器展開調查，當中包括台灣技嘉與華碩兩大品牌。業界憂心，相關公司捲入美國調查風暴，等於「被盯上了」，後續出貨時程恐遞延甚至喊卡，不利業績表現。",
+      "publishedAt": "2026-12-23T23:47:10.339Z",
+      "discoveredAt": "2026-12-23T23:47:10.339Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1323,7 +1413,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1555,7 +1645,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1665,93 +1755,6 @@
       "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "publishedAt": "2026-12-22T15:04:13.207Z",
       "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_84c123d69e7c68a2d932",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/125086/9915956",
-      "title": "怕缺工！半導體大廠開誓師大會搶人 信紘科靠統包策略突圍 | AI藍領兵團 | 專題 | 經濟日報",
-      "description": "信紘科技在晶圓代工龍頭廠內二次配化學與氣體供應系統市占率高達八到九成，從單一工程起家，2022年跨入機電空調領域，朝統包邁進，目前已取得美商記憶體大廠苗栗銅鑼廠二次配統包業務，這家二次配大廠要如何跟同業化敵為友？ 信紘從化學品供應系統（CDS）、氣體供應系統（GDS）、研磨液供應系統（SDS）起家，2012年成立化學分析、氣體分析及半透膜實驗室，投入特殊廢液處理及製程機能水研發，成功切入前段黃光製程，2019年更拿下半導體龍頭製程機能水技術Golden認證。 經過兩年籌備，2022 年信紘正式成立機電空調事業部，跨入主系統機電統包及二次配統包領域，共同執行長龔楚喬指出，信紘長期的核心目標就是「跨產業、跨工種走向統包工程商（GC）」。 回專題：AI基建狂潮 藍領兵團出征 小辭典：二次配 二次配是AI基建工程中金額雖小但至關重要的項目，在主系統（MEP）及無塵室完工後，上億元的蝕刻機、EUV機台定位前後，水、電、氣等猶如血管、神經、肌肉的管路必須精準連接，牽扯到管線布局、流體氣體壓力跟極限潔淨度，機台才能順利運轉。 從水、電、氣體、化學品、真空、廢排氣、廢排水、訊號傳輸到機台基座等",
-      "publishedAt": "2026-12-22T04:58:48.283Z",
-      "discoveredAt": "2026-12-22T04:58:48.283Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_497ad92542b88faf15f8",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9954482",
-      "title": "美國會通過晶片管制法案！輝達銷陸設限、連台積電產能怎麼用也要管 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國眾議院21日以331票對零票，通過《出口管制現代化法案》（Export Controls Modernization Act）。一旦生效，連輝達（NVIDIA）等業者能賣多少AI晶片給中國大陸、能否動用台積電（2330）等晶圓代工廠的產能供應大陸市場，都將受到法律約束。",
-      "publishedAt": "2026-12-21T23:49:31.222Z",
-      "discoveredAt": "2026-12-21T23:49:31.222Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_683aece0697148767cc1",
-      "sourceLastModified": "2026-12-21T19:58:20.888Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-for-healthcare",
-      "title": "OpenAI for Healthcare",
-      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
-      "publishedAt": "2026-12-21T19:58:20.888Z",
-      "discoveredAt": "2026-10-20T13:01:30.650Z",
       "topics": [
         "AI",
         "models",

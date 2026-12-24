@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-24T10:57:53.967Z",
+  "updatedAt": "2026-12-24T17:39:53.847Z",
   "candidates": [
     {
       "id": "cand_e7876a47099b851bdbfe",
@@ -1242,33 +1242,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_3f6dd737debcbee9065a",
-      "sourceLastModified": "2026-12-18T08:54:50.864Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
-      "title": "Bet Bot: Gambling spam network",
-      "description": "OpenAI banned accounts that accessed its models through an Israel-based startup to generate conversations and send links to gambling sites on X.",
-      "publishedAt": "2026-12-17T14:56:36.112Z",
-      "discoveredAt": "2026-10-06T00:21:45.533Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9e4a31bdf814a0831a15",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1673,7 +1646,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1757,7 +1730,34 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f0a5726eeaf111adc018",
+      "sourceLastModified": "2026-12-22T23:52:49.848Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
+      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
+      "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
+      "publishedAt": "2026-12-22T23:52:49.848Z",
+      "discoveredAt": "2026-09-14T22:36:42.476Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-23T23:47:23.547Z",
+  "updatedAt": "2026-12-24T03:44:39.685Z",
   "candidates": [
     {
       "id": "cand_e7876a47099b851bdbfe",
@@ -40,7 +40,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9959254?from=edn_maintab_index",
-      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% | 美股動態 | 國際 | 經濟日報",
+      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% 2026-12-24 06:33",
       "description": "美中同意延長貿易休戰協議半年，美國總統川普也暗示可能否決晶片出口管制法案，帶動投資人重新搶進人工智慧（AI）概念股。儘管美國11月通膨高於預期，市場更加篤定聯準會（Fed）明年1月將再升息，美股三大指數周三（23日）仍全面收高，標普500指數創本月3日以來新高。",
       "publishedAt": "2026-12-23T23:47:10.339Z",
       "discoveredAt": "2026-12-23T23:47:10.339Z",
@@ -54,7 +54,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1299,17 +1299,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_03eb72cebfeb95094ba2",
+      "id": "cand_9e4a31bdf814a0831a15",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9945209",
-      "title": "輝達股價反彈 麻煩卻愈來愈多！黃仁勳去留未卜、GPU 恐供過於求 | 美股動態 | 國際 | 經濟日報",
-      "description": "輝達（NVIDIA）股價周三反彈3.4%，但這家AI晶片龍頭面臨的挑戰卻愈來愈多。美國商務部長盧特尼克（Howard Lutnick）即將出席國會聽證會，證詞可能牽動執行長黃仁勳的去留。華爾街分析師還警告，繪圖處理器（GPU）最快2028年就可能供過於求。",
-      "publishedAt": "2026-12-17T02:29:37.647Z",
-      "discoveredAt": "2026-12-17T02:29:37.647Z",
+      "url": "https://money.udn.com/money/story/5599/9959298?from=edn_maintab_index",
+      "title": "記憶體大賺現金怎麼花？SK 海力士砸100億美元成立基金 再押注 AI 半導體 2026-12-24 08:04",
+      "description": "",
+      "publishedAt": "2026-12-24T03:44:27.609Z",
+      "discoveredAt": "2026-12-24T03:44:27.609Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1324,66 +1324,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_6a61c72a472175a039dd",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9945209?from=edn_maintab_index",
-      "title": "輝達股價反彈 麻煩卻愈來愈多！黃仁勳去留未卜、GPU 恐供過於求 | 美股動態 | 國際 | 經濟日報",
-      "description": "輝達（NVIDIA）股價周三反彈3.4%，但這家AI晶片龍頭面臨的挑戰卻愈來愈多。美國商務部長盧特尼克（Howard Lutnick）即將出席國會聽證會，證詞可能牽動執行長黃仁勳的去留。華爾街分析師還警告，繪圖處理器（GPU）最快2028年就可能供過於求。",
-      "publishedAt": "2026-12-17T02:29:37.647Z",
-      "discoveredAt": "2026-12-17T02:29:37.647Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_efb455bf432f7e2af03d",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/focus/indep/1008327",
-      "title": "AI Agents 翻轉 SaaS！投資人千萬美元押注 Omnichat",
-      "description": "走進 Omnichat 位在台北的辦公室，入口牆上寫著一行字：「Convert visitors to customers through chat」，透過對話，把訪客變成顧客。",
-      "publishedAt": "2026-12-17T10:00:00+08:00",
-      "discoveredAt": "2026-12-17T02:29:37.647Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 30,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1498,7 +1439,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1768,6 +1709,63 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_683aece0697148767cc1",
+      "sourceLastModified": "2026-12-21T19:58:20.888Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "title": "OpenAI for Healthcare",
+      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
+      "publishedAt": "2026-12-21T19:58:20.888Z",
+      "discoveredAt": "2026-10-20T13:01:30.650Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_4a7c94a4b62315a4194a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/124921/9947848?from=index_special_cards",
+      "title": "AI泡沫破滅之日",
+      "description": "全球人工智慧（AI）熱潮正遭遇利率攀升、電力與供應產能受限等阻礙，如今還多了政治與監管阻力，在在引發AI泡沫破滅的憂慮。",
+      "publishedAt": "2026-12-18T19:55:52.129Z",
+      "discoveredAt": "2026-12-18T19:55:52.129Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 10,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-24T03:44:39.685Z",
+  "updatedAt": "2026-12-24T10:57:53.967Z",
   "candidates": [
     {
       "id": "cand_e7876a47099b851bdbfe",
@@ -1269,36 +1269,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_071d1d08178aee39b004",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9945760",
-      "title": "成敗年！AI 熱潮2027年進入驗收期 迎三大考驗 | 國際焦點 | 國際 | 經濟日報",
-      "description": "AI算力需求依然強勁，但明（2027）年可能是AI熱潮的「成敗年」。除了融資成本飆升、地方反對興建資料中心的聲浪高漲，企業也將檢視花錢導入AI究竟值不值得。",
-      "publishedAt": "2026-12-17T08:48:12.988Z",
-      "discoveredAt": "2026-12-17T08:48:12.988Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9e4a31bdf814a0831a15",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1766,6 +1736,33 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9d2900dfeefde0d428f5",
+      "sourceLastModified": "2026-12-23T17:28:18.955Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
+      "title": "Putting frontier cyber models in more trusted hands",
+      "description": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
+      "publishedAt": "2026-12-23T17:28:18.955Z",
+      "discoveredAt": "2026-09-09T22:52:01.880Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 70,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

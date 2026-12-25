@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-25T16:48:50.060Z",
+  "updatedAt": "2026-12-25T21:46:49.273Z",
   "candidates": [
+    {
+      "id": "cand_61eb2bb5bd017bffc017",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9962796?from=edn_maintab_index",
+      "title": "AI 網攻全球升溫 專家示警2027年破壞力將更大 | 國際焦點 | 國際 | 經濟日報",
+      "description": "今年人工智慧（AI）網攻事件激增，衝擊全球供應鏈、關鍵基礎設施及企業營運。耶誕佳節之際，日、韓、新加坡等亞洲國家頻傳資安事件。專家警告，隨著AI技術持續進步，2027年網攻破壞力可能更大。",
+      "publishedAt": "2026-12-25T21:46:36.698Z",
+      "discoveredAt": "2026-12-25T21:46:36.698Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_18cc71183374680982b7",
       "sourceLastModified": null,
@@ -48,7 +78,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -555,7 +585,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -582,7 +612,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -639,7 +669,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1098,17 +1128,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_1cf2a731d411f576b627",
+      "id": "cand_369f292dfce8205a2da4",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9949655?from=edn_newest_index",
-      "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈 | 國際焦點 | 國際 | 經濟日報",
-      "description": "三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）...",
-      "publishedAt": "2026-12-18T19:55:52.129Z",
-      "discoveredAt": "2026-12-18T19:55:52.129Z",
+      "url": "https://money.udn.com/money/story/7307/9962847?from=edn_maintab_index",
+      "title": "經長：今年 GDP 看增 13.54% AI 革命不可逆轉 | 政經焦點 | 要聞 | 經濟日報",
+      "description": "AI商機帶動台灣今年經濟高速成長，經濟部長龔明鑫昨（25）日指出，今年經濟成長率有可能達13.54%，部分高科技業者訂單已看到2029年，甚至有半導體業者向政府提出2030年後用地需求，若再加計建廠時間，產業布局已可看到五年後。",
+      "publishedAt": "2026-12-25T21:46:36.698Z",
+      "discoveredAt": "2026-12-25T21:46:36.698Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1123,7 +1153,97 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_54ae948d1f799881181e",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9962859?from=edn_maintab_index",
+      "title": "美晶片管制恐成「反向七傷拳」 威剛董座陳立白質疑加速大陸科技自主 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國持續擴大先進人工智慧（AI）晶片出口管制，試圖遏制中國大陸AI科技發展。深耕全球半導體及記憶體產業的威剛董事長陳立白昨（25）日直言，美國此舉恐成為「反向七傷拳」，痛批美國民主黨「一群笨蛋」，通過相關管制法案，加深大陸發展自主AI技術決心。",
+      "publishedAt": "2026-12-25T21:46:36.698Z",
+      "discoveredAt": "2026-12-25T21:46:36.698Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_0034271aa857b7fcbf25",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9962838?from=edn_maintab_index",
+      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單 | 產業熱點 | 產業 | 經濟日報",
+      "description": "全球最大消費性電子展CES 2027即將登場，網通廠啓碁、智易、中磊、華碩旗下亞旭由董總帶隊，直接與客戶面對面洽商未來訂單，強攻AI、衛星、Wi-Fi 8、邊緣運算AI等次世代通訊技術與創新應用。",
+      "publishedAt": "2026-12-25T21:46:36.698Z",
+      "discoveredAt": "2026-12-25T21:46:36.698Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_8c54ff495721fe20c6b3",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9962833?from=edn_maintab_index",
+      "title": "台灣大長期營收挑戰兆元 整合精誠、串聯台日資源 搶攻 AI 大商機 2026-12-26 01:18",
+      "description": "",
+      "publishedAt": "2026-12-25T21:46:36.698Z",
+      "discoveredAt": "2026-12-25T21:46:36.698Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1656,120 +1776,6 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f88340f271bedd1b1722",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/122381/9955595?from=edn_VIP_index_side",
-      "title": "黃仁勳揭2027攻 AI 工廠與太空運算！靠哪兩大產品？哪些台廠沾商機？",
-      "description": "",
-      "publishedAt": "2026-12-22T19:37:00.562Z",
-      "discoveredAt": "2026-12-22T19:37:00.562Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-22T15:04:13.207Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-22T15:04:13.207Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_683aece0697148767cc1",
-      "sourceLastModified": "2026-12-21T19:58:20.888Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/openai-for-healthcare",
-      "title": "OpenAI for Healthcare",
-      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
-      "publishedAt": "2026-12-21T19:58:20.888Z",
-      "discoveredAt": "2026-10-20T13:01:30.650Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_4a7c94a4b62315a4194a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124921/9947848?from=index_special_cards",
-      "title": "AI泡沫破滅之日",
-      "description": "全球人工智慧（AI）熱潮正遭遇利率攀升、電力與供應產能受限等阻礙，如今還多了政治與監管阻力，在在引發AI泡沫破滅的憂慮。",
-      "publishedAt": "2026-12-18T19:55:52.129Z",
-      "discoveredAt": "2026-12-18T19:55:52.129Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,

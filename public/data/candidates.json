@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-25T09:29:54.700Z",
+  "updatedAt": "2026-12-25T16:48:50.060Z",
   "candidates": [
+    {
+      "id": "cand_18cc71183374680982b7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9962611?from=edn_maintab_index",
+      "title": "投資機構預測2027年比特幣將回升 但對目標價及反彈過程看法分歧 | 國際焦點 | 國際 | 經濟日報",
+      "description": "人工智慧（AI）引發加密技術遭破解的憂慮，使比特幣今年處境艱辛，但這個全球最大加密貨幣2027年可能有回升行情，分析師對目標價及反彈過程看法分歧。",
+      "publishedAt": "2026-12-25T16:48:39.552Z",
+      "discoveredAt": "2026-12-25T16:48:39.552Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_1e7a56e127e6ac219e77",
       "sourceId": "wechat-curated",
@@ -18,7 +48,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1098,6 +1128,126 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_012136057ead277bb248",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9962767?from=edn_maintab_index",
+      "title": "台灣大尾牙祭千萬獎金 蔡明忠再喊「兆元」營收目標 | 產業熱點 | 產業 | 經濟日報",
+      "description": "台灣大哥大（3045）25日舉行2026年尾牙，受惠AI升級成果豐碩，獲利創高，祭出千萬獎金，董事長蔡明忠更強調，AI正在帶來產業的巨大轉變，也帶來創造巨大價值的機會，完成精誠公開收購後，可望成為企業加速轉型升級更可靠的夥伴，更要加速三大事業成長，朝年營收突破兆元的長期目標邁進。",
+      "publishedAt": "2026-12-25T16:48:39.552Z",
+      "discoveredAt": "2026-12-25T16:48:39.552Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_441d244bee421b2f5fab",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/10869/9962590?from=edn_maintab_index",
+      "title": "龔明鑫：今年GDP增幅上看13.54% 科技業訂單看到2029年 | 總經趨勢 | 要聞 | 經濟日報",
+      "description": "AI商機帶動台灣今年經濟高速成長。經濟部長龔明鑫指出，今年經濟成長率有可能達13.54%，目前部分高科技業者訂單已看到2029年，甚至已有半導體業者向政府提出2030年後的用地需求，若再加計建廠時間，產業布局已可看到五年後。",
+      "publishedAt": "2026-12-25T16:48:39.552Z",
+      "discoveredAt": "2026-12-25T16:48:39.552Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e3aac132e9676061926c",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9961346?from=edn_hottest_index",
+      "title": "記憶體搶貨熱戰 三星、SK海力士、美光都有動作 台廠受惠 | 產業熱點 | 產業 | 經濟日報",
+      "description": "全球AI巨頭掀記憶體搶貨大戰，韓媒披露，三星和SK海力士據傳與科技大廠簽署的記憶體晶片長期供貨協議（LTA）期限，從最長五年延長至七年，由此可見，科技大廠仍致力確保記憶體至2033年供應無虞，顯示對缺料焦慮未除，台廠南亞科、華邦電可望迎來新一波訂單外溢商機。",
+      "publishedAt": "2026-12-25T16:48:39.552Z",
+      "discoveredAt": "2026-12-25T16:48:39.552Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_70c66a64b75e0d4c81e2",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9962914?from=edn_newest_index",
+      "title": "美國防部發布新網路戰略 納入民間參與、考量AI及鎖定中國",
+      "description": "",
+      "publishedAt": "2026-12-25T16:48:39.552Z",
+      "discoveredAt": "2026-12-25T16:48:39.552Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_9ce16d9ad6f616c39eca",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1625,144 +1775,6 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_428beeab825f1255639a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9962258",
-      "title": "AI 盛宴還能撐多久？明年資本支出預測差5,000億美元 籌資成一大考驗 | 國際焦點 | 國際 | 經濟日報",
-      "description": "AI盛宴還能持續多久，恐怕不只取決於市場需求，也要看科技巨人還能籌到多少錢。這些變數，都將決定晶片業的獲利前景。",
-      "publishedAt": "2026-12-25T09:29:46.054Z",
-      "discoveredAt": "2026-12-25T09:29:46.054Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9d2900dfeefde0d428f5",
-      "sourceLastModified": "2026-12-23T17:28:18.955Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
-      "title": "Putting frontier cyber models in more trusted hands",
-      "description": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
-      "publishedAt": "2026-12-23T17:28:18.955Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 50,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f0a5726eeaf111adc018",
-      "sourceLastModified": "2026-12-22T23:52:49.848Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
-      "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
-      "publishedAt": "2026-12-22T23:52:49.848Z",
-      "discoveredAt": "2026-09-14T22:36:42.476Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f60bda753a75da30a61e",
-      "sourceLastModified": "2026-12-22T19:02:24.026Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
-      "title": "Pacing model development in an era of cyber-critical capabilities",
-      "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
-      "publishedAt": "2026-12-22T19:02:24.026Z",
-      "discoveredAt": "2026-09-10T09:55:18.421Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_3aaea0c9eb11e9dd22c6",
-      "sourceLastModified": "2026-12-22T19:02:23.275Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-      "title": "The Hugging Face incident and the road ahead",
-      "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
-      "publishedAt": "2026-12-22T19:02:23.275Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

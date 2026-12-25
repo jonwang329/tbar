@@ -1,7 +1,61 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-25T02:37:21.600Z",
+  "updatedAt": "2026-12-25T09:29:54.700Z",
   "candidates": [
+    {
+      "id": "cand_1e7a56e127e6ac219e77",
+      "sourceId": "wechat-curated",
+      "sourceName": "WeChat Curated Intelligence",
+      "sourceKind": "curated",
+      "sourcePriority": "P1",
+      "url": "https://weixin.qq.com/sph/AIhUoYRH12",
+      "title": "WeChat video: Jensen Huang on AI compute financing and the $500B infrastructure buildout",
+      "description": "Curated video shared for TBAR review. Topic: NVIDIA/Jensen Huang, AI factories as investable infrastructure, more than $500B of third-party capital, depreciation/economic-life assumptions, and compute revenue economics. Verify financial claims against NVIDIA and other primary sources before publishing conclusions.",
+      "publishedAt": "2026-12-25T09:29:54.700Z",
+      "discoveredAt": "2026-12-25T09:29:54.700Z",
+      "topics": [
+        "AI leader clips",
+        "Chinese summaries"
+      ],
+      "countries": [],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 72,
+      "leaderMatch": true
+    },
+    {
+      "id": "cand_47ae4dc290770e539fdf",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9961820",
+      "title": "軟銀AI開發籌資遇阻 SB Energy 傳暫緩 IPO 輝達千億美元擔保也有條件 | 國際焦點 | 國際 | 經濟日報",
+      "description": "軟銀集團創辦人孫正義的人工智慧（AI）基礎建設大計正面臨籌資難關。彭博引述知情人士報導，軟銀已暫緩旗下資料中心業者SB Energy的上市計畫，為投資金額高達5,000億美元的俄亥俄州資料中心開發案增添變數。輝達（NVIDIA）承諾提供最高1,050億美元的信用擔保，前提也是SB Energy能籌得資金並完成相關基礎設施。",
+      "publishedAt": "2026-12-25T09:29:46.054Z",
+      "discoveredAt": "2026-12-25T09:29:46.054Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_10952cd1f5559afdfe6e",
       "sourceLastModified": null,
@@ -40,7 +94,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9961632?from=edn_maintab_index",
-      "title": "SpaceX 拚當AI基建最大推手 占比上看37%！華爾街點名五檔受惠股 | 美股動態 | 國際 | 經濟日報",
+      "title": "川普簽不簽法案無所謂？美議員擬推更嚴新招封殺晶片走私 或納入台灣 2026-12-25 08:36",
       "description": "馬斯克旗下的SpaceX可望成為明年全球人工智慧（AI）基礎建設的最大推手，一家公司就占整體擴建規模的37%。華爾街分析師認為，SpaceX能否達標，將是電力和工業股估值能否攀升、AI投資熱潮能否重燃的關鍵。",
       "publishedAt": "2026-12-25T02:37:10.653Z",
       "discoveredAt": "2026-12-25T02:37:10.653Z",
@@ -54,7 +108,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1044,60 +1098,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_1e7a56e127e6ac219e77",
-      "sourceId": "wechat-curated",
-      "sourceName": "WeChat Curated Intelligence",
-      "sourceKind": "curated",
-      "sourcePriority": "P1",
-      "url": "https://weixin.qq.com/sph/AIhUoYRH12",
-      "title": "WeChat video: Jensen Huang on AI compute financing and the $500B infrastructure buildout",
-      "description": "Curated video shared for TBAR review. Topic: NVIDIA/Jensen Huang, AI factories as investable infrastructure, more than $500B of third-party capital, depreciation/economic-life assumptions, and compute revenue economics. Verify financial claims against NVIDIA and other primary sources before publishing conclusions.",
-      "publishedAt": "2026-12-18T08:44:06.970Z",
-      "discoveredAt": "2026-12-18T08:44:06.970Z",
-      "topics": [
-        "AI leader clips",
-        "Chinese summaries"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 88,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 72,
-      "leaderMatch": true
-    },
-    {
-      "id": "cand_58ecaffc2ce31f16f9f3",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9946760?from=edn_hottest_index",
-      "title": "鴻海旗下鴻佰 GPU 晶片被盜？鴻海說話了",
-      "description": "",
-      "publishedAt": "2026-12-18T08:43:50.460Z",
-      "discoveredAt": "2026-12-18T08:43:50.460Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_9ce16d9ad6f616c39eca",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1628,6 +1628,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_428beeab825f1255639a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9962258",
+      "title": "AI 盛宴還能撐多久？明年資本支出預測差5,000億美元 籌資成一大考驗 | 國際焦點 | 國際 | 經濟日報",
+      "description": "AI盛宴還能持續多久，恐怕不只取決於市場需求，也要看科技巨人還能籌到多少錢。這些變數，都將決定晶片業的獲利前景。",
+      "publishedAt": "2026-12-25T09:29:46.054Z",
+      "discoveredAt": "2026-12-25T09:29:46.054Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_9d2900dfeefde0d428f5",
       "sourceLastModified": "2026-12-23T17:28:18.955Z",
       "sourceId": "openai-news",
@@ -1720,33 +1750,6 @@
       "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
       "publishedAt": "2026-12-22T19:02:23.275Z",
       "discoveredAt": "2026-09-09T22:52:01.880Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 30,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_dc841b39ce596556cee7",
-      "sourceLastModified": "2026-12-22T19:02:11.565Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
-      "title": "Advancing science and math with GPT-5.2",
-      "description": "GPT-5.2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath. This post shows how those gains translate into real research progress, including solving an open theoretical problem and generating reliable mathematical proofs.",
-      "publishedAt": "2026-12-22T19:02:11.565Z",
-      "discoveredAt": "2026-09-22T06:05:14.125Z",
       "topics": [
         "AI",
         "models",

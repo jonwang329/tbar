@@ -1,19 +1,19 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-26T19:14:14.669Z",
+  "updatedAt": "2026-12-26T22:50:18.668Z",
   "candidates": [
     {
-      "id": "cand_4576417cfbca634b9617",
+      "id": "cand_0d776303f3386c9de4e4",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9963985?from=edn_maintab_index",
-      "title": "美股年終行情有戲 三大指數周線收高 投資人明年布局盯兩變數 | 美股動態 | 國際 | 經濟日報",
-      "description": "美國股市耶誕節前強勁反彈，標普500指數六個交易日大漲6.6%，創歷年耶誕節前同期最大漲幅。展望新的一年，人工智慧（AI）投資熱潮能否持續、聯準會（Fed）還會升息多少次，仍是美股兩大變數。30日公布的Fed會議紀錄，可能透露明年升息步調更多線索。",
-      "publishedAt": "2026-12-26T19:14:02.310Z",
-      "discoveredAt": "2026-12-26T19:14:02.310Z",
+      "url": "https://money.udn.com/money/story/123398/9963171?from=edn_hottest_index",
+      "title": "美股點燃耶誕行情 但半導體股走跌 下周關注 Fed 會議紀錄 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國股市耶誕節前強勁反彈，標普500指數六個交易日大漲6.6%，創歷年耶誕節前同期最大漲幅。展望新的一年，人工智慧（AI）投資熱潮能否持續、聯準會（Fed）還會升息多少次，仍是美股兩大變數。下周三公布的Fed會議紀錄，可望透露明年升息步調更多線索。",
+      "publishedAt": "2026-12-26T22:50:05.265Z",
+      "discoveredAt": "2026-12-26T22:50:05.265Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -33,6 +33,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_4576417cfbca634b9617",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9963985?from=edn_maintab_index",
+      "title": "美股年終行情有戲 三大指數周線收高 投資人明年布局盯兩變數 2026-12-27 02:03",
+      "description": "美國股市耶誕節前強勁反彈，標普500指數六個交易日大漲6.6%，創歷年耶誕節前同期最大漲幅。展望新的一年，人工智慧（AI）投資熱潮能否持續、聯準會（Fed）還會升息多少次，仍是美股兩大變數。30日公布的Fed會議紀錄，可能透露明年升息步調更多線索。",
+      "publishedAt": "2026-12-26T19:14:02.310Z",
+      "discoveredAt": "2026-12-26T19:14:02.310Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 90,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_c94741918f476a73af15",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -40,7 +70,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5607/9963981?from=edn_maintab_index",
-      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 | 市場焦點 | 證券 | 經濟日報",
+      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 2026-12-27 01:45",
       "description": "台股受惠AI需求強勁，2026年行情有望以歷史新高收官。展望2027年，國內十大投顧認為，在美國經濟維持韌性，消費與AI投資支撐成長下，將是機會與風險並存的一年，普遍預測指數將再創歷史新高，有機會將挑戰60,000點。",
       "publishedAt": "2026-12-26T19:14:02.310Z",
       "discoveredAt": "2026-12-26T19:14:02.310Z",
@@ -54,7 +84,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -895,7 +925,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9963970?from=edn_maintab_index",
-      "title": "紐時：白宮新晶片管制效應 美對中 AI 領先優勢將擴大至八個月 | 國際焦點 | 國際 | 經濟日報",
+      "title": "紐時：白宮新晶片管制效應 美對中 AI 領先優勢將擴大至八個月 2026-12-27 01:49",
       "description": "紐約時報報導，西方估算顯示，就最尖端AI能力而言，美國頂尖AI公司Anthropic、OpenAI及Google的模型領先中國模型約六個月。根據前國安官員、外部專家及紐時的分析，新管制措施加上川普政府近期打擊中國晶片走私及防堵繞道取得高階晶片的行動，應可使美國領先優勢再延長至少二個月。",
       "publishedAt": "2026-12-26T19:14:02.310Z",
       "discoveredAt": "2026-12-26T19:14:02.310Z",
@@ -909,7 +939,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1535,7 +1565,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1723,33 +1753,6 @@
       "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
       "publishedAt": "2026-12-22T19:02:24.026Z",
       "discoveredAt": "2026-09-10T09:55:18.421Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_3aaea0c9eb11e9dd22c6",
-      "sourceLastModified": "2026-12-22T19:02:23.275Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-      "title": "The Hugging Face incident and the road ahead",
-      "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
-      "publishedAt": "2026-12-22T19:02:23.275Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
       "topics": [
         "AI",
         "models",

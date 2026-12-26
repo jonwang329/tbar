@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-26T07:59:36.402Z",
+  "updatedAt": "2026-12-26T14:51:08.111Z",
   "candidates": [
+    {
+      "id": "cand_55eedbac61ef31d50285",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9963879?from=edn_maintab_index",
+      "title": "2027市場展望如何？伊爾艾朗：關注政策、地緣經濟、AI 後續效應 | 國際焦點 | 國際 | 經濟日報",
+      "description": "耶誕節前美股勁漲，美國10年期公債殖利率徘徊在5%附近，市場看似平靜無波。安聯集團首席經濟顧問伊爾艾朗提醒投資人，勿把假期間的寧靜和交易清淡誤解為一切問題已化解，2027年面臨的諸多變數很可能打破這種「不穩定的平衡」，後市漲跌方向仍撲朔迷離。",
+      "publishedAt": "2026-12-26T14:50:58.372Z",
+      "discoveredAt": "2026-12-26T14:50:58.372Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_61eb2bb5bd017bffc017",
       "sourceLastModified": null,
@@ -78,7 +108,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -918,96 +948,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_dadfc8518c5e6d6f554b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5648/9944708",
-      "title": "AI威脅入門白領職缺 年輕人改學焊接、修車 連富二代也去洗車 | 熱門話題 | 要聞 | 經濟日報",
-      "description": "富裕國家的年輕人，很少像現在這樣對就業前景如此悲觀。即便在2008年金融海嘯或新冠疫情期間，美國年輕人對找到好工作的信心，都比現在高出許多。 經濟合作暨發展組織（OECD）成員國的青年失業率已從2023年中的10.3%升至11.2%；在加拿大，半數18至24歲年輕人擔心未來一年內會丟掉飯碗；在美國，22至27歲大學畢業生的失業率高於全國平均，這在過去幾乎前所未見。 學者指出，目前年輕人求職困難的主因還不能斷言是AI。不過，隨著AI迅速進步，法務助理、初級金融分析師等過去年輕人嚮往的入門白領職位，確實正面臨被取代的威脅。",
-      "publishedAt": "2026-12-19T14:25:52.272Z",
-      "discoveredAt": "2026-12-19T14:25:52.272Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f82da0a22f77b821736a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9950604?from=edn_maintab_index",
-      "title": "華許決心繼續升息對抗通膨 令華爾街投資機構驚惶失措 | 美股動態 | 國際 | 經濟日報",
-      "description": "美國聯準會（Fed）主席華許與Fed決策官員最近發出決心對抗通膨，不惜干冒股市動盪的風險的訊號，顯示Fed面對股市人工智慧（AI）行情激烈震盪，仍準備繼續升息，令川普備感挫折，更令投資機構驚惶失挫。",
-      "publishedAt": "2026-12-19T14:25:52.272Z",
-      "discoveredAt": "2026-12-19T14:25:52.272Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_a10a53bac8bfb5cc809b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9950228?from=edn_maintab_index",
-      "title": "標普三天強彈6% 耶誕老人行情能否趁勢登場？周三通膨數據是關鍵 | 美股動態 | 國際 | 經濟日報",
-      "description": "人工智慧（AI）投資疑慮稍解，美股周五連續三天上漲，標普500指數三天來反彈約6%，創下去年4月關稅風暴以來最大三日漲幅，那斯達克綜合指數也脫離修正區。下周三公布的個人消費支出（PCE）物價指數，攸關市場對聯準會（Fed）明年升息的預期，也牽動美股能否趁勢展開下周四（24日）起的「耶誕老人行情」。",
-      "publishedAt": "2026-12-19T08:21:53.352Z",
-      "discoveredAt": "2026-12-19T08:21:53.352Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_462e618b77a34a6e26bb",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1759,6 +1699,60 @@
       "description": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
       "publishedAt": "2026-12-23T17:28:18.955Z",
       "discoveredAt": "2026-09-09T22:52:01.880Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f0a5726eeaf111adc018",
+      "sourceLastModified": "2026-12-22T23:52:49.848Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
+      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
+      "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
+      "publishedAt": "2026-12-22T23:52:49.848Z",
+      "discoveredAt": "2026-09-14T22:36:42.476Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f60bda753a75da30a61e",
+      "sourceLastModified": "2026-12-22T19:02:24.026Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+      "title": "Pacing model development in an era of cyber-critical capabilities",
+      "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
+      "publishedAt": "2026-12-22T19:02:24.026Z",
+      "discoveredAt": "2026-09-10T09:55:18.421Z",
       "topics": [
         "AI",
         "models",

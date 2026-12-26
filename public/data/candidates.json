@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-25T21:46:49.273Z",
+  "updatedAt": "2026-12-26T01:51:31.046Z",
   "candidates": [
     {
       "id": "cand_61eb2bb5bd017bffc017",
@@ -10,7 +10,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9962796?from=edn_maintab_index",
-      "title": "AI 網攻全球升溫 專家示警2027年破壞力將更大 | 國際焦點 | 國際 | 經濟日報",
+      "title": "AI 網攻全球升溫 專家示警2027年破壞力將更大 2026-12-26 00:53",
       "description": "今年人工智慧（AI）網攻事件激增，衝擊全球供應鏈、關鍵基礎設施及企業營運。耶誕佳節之際，日、韓、新加坡等亞洲國家頻傳資安事件。專家警告，隨著AI技術持續進步，2027年網攻破壞力可能更大。",
       "publishedAt": "2026-12-25T21:46:36.698Z",
       "discoveredAt": "2026-12-25T21:46:36.698Z",
@@ -24,7 +24,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1008,17 +1008,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_e4f84a2300254b02340e",
+      "id": "cand_462e618b77a34a6e26bb",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9949732",
-      "title": "AI 前景疑慮緩解 美股連3天走揚 | 美股動態 | 國際 | 經濟日報",
-      "description": "市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢",
-      "publishedAt": "2026-12-18T23:24:06.832Z",
-      "discoveredAt": "2026-12-18T23:24:06.832Z",
+      "url": "https://money.udn.com/money/story/5599/9963100?from=edn_newest_index",
+      "title": "紐時揭中國獵取晶片3手法 台灣出口管制得跟上美國腳步？ | 國際焦點 | 國際 | 經濟日報",
+      "description": "美中人工智慧（AI）競爭使台灣半導體產業成為中國企圖取得先進技術的首要目標之一。紐約時報報導，中國情報機構及科技企業透過間諜活動、設立幌子公司及走私等手法，取得台灣晶片及製造技術。專家指出，隨著美國加強對中晶片出口管制，台灣科技企業及政府部門的調適速度恐跟不上地緣政治變化。",
+      "publishedAt": "2026-12-26T01:51:20.066Z",
+      "discoveredAt": "2026-12-26T01:51:20.066Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1033,97 +1033,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_fa7a07747d65e66551f9",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9949732?from=edn_maintab_index",
-      "title": "AI 前景疑慮緩解 美股連3天走揚",
-      "description": "市場對人工智慧（AI）投資熱潮能否持續的疑慮減輕，美股今天連續第3天上漲，延續強勁反彈走勢",
-      "publishedAt": "2026-12-18T23:24:06.832Z",
-      "discoveredAt": "2026-12-18T23:24:06.832Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_0fbd304c1c5fa9d6813a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9949473?from=edn_maintab_index",
-      "title": "美光示警記憶體三陰影籠罩 台廠戒備 2026-12-19 02:58",
-      "description": "記憶體大廠美光17日美股盤後公布上季財報與本季展望佳，但未能滿足部分投資人的高度期待，公司坦言，美國晶片出口管制、資料中心監管與融資問題及消費市場疲弱，已影響記憶體需求展望。",
-      "publishedAt": "2026-12-18T23:24:06.832Z",
-      "discoveredAt": "2026-12-18T23:24:06.832Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_541034282e93d7e176f3",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/11162/9949480?from=edn_maintab_index",
-      "title": "聯發科進擊 AI 投資美新創 並在台斥資20億擴增據點、購買設備 2026-12-19 02:24",
-      "description": "聯發科進擊AI再出招，外電報導，聯發科投資美國新創公司TYLsemi，推動小晶片（Chiplet）相關技術，以支持次世代AI基礎建設，加上日前與Ayar Labs採用台積電COUPE矽光子平台開發的多款光學引擎完成設計定案，外界看好，聯發科擴大AI晶片版圖跨大步。",
-      "publishedAt": "2026-12-18T23:24:06.832Z",
-      "discoveredAt": "2026-12-18T23:24:06.832Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1135,7 +1045,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/7307/9962847?from=edn_maintab_index",
-      "title": "經長：今年 GDP 看增 13.54% AI 革命不可逆轉 | 政經焦點 | 要聞 | 經濟日報",
+      "title": "經長：今年 GDP 看增 13.54% AI 革命不可逆轉 2026-12-26 02:51",
       "description": "AI商機帶動台灣今年經濟高速成長，經濟部長龔明鑫昨（25）日指出，今年經濟成長率有可能達13.54%，部分高科技業者訂單已看到2029年，甚至有半導體業者向政府提出2030年後用地需求，若再加計建廠時間，產業布局已可看到五年後。",
       "publishedAt": "2026-12-25T21:46:36.698Z",
       "discoveredAt": "2026-12-25T21:46:36.698Z",
@@ -1149,7 +1059,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1165,7 +1075,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5599/9962859?from=edn_maintab_index",
-      "title": "美晶片管制恐成「反向七傷拳」 威剛董座陳立白質疑加速大陸科技自主 | 國際焦點 | 國際 | 經濟日報",
+      "title": "美晶片管制恐成「反向七傷拳」 威剛董座陳立白質疑加速大陸科技自主 2026-12-26 02:58",
       "description": "美國持續擴大先進人工智慧（AI）晶片出口管制，試圖遏制中國大陸AI科技發展。深耕全球半導體及記憶體產業的威剛董事長陳立白昨（25）日直言，美國此舉恐成為「反向七傷拳」，痛批美國民主黨「一群笨蛋」，通過相關管制法案，加深大陸發展自主AI技術決心。",
       "publishedAt": "2026-12-25T21:46:36.698Z",
       "discoveredAt": "2026-12-25T21:46:36.698Z",
@@ -1179,7 +1089,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1195,7 +1105,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9962838?from=edn_maintab_index",
-      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單 | 產業熱點 | 產業 | 經濟日報",
+      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單 2026-12-26 01:12",
       "description": "全球最大消費性電子展CES 2027即將登場，網通廠啓碁、智易、中磊、華碩旗下亞旭由董總帶隊，直接與客戶面對面洽商未來訂單，強攻AI、衛星、Wi-Fi 8、邊緣運算AI等次世代通訊技術與創新應用。",
       "publishedAt": "2026-12-25T21:46:36.698Z",
       "discoveredAt": "2026-12-25T21:46:36.698Z",
@@ -1209,7 +1119,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1239,7 +1149,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1781,6 +1691,87 @@
       "businessScore": 85,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_061f7405e31f57149d9d",
+      "sourceLastModified": "2026-12-22T15:04:13.207Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "publishedAt": "2026-12-22T15:04:13.207Z",
+      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_683aece0697148767cc1",
+      "sourceLastModified": "2026-12-21T19:58:20.888Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/openai-for-healthcare",
+      "title": "OpenAI for Healthcare",
+      "description": "OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.",
+      "publishedAt": "2026-12-21T19:58:20.888Z",
+      "discoveredAt": "2026-10-20T13:01:30.650Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 10,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9d2900dfeefde0d428f5",
+      "sourceLastModified": "2026-12-23T17:28:18.955Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
+      "title": "Putting frontier cyber models in more trusted hands",
+      "description": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
+      "publishedAt": "2026-12-23T17:28:18.955Z",
+      "discoveredAt": "2026-09-09T22:52:01.880Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 30,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T02:09:00.798Z",
+  "updatedAt": "2026-12-27T08:53:45.619Z",
   "candidates": [
+    {
+      "id": "cand_f933235e229576fcf450",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/11162/9952155",
+      "title": "記憶體市況雜音未除 南亞科敢砸3,028億元 背後的三大底氣？ | 科技產業 | 產業 | 經濟日報",
+      "description": "記憶體市況雜音未除，台塑集團旗下DRAM大廠南亞科（2408）逆勢端出2027年高達3,028億元的資本支出計畫，不僅是公司歷來最大手筆，也是台灣記憶體業史上單一年度最大資本支出。業界分析，國際科技大咖入股、客戶長約加持，加上AI商機從高頻寬記憶體（HBM）外溢至一般型DRAM，三大因素成為向來投資審慎的台塑集團此次大手筆加碼記憶體事業的底氣。",
+      "publishedAt": "2026-12-27T08:53:34.107Z",
+      "discoveredAt": "2026-12-27T08:53:34.107Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_0d776303f3386c9de4e4",
       "sourceLastModified": null,
@@ -54,7 +84,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -880,36 +910,6 @@
         "Taiwan"
       ],
       "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_15e198ae98f5f63f9e2a",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9950769?from=edn_hottest_index",
-      "title": "優必達遭納入美國實體管制清單 恐掀寒蟬效應",
-      "description": "優必達為台灣創業家郭榮昌在2007年創立，由無線多媒體起家，後續將版圖延伸到雲端遊戲平台，全球知名的任天堂、SEGA、卡普空、近期風靡全球的GTA 6開發商母公司Take Two都是優必達客戶，AI崛起，優必達更獲得輝達約新台幣1億元策略性投資，衝刺AI算力服務，拓展新版圖。",
-      "publishedAt": "2026-12-20T04:50:23.481Z",
-      "discoveredAt": "2026-12-20T04:50:23.481Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T15:50:19.232Z",
+  "updatedAt": "2026-12-27T20:16:57.210Z",
   "candidates": [
     {
       "id": "cand_cb259c32e2947e92f86a",
@@ -888,6 +888,66 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_b3427a368561ddc212ed",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9965249?from=edn_maintab_index",
+      "title": "CES 展下月6日登場 聚焦五大技術 點亮鴻海、上銀等台廠 | 產業熱點 | 產業 | 經濟日報",
+      "description": "2027年美國消費性電子展（CES 2027）將於美西時間2027年1月6日至9日在拉斯維加斯登場，主題為「Age of Intelligence（智慧時代）」，聚焦AI、機器人、數位健康、智慧移動和太空技術等五大技術，引爆科技業2027年開年新話題，點亮鴻海、上銀、聯發科、華通、昇達科等台廠。",
+      "publishedAt": "2026-12-27T20:16:45.710Z",
+      "discoveredAt": "2026-12-27T20:16:45.710Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_513ca94c2954ece5810c",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9965255?from=edn_maintab_index",
+      "title": "耶誕不平靜 駭客攻擊一波波 美最大加密幣交易平台 Coinbase 中招 | 國際焦點 | 國際 | 經濟日報",
+      "description": "平安夜不平安。使用AI的駭客，在耶誕節連假期間，對全球各地金融、政府與企業發動新一波攻擊，不僅全美最大加密貨幣交易平台Coinbase中招，中國大陸金融系統也未能倖免，據傳南韓科技巨頭三星電子也發生資料外洩事件。",
+      "publishedAt": "2026-12-27T20:16:45.710Z",
+      "discoveredAt": "2026-12-27T20:16:45.710Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_b8fbc70214c540ac02f0",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1676,7 +1736,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 60,
@@ -1696,60 +1756,6 @@
       "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
       "publishedAt": "2026-12-22T23:52:49.848Z",
       "discoveredAt": "2026-09-14T22:36:42.476Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f60bda753a75da30a61e",
-      "sourceLastModified": "2026-12-22T19:02:24.026Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
-      "title": "Pacing model development in an era of cyber-critical capabilities",
-      "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
-      "publishedAt": "2026-12-22T19:02:24.026Z",
-      "discoveredAt": "2026-09-10T09:55:18.421Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_3aaea0c9eb11e9dd22c6",
-      "sourceLastModified": "2026-12-22T19:02:23.275Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-      "title": "The Hugging Face incident and the road ahead",
-      "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
-      "publishedAt": "2026-12-22T19:02:23.275Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
       "topics": [
         "AI",
         "models",

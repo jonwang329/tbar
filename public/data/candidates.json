@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-27T08:53:45.619Z",
+  "updatedAt": "2026-12-27T15:50:19.232Z",
   "candidates": [
+    {
+      "id": "cand_cb259c32e2947e92f86a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9965014?from=edn_maintab_index",
+      "title": "美價值股今年表現遠強於成長股 幅度寫2000年來之最 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國價值股今年表現遠勝成長股，差距之大寫2000年來之最，主因投資人擔憂人工智慧（AI）熱潮降溫及利率上升，對科技股多頭走勢踩下煞車。展望明年，價值股仍有空間，但投資人須更加精挑細選。",
+      "publishedAt": "2026-12-27T15:50:05.384Z",
+      "discoveredAt": "2026-12-27T15:50:05.384Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_9a5221fb83d54e458190",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9963981?from=edn_hottest_index",
+      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股受惠AI需求強勁，2026年行情有望以歷史新高收官。展望2027年，國內十大投顧認為，在美國經濟維持韌性，消費與AI投資支撐成長下，將是機會與風險並存的一年，普遍預測指數將再創歷史新高，有機會將挑戰60,000點。",
+      "publishedAt": "2026-12-27T15:50:05.384Z",
+      "discoveredAt": "2026-12-27T15:50:05.384Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_f933235e229576fcf450",
       "sourceLastModified": null,
@@ -228,7 +288,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -825,96 +885,6 @@
       "businessScore": 85,
       "importanceScore": 82,
       "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_276f1376ccaf197d74f8",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9951774?from=edn_maintab_index",
-      "title": "華爾街激辯 AI 熱潮是暫歇、還是破滅 三大問題待釐清 | 美股動態 | 國際 | 經濟日報",
-      "description": "人工智慧（AI）交易在2026年出現裂痕，先是市場憂心數兆美元基建支出的投資回報、建設資料中心的財源，再來輝達（NVIDIA）陷入動盪，又不斷發生AI代理攻擊電腦系統的案例，都讓過去四年推動股市屢創新高的這股支撐瓦解。",
-      "publishedAt": "2026-12-20T15:47:48.688Z",
-      "discoveredAt": "2026-12-20T15:47:48.688Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ea5b10945433541743e1",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9951657",
-      "title": "把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂 | 國際焦點 | 國際 | 經濟日報",
-      "description": "從2020年至今，台積電在美國累計投資承諾已飆升至2,650億美元，尤其在強大供應鏈群聚效應與當地既有產業基礎的雙重引擎下，鳳凰城這座「沙漠之城」正逐漸蛻變為美國「晶片之都」，亞利桑那州也躍升為決定美國AI競賽勝負的核心戰場。",
-      "publishedAt": "2026-12-20T10:30:59.149Z",
-      "discoveredAt": "2026-12-20T10:30:59.149Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_fa018c8dc964f0098129",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9951657?from=edn_maintab_index",
-      "title": "把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂 2026-12-20 17:21",
-      "description": "從2020年至今，台積電在美國累計投資承諾已飆升至2,650億美元，尤其在強大供應鏈群聚效應與當地既有產業基礎的雙重引擎下，鳳凰城這座「沙漠之城」正逐漸蛻變為美國「晶片之都」，亞利桑那州也躍升為決定美國AI競賽勝負的核心戰場。",
-      "publishedAt": "2026-12-20T10:30:59.149Z",
-      "discoveredAt": "2026-12-20T10:30:59.149Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
@@ -1753,6 +1723,33 @@
       "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
       "publishedAt": "2026-12-22T19:02:24.026Z",
       "discoveredAt": "2026-09-10T09:55:18.421Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 10,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_3aaea0c9eb11e9dd22c6",
+      "sourceLastModified": "2026-12-22T19:02:23.275Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+      "title": "The Hugging Face incident and the road ahead",
+      "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
+      "publishedAt": "2026-12-22T19:02:23.275Z",
+      "discoveredAt": "2026-09-09T22:52:01.880Z",
       "topics": [
         "AI",
         "models",

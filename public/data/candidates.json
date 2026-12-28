@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28T00:01:27.781Z",
+  "updatedAt": "2026-12-28T06:03:10.509Z",
   "candidates": [
     {
       "id": "cand_cb259c32e2947e92f86a",
@@ -888,6 +888,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_706a485d0756e8f974f7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9965917?from=edn_maintab_index",
+      "title": "科技廠資安事件連環爆！資安股反急殺 中華資安回測５日線、力旺卻突圍 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股28日盤中震盪逾千點，資安族群也在前波大漲後急踩煞車，創泓科技（7714）、偉康科技（6865）等9檔早盤一度觸及跌停，中華資安（7765）也遭列注意股，失守700元關卡。不過，國巨*（2327）、研華（2395）、宜鼎（5289）、晶豪科（3006）及華邦電（2344）近期接連傳出資安事件，AI攻擊威脅與PQC商機持續升溫，力旺（3529）、華電網（6163）等少數個股逆勢撐盤，呈現產業需求看旺、股價短線修正的多空拉鋸。",
+      "publishedAt": "2026-12-28T06:02:59.806Z",
+      "discoveredAt": "2026-12-28T06:02:59.806Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_b3427a368561ddc212ed",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1729,33 +1759,6 @@
       "description": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
       "publishedAt": "2026-12-23T17:28:18.955Z",
       "discoveredAt": "2026-09-09T22:52:01.880Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f0a5726eeaf111adc018",
-      "sourceLastModified": "2026-12-22T23:52:49.848Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
-      "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
-      "publishedAt": "2026-12-22T23:52:49.848Z",
-      "discoveredAt": "2026-09-14T22:36:42.476Z",
       "topics": [
         "AI",
         "models",

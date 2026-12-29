@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-29T00:43:35.309Z",
+  "updatedAt": "2026-12-29T07:42:41.961Z",
   "candidates": [
     {
       "id": "cand_d39589fbae1a7a336294",
@@ -537,6 +537,35 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_76868a6582b29a8563c5",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/international/blog/3023848",
+      "title": "AI投資降溫還不是最慘！RBC警告：美股崩25%，負財富效應恐拖垮經濟－科技新報 TechNews｜商周",
+      "description": "近期AI類股震盪，市場對AI投資能否持續的疑慮升高，經濟衰退風險也再度受到關注。加拿大皇家銀行（RBC）近日發布的研究指出，單純AI投資降溫，尚不足以使經濟陷入衰退，真正危險的是股市重挫，可能導致家庭",
+      "publishedAt": "2026-12-23T17:02:49+08:00",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 10,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_f7d34a1c9a0bbd2382c6",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -608,126 +637,6 @@
       "description": "網路攻擊激增，各家企業正加強應對這類威脅，意外成為紙本復甦的動力。在X上以KawzInvests之名發文的匿名分析師把這股趨勢戲稱為「大紙張超級周期」（Big Paper supercycle），並以開玩笑的方式挑選九檔相關概念股，建議納入2027年投資組合，包含紙廠Sylvamo、惠普（HP）、柯達（Kodak）與Iron Mountain等公司。",
       "publishedAt": "2026-12-22T12:34:52.602Z",
       "discoveredAt": "2026-12-22T12:34:52.602Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_31ee26953e70af2ee3be",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9954928",
-      "title": "陸企不用走私！美媒揭在美合法租算力 微軟、谷歌、亞馬遜都曾出租 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國11月限制中國大陸企業透過海外資料中心使用輝達高階晶片，商務部正研擬新規，將管制範圍擴及美國境內資料中心。CBS新聞21日披露，陸企一直利用現行法律漏洞，直接透過美國境內資料中心取得輝達先進晶片的算力，用於人工智慧（AI）專案。",
-      "publishedAt": "2026-12-22T04:58:48.283Z",
-      "discoveredAt": "2026-12-22T04:58:48.283Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_31e17a39193d35679aa6",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9955070?from=edn_maintab_index",
-      "title": "AI 投資疑慮升溫！生醫股成避風港？浩鼎逾4,000張排隊搶買、6檔攻漲停 | 市場焦點 | 證券 | 經濟日報",
-      "description": "台股近期震盪加劇，部分資金輪動轉向防禦型族群，生技醫療股22日逆勢點火！浩鼎（4174）、中裕（4147）、醫揚（6569）、強生*（4747）、欣大健康（4198）一度同步攻上漲停，北極星藥業-KY（6550）也頻頻亮燈，承業醫（4164）、藥華藥（6446）、漢達（6620）、中天（4128）、合一（4743）等同步走揚，上市生技醫療類股指數盤中漲幅超過2%，成為盤面焦點之一。",
-      "publishedAt": "2026-12-22T04:58:48.283Z",
-      "discoveredAt": "2026-12-22T04:58:48.283Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_c177909cc92316e3fde9",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9954928?from=edn_maintab_index",
-      "title": "陸企不用走私！美媒揭在美合法租算力 微軟、谷歌、亞馬遜都曾出租 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國11月限制中國大陸企業透過海外資料中心使用輝達高階晶片，商務部正研擬新規，將管制範圍擴及美國境內資料中心。CBS新聞21日披露，陸企一直利用現行法律漏洞，直接透過美國境內資料中心取得輝達先進晶片的算力，用於人工智慧（AI）專案。",
-      "publishedAt": "2026-12-22T04:58:48.283Z",
-      "discoveredAt": "2026-12-22T04:58:48.283Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_400b9d1490378a2a71ea",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9954716?from=edn_maintab_index",
-      "title": "AI 盛宴明年還要借近兆美元 晶片資料中心融資翻倍 連算力租金恐都要漲 2026-12-22 10:03",
-      "description": "",
-      "publishedAt": "2026-12-22T04:58:48.283Z",
-      "discoveredAt": "2026-12-22T04:58:48.283Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1580,6 +1489,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_e002dc82a1355eade055",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9968275?from=edn_maintab_index",
+      "title": "台股強彈逾千點神隊友！矽光子國家隊發威 穩懋等6檔亮燈、惠特衝百元 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股29日由台積電（2330）領軍強勢反攻，集中市場指數盤中一度大漲1,058點，重新站上月線。矽光子族群受惠經濟部啟動國家隊、工研院技術突破，加上輝達CPO產品出貨，市場對商用化進程的期待升溫，帶動AI高速光通訊概念股買氣。穩懋（3105）、惠特（6706）、上詮（3363）、波若威（3163）、華星光（4979）及汎銓（6830）等6檔盤中一度亮燈漲停，成為盤面強勢指標。",
+      "publishedAt": "2026-12-29T07:42:29.527Z",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_9d2900dfeefde0d428f5",
       "sourceLastModified": "2026-12-23T17:28:18.955Z",
       "sourceId": "openai-news",
@@ -1715,17 +1654,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_c98ff73c39664572556e",
+      "id": "cand_d70dea97c0adc61f3e5e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9967326?from=edn_maintab_index",
-      "title": "晶片管制法 川普不簽不否決 聲稱「幾乎所有晶片都在中國製造」 | 國際焦點 | 國際 | 經濟日報",
-      "description": "紐約時報報導，美國總統川普27日表示，他不會簽署加強管制先進AI晶片出口至中國大陸的《2026年出口管制現代化法案》，理由是相關措施將嚴重損害美中關係及美國農民利益。不過川普表明不會否決法案，預計法案仍將於2027年1月2日正式生效。",
-      "publishedAt": "2026-12-29T00:41:50.387Z",
-      "discoveredAt": "2026-12-29T00:41:50.387Z",
+      "url": "https://money.udn.com/money/story/124480/9966406?from=edn_maintab_index",
+      "title": "迫切的危機1／量子電腦＋AI 掀超級資安風暴 PQC 是解方？4大觀察一次看 | 深度報導 | 專題 | 經濟日報",
+      "description": "「對駭客來說，攻擊不一定要等到Q-Day（量子電腦足以破解現有密碼機制的那一天）才開始。他可以隨時發動攻擊，你甚至不知道他是否已經開始破解，竊取你的數位保單資料。等到算力成熟後，再破解原來的加密方式，把1,000萬元保險額度，變成5,000萬元，而這一連串過程你和保險公司都完全不知情。」",
+      "publishedAt": "2026-12-29T07:42:29.527Z",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1745,17 +1684,77 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_22e8b1ad32bde66250b6",
+      "id": "cand_eec421bf03a48cb2b749",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9967332?from=edn_maintab_index",
-      "title": "川普對晶片管制法態度又轉彎 背後三大政治盤算 | 國際焦點 | 國際 | 經濟日報",
-      "description": "美國總統川普27日改口表示，不會簽署限制先進AI晶片出口至中國大陸的《2026年出口管制現代化法案》，但也不會否決，法案預計於2027年1月2日正式生效。綜合外媒分析，川普此舉背後有三大政治盤算，未來執法力度仍有變數。",
-      "publishedAt": "2026-12-29T00:41:50.387Z",
-      "discoveredAt": "2026-12-29T00:41:50.387Z",
+      "url": "https://money.udn.com/money/story/5710/9968127?from=edn_maintab_index",
+      "title": "台化變身矽晶圓概念股！攻 AI 供電、散熱商機 股價站上月線 2026-12-29 11:49",
+      "description": "",
+      "publishedAt": "2026-12-29T07:42:29.527Z",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_f444074531d69da928a8",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/6710/9968805?from=edn_newest_index",
+      "title": "搶搭台灣黃金30年浪潮 「富創得 AI 新創園區」封頂上樑 2026-12-29 15:41",
+      "description": "",
+      "publishedAt": "2026-12-29T07:42:29.527Z",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_c9b70b86215a2ab47b72",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5613/9968802?from=edn_newest_index",
+      "title": "2027年 AI 成長動能延續 安聯投信：聚焦獲利品質與信用風險",
+      "description": "",
+      "publishedAt": "2026-12-29T07:42:29.527Z",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
       "topics": [
         "Taiwan business",
         "investment",

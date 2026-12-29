@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-29T07:42:41.961Z",
+  "updatedAt": "2026-12-29T15:58:19.841Z",
   "candidates": [
     {
       "id": "cand_d39589fbae1a7a336294",
@@ -318,7 +318,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 30,
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -544,7 +544,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://www.businessweekly.com.tw/international/blog/3023848",
-      "title": "AI投資降溫還不是最慘！RBC警告：美股崩25%，負財富效應恐拖垮經濟－科技新報 TechNews｜商周",
+      "title": "AI投資降溫還不是最慘！RBC警告：美股崩25%，負財富效應恐拖垮經濟",
       "description": "近期AI類股震盪，市場對AI投資能否持續的疑慮升高，經濟衰退風險也再度受到關注。加拿大皇家銀行（RBC）近日發布的研究指出，單純AI投資降溫，尚不足以使經濟陷入衰退，真正危險的是股市重挫，可能導致家庭",
       "publishedAt": "2026-12-23T17:02:49+08:00",
       "discoveredAt": "2026-12-29T07:42:29.527Z",
@@ -618,36 +618,6 @@
         "Taiwan"
       ],
       "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9c3f89fa62f605edd62f",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9956117?from=edn_maintab_index",
-      "title": "AI 網攻引爆紙本復甦？影印機大廠全錄飆漲42% 這些公司也可能意外受惠 | 美股動態 | 國際 | 經濟日報",
-      "description": "網路攻擊激增，各家企業正加強應對這類威脅，意外成為紙本復甦的動力。在X上以KawzInvests之名發文的匿名分析師把這股趨勢戲稱為「大紙張超級周期」（Big Paper supercycle），並以開玩笑的方式挑選九檔相關概念股，建議納入2027年投資組合，包含紙廠Sylvamo、惠普（HP）、柯達（Kodak）與Iron Mountain等公司。",
-      "publishedAt": "2026-12-22T12:34:52.602Z",
-      "discoveredAt": "2026-12-22T12:34:52.602Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1462,33 +1432,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_061f7405e31f57149d9d",
-      "sourceLastModified": "2026-12-22T15:04:13.207Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "publishedAt": "2026-12-22T15:04:13.207Z",
-      "discoveredAt": "2026-12-16T22:13:26.414Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1661,7 +1604,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/124480/9966406?from=edn_maintab_index",
-      "title": "迫切的危機1／量子電腦＋AI 掀超級資安風暴 PQC 是解方？4大觀察一次看 | 深度報導 | 專題 | 經濟日報",
+      "title": "迫切的危機1／量子電腦＋AI 掀超級資安風暴 PQC 是解方？4大觀察一次看 2026-12-28 15:06",
       "description": "「對駭客來說，攻擊不一定要等到Q-Day（量子電腦足以破解現有密碼機制的那一天）才開始。他可以隨時發動攻擊，你甚至不知道他是否已經開始破解，竊取你的數位保單資料。等到算力成熟後，再破解原來的加密方式，把1,000萬元保險額度，變成5,000萬元，而這一連串過程你和保險公司都完全不知情。」",
       "publishedAt": "2026-12-29T07:42:29.527Z",
       "discoveredAt": "2026-12-29T07:42:29.527Z",
@@ -1675,7 +1618,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1766,6 +1709,62 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_ba97e18be2bf16393c0a",
+      "sourceLastModified": "2026-12-23T23:22:37.055Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/transforming-athlete-training",
+      "title": "Breaking world records with ChatGPT",
+      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
+      "publishedAt": "2026-12-23T23:22:37.055Z",
+      "discoveredAt": "2026-12-12T01:25:27.570Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 10,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_857c4477af42b4807790",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/business/blog/3023841",
+      "title": "「最近感覺像真的被公車撞了」 黃仁勳復職首度專訪，揭輝達新商業模式與接班計畫",
+      "description": "黃仁勳最新專訪重點整理！從婚外情反省、輝達接班人計畫、晶片租賃新商業模式，到AI開源模型戰略與60位直屬主管的管理哲學，看黃仁勳如何重新定位輝達、重建信任。",
+      "publishedAt": "2026-12-23T08:02:29+08:00",
+      "discoveredAt": "2026-12-29T07:42:29.527Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-29T15:58:19.841Z",
+  "updatedAt": "2026-12-29T22:09:32.840Z",
   "candidates": [
     {
       "id": "cand_d39589fbae1a7a336294",
@@ -566,17 +566,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f7d34a1c9a0bbd2382c6",
+      "id": "cand_27828d75a5905c988238",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9956567?from=edn_maintab_index",
-      "title": "美加大科技管制要斷陸後路 從實體晶片管到雲端算力 2026-12-23 02:44",
-      "description": "美國對中國大陸的科技圍堵，正從「實體晶片」一路延伸至「雲端算力」。為防堵陸企透過租用美國境內資料中心「繞道突圍」，美方除了國會全票通過「出口管制現代化法案」，更醞釀明年揮出更凌厲的管制組合拳，試圖徹底斬斷北京取得高階AI算力所有後門。",
-      "publishedAt": "2026-12-22T19:37:00.562Z",
-      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "url": "https://money.udn.com/money/story/5612/9969645?from=edn_maintab_index",
+      "title": "美 AI 三巨頭面臨集體訴訟 恐阻礙先進模型開發 牽動台廠後市 | 產業熱點 | 產業 | 經濟日報",
+      "description": "OpenAI、Anthropic、Meta等AI巨頭遭美國四個州提出集體訴訟，指控三家公司違反公共妨害法，忽略網路安全管理，從事「極度危險」活動，並尋求法院頒布禁制令，在獨立審查程序確認相關活動安全無虞前，禁止開發或發布更先進的AI模型。",
+      "publishedAt": "2026-12-29T22:09:19.785Z",
+      "discoveredAt": "2026-12-29T22:09:19.785Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -587,41 +587,11 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_6c68459247cfdbac63bc",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9956576?from=edn_maintab_index",
-      "title": "英特爾搶陸 GPU 大單告捷 日月光投控、欣興等協力廠吃補 2026-12-23 02:33",
-      "description": "路透引述知情人士報導，英特爾在大陸市場獲得新款AI晶片重大採購承諾，字節跳動、阿里巴巴和騰訊等大陸雲端大咖，已承諾購買逾200萬顆英特爾Crescent Island晶片，潛在商業價值逾200億美元。",
-      "publishedAt": "2026-12-22T19:37:00.562Z",
-      "discoveredAt": "2026-12-22T19:37:00.562Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1372,66 +1342,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_5ea15113d46b24063e1d",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/11162/9956572?from=edn_maintab_index",
-      "title": "黃仁勳發年終員工信 輝達2027要從地球一路延伸到太空 2026-12-23 01:36",
-      "description": "輝達執行長黃仁勳發出年終致員工信曝光，他提出2027年兩大戰略目標，點名貨櫃式AI運算系統DSX POD與太空運算平台Kyber Galaxy將帶領輝達邁向新的疆界：從地球上的AI工廠，一路延伸至太空運算，並允諾「我會全力以赴」。",
-      "publishedAt": "2026-12-22T19:37:00.562Z",
-      "discoveredAt": "2026-12-22T19:37:00.562Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f98b82582fe6a6ebdf78",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/11162/9956548?from=edn_maintab_index",
-      "title": "輝達攻太空 AI 太陽能廠嗨 元晶、聯合再生、茂迪沾光 | 科技產業 | 產業 | 經濟日報",
-      "description": "輝達執行長黃仁勳發出年終信向員工喊話，宣示輝達運算版圖將從地球上的AI工廠，延伸到太空運算。市場認為，太陽能是太空衛星的主要電力來源，太空AI一旦起飛，元晶、聯合再生、茂迪等供應鏈廠商可望直接受惠。",
-      "publishedAt": "2026-12-22T19:37:00.562Z",
-      "discoveredAt": "2026-12-22T19:37:00.562Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1516,84 +1426,93 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f60bda753a75da30a61e",
-      "sourceLastModified": "2026-12-22T19:02:24.026Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
+      "id": "cand_1bdd41c842e0855ca1ad",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
-      "title": "Pacing model development in an era of cyber-critical capabilities",
-      "description": "OpenAI is strengthening monitoring, alignment, and security for frontier AI models. See how new safeguards are guiding the pace of model development.",
-      "publishedAt": "2026-12-22T19:02:24.026Z",
-      "discoveredAt": "2026-09-10T09:55:18.421Z",
+      "url": "https://money.udn.com/money/story/5599/9969811?from=edn_maintab_index",
+      "title": "民主黨擬加強 AI 審查 馬斯克等科技大咖明年2月9日赴眾院作證 | 國際焦點 | 國際 | 經濟日報",
+      "description": "馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。這將顯示即將掌握國...",
+      "publishedAt": "2026-12-29T22:09:19.785Z",
+      "discoveredAt": "2026-12-29T22:09:19.785Z",
       "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
         "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
+        "data center"
       ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
       "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": true
+    },
+    {
+      "id": "cand_2a9c7feaba268b8b834c",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/7307/9969604?from=edn_maintab_index",
+      "title": "經長：美晶片法影響中性 AI 趨勢不變 訂單仍會成長 | 政經焦點 | 要聞 | 經濟日報",
+      "description": "美國參眾兩院通過晶片出口管制法案，經濟部長龔明鑫昨（29）日表示，該法案上路對台灣影響屬於「中性」，主要是強化違規轉運查核，業者須承擔更多客戶查證責任，增加行政程序及查核成本。",
+      "publishedAt": "2026-12-29T22:09:19.785Z",
+      "discoveredAt": "2026-12-29T22:09:19.785Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
-      "id": "cand_3aaea0c9eb11e9dd22c6",
-      "sourceLastModified": "2026-12-22T19:02:23.275Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
+      "id": "cand_ad44fbc054d66d39d403",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-      "title": "The Hugging Face incident and the road ahead",
-      "description": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment.",
-      "publishedAt": "2026-12-22T19:02:23.275Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
+      "url": "https://money.udn.com/money/story/124480/9969378?from=edn_VIP_index_side",
+      "title": "AI 變局衝擊波2／台灣經濟一飛衝天之後呢？4大觀察拆解「黃仁勳溢價」的下一步",
+      "description": "",
+      "publishedAt": "2026-12-29T22:09:19.785Z",
+      "discoveredAt": "2026-12-29T22:09:19.785Z",
       "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
         "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
+        "data center"
       ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_dc841b39ce596556cee7",
-      "sourceLastModified": "2026-12-22T19:02:11.565Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
-      "title": "Advancing science and math with GPT-5.2",
-      "description": "GPT-5.2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art results on benchmarks like GPQA Diamond and FrontierMath. This post shows how those gains translate into real research progress, including solving an open theoretical problem and generating reliable mathematical proofs.",
-      "publishedAt": "2026-12-22T19:02:11.565Z",
-      "discoveredAt": "2026-09-22T06:05:14.125Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
+      "countries": [
+        "Taiwan"
       ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
       "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {
@@ -1618,7 +1537,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1770,6 +1689,33 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_8cfa8243d149d2aabbf7",
+      "sourceLastModified": "2026-12-22T22:20:03.803Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "publishedAt": "2026-12-22T22:20:03.803Z",
+      "discoveredAt": "2026-12-22T19:37:00.562Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 10,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

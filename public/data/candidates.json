@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-30T09:56:08.392Z",
+  "updatedAt": "2026-12-30T17:30:14.047Z",
   "candidates": [
+    {
+      "id": "cand_dab32e63a12da5e7298c",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9971874?from=edn_maintab_index",
+      "title": "AI 股回穩 美股標普500、那指開高 Fed 會議紀錄公布前投資人態度仍審慎 | 美股動態 | 國際 | 經濟日報",
+      "description": "人工智慧（AI）投資熱潮重拾動能，帶動標普500與那指今天小幅開高，但市場對這波熱潮能否延續仍有疑慮，加上地緣政治局勢緊...",
+      "publishedAt": "2026-12-30T17:29:59.135Z",
+      "discoveredAt": "2026-12-30T17:29:59.135Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_abcb50dad9f0380ec73a",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5613/9971679?from=edn_maintab_index",
+      "title": "台灣賺了 AI 財卻留不住資金 專家揭資本市場結構性問題 | 金融脈動 | 金融 | 經濟日報",
+      "description": "AI熱潮推升台灣經濟成長及企業獲利，卻未必能將龐大的資金留在國內。國泰世華首席經濟學家林啟超30日指出，台灣資金大量流向海外金融市場，主要與國內利率偏低、可投資的金融商品有限，以及台灣企業過去海外實體投資布局相對有限有關。",
+      "publishedAt": "2026-12-30T17:29:59.135Z",
+      "discoveredAt": "2026-12-30T17:29:59.135Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_d17f3b65c6ebfafb6087",
       "sourceLastModified": null,
@@ -537,17 +597,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_88ba8d2e6ecb37126875",
+      "id": "cand_a2c50f153b5aa4283b5d",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5613/9931614",
-      "title": "2026 年度總回顧／金融業十大新聞 | 金融脈動 | 金融 | 經濟日報",
-      "description": "2026年金融市場瞬息萬變，《經濟日報》盤點今年以來發生的十大金融新聞，都讓大家相當有感，市場面部分，今年初以來台股狂漲，引發四貸同堂危機，接著美國期中選舉，川普總統大敗，AI產業風雲變色，引發台、美股狂瀉，國安基金11月6日宣布啟動史上第十次進場護盤；匯市方面，外資出走，新台幣年底失守33元大關，都讓投資人如坐過山車。",
-      "publishedAt": "2026-12-23T12:38:06.434Z",
-      "discoveredAt": "2026-12-23T12:38:06.434Z",
+      "url": "https://money.udn.com/money/story/5607/9971768?from=edn_maintab_index",
+      "title": "大和初評致茂「買進」、目標價1,735元 估半導體測試明年重回最大業務 | 市場焦點 | 證券 | 經濟日報",
+      "description": "日系外資大和證券29日發布報告，初評致茂（2360）「買進」，目標價1,735元，看好人工智慧（AI）推論需求擴大，預估明年半導體及光電測試將重回致茂最大業務。",
+      "publishedAt": "2026-12-30T17:29:59.135Z",
+      "discoveredAt": "2026-12-30T17:29:59.135Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -562,8 +622,89 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_24df0ad8b11ed48c7e8d",
+      "sourceLastModified": "2026-12-30T16:03:43.474Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/cisco",
+      "title": "Cisco and OpenAI redefine enterprise engineering with Codex",
+      "description": "Cisco and OpenAI are redefining enterprise engineering with Codex, helping Cisco scale AI-native development, accelerate AI Defense work, and automate defect remediation.",
+      "publishedAt": "2026-12-30T16:03:43.474Z",
+      "discoveredAt": "2026-08-13T12:35:46.831Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_54d8345162ec45bb6574",
+      "sourceLastModified": "2026-12-30T16:03:42.716Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/bny",
+      "title": "BNY builds “AI for everyone, everywhere” with OpenAI",
+      "description": "BNY uses OpenAI to expand AI adoption enterprise-wide through Eliza, where 20,000+ employees build AI agents that improve efficiency and client outcomes.",
+      "publishedAt": "2026-12-30T16:03:42.716Z",
+      "discoveredAt": "2026-09-01T20:53:40.360Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_061f7405e31f57149d9d",
+      "sourceLastModified": "2026-12-30T15:14:54.671Z",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "sourceKind": "primary",
+      "sourcePriority": "P1",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "publishedAt": "2026-12-30T15:14:54.671Z",
+      "discoveredAt": "2026-12-16T22:13:26.414Z",
+      "topics": [
+        "AI",
+        "models",
+        "enterprise",
+        "infrastructure"
+      ],
+      "countries": [],
+      "freshnessScore": 95,
+      "sourceQualityScore": 96,
+      "taiwanScore": 35,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 95,
       "leaderMatch": false
     },
     {
@@ -1167,66 +1308,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_1508f0c7c865e667611b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5607/9958412?from=edn_maintab_index",
-      "title": "台股連兩日跌2,249點 AI 股怎麼操作？分析師揭年底3原則 | 市場焦點 | 證券 | 經濟日報",
-      "description": "台股年底行情急轉直下，連續兩個交易日累計下跌2,249.56點。隨著美國科技股走弱、AI半導體出口管制疑慮升高，加上外資陸續進入耶誕假期及本土法人年底結帳，市場短線面臨多重變數。統一投顧分析師陳立委指出，年底操作不宜急著搶反彈，應回歸個股基本面與題材，掌握資金輪動方向，並以「不殺低、不槓桿、不追高」三大原則因應市場震盪。",
-      "publishedAt": "2026-12-23T12:38:06.434Z",
-      "discoveredAt": "2026-12-23T12:38:06.434Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_0b4505e2dcc64913995b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9958070?from=edn_maintab_index",
-      "title": "墨西哥擬將台廠生產 AI 晶片及伺服器零組件改列台美順差？經部回應了 2026-12-23 15:39",
-      "description": "",
-      "publishedAt": "2026-12-23T12:38:06.434Z",
-      "discoveredAt": "2026-12-23T12:38:06.434Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1257,30 +1338,32 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_9d2900dfeefde0d428f5",
-      "sourceLastModified": "2026-12-23T17:28:18.955Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
+      "id": "cand_22eedc83cf9998f4089a",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
-      "title": "Putting frontier cyber models in more trusted hands",
-      "description": "Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized, governed cybersecurity services to customers.",
-      "publishedAt": "2026-12-23T17:28:18.955Z",
-      "discoveredAt": "2026-09-09T22:52:01.880Z",
+      "url": "https://www.businessweekly.com.tw/business/indep/1008356",
+      "title": "AI 掀起住宅革命 開創房子有智商的時代 寶舖建設從打造好房子到打造會照顧人的房子｜商周",
+      "description": "「第五代住宅」ANLB 原生建築生命體，誓言帶來一場建築新革命，開啟從「以建築為本體」，邁向「以人為本體」的住宅新時代。",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "discoveredAt": "2026-12-30T17:29:59.135Z",
       "topics": [
+        "Taiwan business",
         "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
+        "management",
+        "industry"
       ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 95,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
       "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": false
     },
     {

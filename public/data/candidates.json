@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-30T02:43:48.819Z",
+  "updatedAt": "2026-12-30T09:56:08.392Z",
   "candidates": [
     {
       "id": "cand_d17f3b65c6ebfafb6087",
@@ -567,31 +567,32 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_76868a6582b29a8563c5",
+      "id": "cand_20bc7f48ea25bf11df1e",
       "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/international/blog/3023848",
-      "title": "AI投資降溫還不是最慘！RBC警告：美股崩25%，負財富效應恐拖垮經濟",
-      "description": "近期AI類股震盪，市場對AI投資能否持續的疑慮升高，經濟衰退風險也再度受到關注。加拿大皇家銀行（RBC）近日發布的研究指出，單純AI投資降溫，尚不足以使經濟陷入衰退，真正危險的是股市重挫，可能導致家庭",
-      "publishedAt": "2026-12-23T17:02:49+08:00",
-      "discoveredAt": "2026-12-29T07:42:29.527Z",
+      "url": "https://money.udn.com/money/story/5599/9971364?from=edn_maintab_index",
+      "title": "如何鼓勵企業聘用年輕人從事 AI 工作? 砸錢就對了 | 國際焦點 | 國際 | 經濟日報",
+      "description": "為幫助失業的年輕人投入AI相關工作，南韓政府決定負擔他們的部分薪資，願意聘用年輕人從事AI職務的企業，政府每月將提供最高225萬韓元、相當於1,690美元補助，最長可持續兩年，總計提供約4萬美元補助。",
+      "publishedAt": "2026-12-30T09:55:58.152Z",
+      "discoveredAt": "2026-12-30T09:55:58.152Z",
       "topics": [
         "Taiwan business",
+        "investment",
+        "semiconductor",
         "AI",
-        "management",
-        "industry"
+        "data center"
       ],
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 10,
+      "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },

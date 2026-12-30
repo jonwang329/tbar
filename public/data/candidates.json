@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-29T22:09:32.840Z",
+  "updatedAt": "2026-12-30T02:43:48.819Z",
   "candidates": [
+    {
+      "id": "cand_d17f3b65c6ebfafb6087",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9969897?from=edn_maintab_index",
+      "title": "美股收盤／美光大跌4.5% 晶片股齊跌 標普出現死亡交叉 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國股市周二收低，晶片和記憶體股普遍下跌，美光大跌4.5%，成為標普500指數表現最差的成分股。投資人擔心晶片出口限制加嚴，加上AI資安事件引發監管疑慮、美國公債殖利率持續攀升，科技股賣壓加重，標普500指數連兩天收黑，並出現「死亡交叉」技術訊號。",
+      "publishedAt": "2026-12-30T02:43:37.605Z",
+      "discoveredAt": "2026-12-30T02:43:37.605Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_d39589fbae1a7a336294",
       "sourceLastModified": null,
@@ -566,6 +596,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_02ddc4540acd04babea6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9969937?from=edn_maintab_index",
+      "title": "輝達霸權鬆動！客戶考慮「變心」傳 Google 估明年 AI 晶片產量傳追平輝達 | 國際焦點 | 國際 | 經濟日報",
+      "description": "在輝達執行長黃仁勳閃電離職又復職、並陷政治風波後，輝達的市場掌控力正鬆動，客戶如今轉向評估採用超微（AMD）與Google AI晶片的可能性；Google更預期明年在台積電等代工廠的晶片產量將與輝達相當，顯示AI晶片市場版圖可能迎來劇烈重塑。",
+      "publishedAt": "2026-12-30T02:43:37.605Z",
+      "discoveredAt": "2026-12-30T02:43:37.605Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_27828d75a5905c988238",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -573,7 +633,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9969645?from=edn_maintab_index",
-      "title": "美 AI 三巨頭面臨集體訴訟 恐阻礙先進模型開發 牽動台廠後市 | 產業熱點 | 產業 | 經濟日報",
+      "title": "美 AI 三巨頭面臨集體訴訟 恐阻礙先進模型開發 牽動台廠後市 2026-12-30 03:08",
       "description": "OpenAI、Anthropic、Meta等AI巨頭遭美國四個州提出集體訴訟，指控三家公司違反公共妨害法，忽略網路安全管理，從事「極度危險」活動，並尋求法院頒布禁制令，在獨立審查程序確認相關活動安全無虞前，禁止開發或發布更先進的AI模型。",
       "publishedAt": "2026-12-29T22:09:19.785Z",
       "discoveredAt": "2026-12-29T22:09:19.785Z",
@@ -587,7 +647,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1166,182 +1226,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f1844f33b63c5734791c",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/indep/1008343",
-      "title": "數位轉型不只是導入 AI！台灣三菱電梯如何攜手伊雲谷，運用 AWS 雲端，從技術傳承到企業知識管理？",
-      "description": "當資深技術人才陸續退休，企業如何延續數十年的技術經驗？台灣三菱電梯攜手伊雲谷，運用AWS雲端與生成式 AI，從維保流程到企業知識管理，將技術經驗轉化為可持續累積的知識資產，深化數位轉型。",
-      "publishedAt": "2026-12-23T10:00:00+08:00",
-      "discoveredAt": "2026-12-23T05:32:29.480Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 50,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_cfb9ecc61a62057ad5bd",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9956793",
-      "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌 | 美股動態 | 國際 | 經濟日報",
-      "description": "美股四大指數周二（22日）收黑，標普500和那斯達克指數終結連續四個交易日的上漲趨勢，輝達等大型晶片股領跌，費城半導體指數重挫4.5%。美國眾議院通過了晶片出口管制法案，此舉可能招致北京方面的反制，重新引發了對AI貿易的擔憂並對半導體類股帶來壓力。",
-      "publishedAt": "2026-12-22T23:57:04.592Z",
-      "discoveredAt": "2026-12-22T23:57:04.592Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ad407cf71006f8a4e416",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9956793?from=edn_maintab_index",
-      "title": "美股收盤／四大指數收黑 費半指數重挫4.5% 輝達等晶片股帶頭挫跌 | 美股動態 | 國際 | 經濟日報",
-      "description": "美股四大指數周二（22日）收黑，標普500和那斯達克指數終結連續四個交易日的上漲趨勢，輝達等大型晶片股領跌，費城半導體指數重挫4.5%。美國眾議院通過了晶片出口管制法案，此舉可能招致北京方面的反制，重新引發了對AI貿易的擔憂並對半導體類股帶來壓力。",
-      "publishedAt": "2026-12-22T23:57:04.592Z",
-      "discoveredAt": "2026-12-22T23:57:04.592Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_341f8c33feded20741ae",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9956721?from=edn_maintab_index",
-      "title": "標普將輝達信評降1級至AA-展望負面 點名監督與治理缺失 | 美股動態 | 國際 | 經濟日報",
-      "description": "國際信用評級機構標準普爾今天將美國人工智慧（AI）晶片大廠輝達（Nvidia）的長期信用評等下調1級，由AA降至AA-，...",
-      "publishedAt": "2026-12-22T23:57:04.592Z",
-      "discoveredAt": "2026-12-22T23:57:04.592Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_9bc0f0bbd6e17003f9f1",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9955572?from=edn_hottest_index",
-      "title": "北京反制美晶片管制不只稀土 彭博盤點三大手段 連美 AI 基建都可能受創",
-      "description": "美國國會通過法案，進一步管制中國大陸取得高階人工智慧（AI）晶片和半導體設備。美中正設法延續得來不易的貿易休戰協議，此舉恐使雙方關係再度緊張。",
-      "publishedAt": "2026-12-22T23:57:04.592Z",
-      "discoveredAt": "2026-12-22T23:57:04.592Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e580d2bc8269e3a84c4f",
-      "sourceLastModified": "2026-12-22T22:19:30.069Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/holiday-extras",
-      "title": "Building a data-driven, efficient culture with AI",
-      "description": "Holiday Extras rolls out ChatGPT Enterprise across every team, boosting productivity by 500 hours weekly.",
-      "publishedAt": "2026-12-22T22:19:30.069Z",
-      "discoveredAt": "2026-08-14T22:53:52.286Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1399,44 +1283,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_f0a5726eeaf111adc018",
-      "sourceLastModified": "2026-12-22T23:52:49.848Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-      "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
-      "description": "Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and secure execution to multi-step AI workflows powered by OpenAI.",
-      "publishedAt": "2026-12-22T23:52:49.848Z",
-      "discoveredAt": "2026-09-14T22:36:42.476Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 82,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1bdd41c842e0855ca1ad",
+      "id": "cand_b7184561f00575f76f3e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9969811?from=edn_maintab_index",
-      "title": "民主黨擬加強 AI 審查 馬斯克等科技大咖明年2月9日赴眾院作證 | 國際焦點 | 國際 | 經濟日報",
-      "description": "馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。這將顯示即將掌握國...",
-      "publishedAt": "2026-12-29T22:09:19.785Z",
-      "discoveredAt": "2026-12-29T22:09:19.785Z",
+      "url": "https://money.udn.com/money/story/5599/9970084?from=edn_maintab_index",
+      "title": "Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義 | 國際焦點 | 國際 | 經濟日報",
+      "description": "Meta公司的AI長汪滔（Alexandr Wang）顯然也是認為AI將取代人類工作者的AI高層主管之一，他甚至在今夏一場私人活動中，把人類形容是「愚蠢」且「弱智」，意味根本無法與AI競爭，相關發言經媒體揭露後引發軒然大波。汪滔周二（29日）已發文道歉，但仍堅稱發言遭到斷章取義。",
+      "publishedAt": "2026-12-30T02:43:37.605Z",
+      "discoveredAt": "2026-12-30T02:43:37.605Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1453,6 +1310,36 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_1bdd41c842e0855ca1ad",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9969811?from=edn_maintab_index",
+      "title": "民主黨擬加強 AI 審查 馬斯克等科技大咖明年2月9日赴眾院作證 2026-12-30 03:21",
+      "description": "馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。這將顯示即將掌握國...",
+      "publishedAt": "2026-12-29T22:09:19.785Z",
+      "discoveredAt": "2026-12-29T22:09:19.785Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 90,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
       "leaderMatch": true
     },
     {
@@ -1463,7 +1350,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/7307/9969604?from=edn_maintab_index",
-      "title": "經長：美晶片法影響中性 AI 趨勢不變 訂單仍會成長 | 政經焦點 | 要聞 | 經濟日報",
+      "title": "經長：美晶片法影響中性 AI 趨勢不變 訂單仍會成長 2026-12-30 02:53",
       "description": "美國參眾兩院通過晶片出口管制法案，經濟部長龔明鑫昨（29）日表示，該法案上路對台灣影響屬於「中性」，主要是強化違規轉運查核，業者須承擔更多客戶查證責任，增加行政程序及查核成本。",
       "publishedAt": "2026-12-29T22:09:19.785Z",
       "discoveredAt": "2026-12-29T22:09:19.785Z",
@@ -1477,7 +1364,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1647,62 +1534,6 @@
       "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
       "publishedAt": "2026-12-23T23:22:37.055Z",
       "discoveredAt": "2026-12-12T01:25:27.570Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_857c4477af42b4807790",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/blog/3023841",
-      "title": "「最近感覺像真的被公車撞了」 黃仁勳復職首度專訪，揭輝達新商業模式與接班計畫",
-      "description": "黃仁勳最新專訪重點整理！從婚外情反省、輝達接班人計畫、晶片租賃新商業模式，到AI開源模型戰略與60位直屬主管的管理哲學，看黃仁勳如何重新定位輝達、重建信任。",
-      "publishedAt": "2026-12-23T08:02:29+08:00",
-      "discoveredAt": "2026-12-29T07:42:29.527Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 10,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_8cfa8243d149d2aabbf7",
-      "sourceLastModified": "2026-12-22T22:20:03.803Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "title": "Opening an OpenAI Office in Canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "publishedAt": "2026-12-22T22:20:03.803Z",
-      "discoveredAt": "2026-12-22T19:37:00.562Z",
       "topics": [
         "AI",
         "models",

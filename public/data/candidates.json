@@ -1,7 +1,97 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-30T17:30:14.047Z",
+  "updatedAt": "2026-12-30T22:55:25.417Z",
   "candidates": [
+    {
+      "id": "cand_6ecdedc25eb86a99c06f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9972210?from=edn_maintab_index",
+      "title": "美股收盤／Fed 再升息陰影罩美股 道瓊跌近500點 輝達跌2.5% 資安股逆勢大漲 | 美股動態 | 國際 | 經濟日報",
+      "description": "美國股市周三（30日）收低，聯準會（Fed）會議紀錄顯示，官員普遍支持明年繼續升息，AI投資和資安疑慮也拖累科技股。道瓊跌近500點，輝達下跌2.5%，資安股卻逆勢走高。",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_e5913ca65ac78ca84e04",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9971948?from=edn_maintab_index",
+      "title": "台股2026封關 四名師喊抱股跨年 持股比維持五至七成 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股昨（30）日開低走高，尾盤買盤湧進，終場漲301點收39,075點，收復39K大關，今（31）日封關能否站上4萬點受關注。展望後市，四大名師認為，投資人「可適度」抱股跨年，整體資金持股比例可保持五成至七成，以掌握AI成長及題材輪動機會。",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_8572ee3025b1dd5c3161",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9971915?from=edn_maintab_index",
+      "title": "高階 AI 需求強勁！亞馬遜算力漲價約10% 台達電、良維等協力廠威風 | 產業熱點 | 產業 | 經濟日報",
+      "description": "亞馬遜AWS昨（30）日宣布今年來第三度漲價策略，主要針對旗下搭載輝達B200 GPU的P6-B200算力預留方案，漲幅約10%，將於2027年1月7日起生效。市場看好，此舉凸顯高階AI算力需求強勁，帶旺台達電、良維、jpp-KY等供應鏈業績。",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_dab32e63a12da5e7298c",
       "sourceLastModified": null,
@@ -597,6 +687,66 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_a0fa648c436f9168de3e",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9971946?from=edn_maintab_index",
+      "title": "挑戰 AI 一哥地位 Google TPU 明年投片量追平輝達 聯發科將成大贏家 | 產業熱點 | 產業 | 經濟日報",
+      "description": "路透報導，輝達執行長黃仁勳相關風波未平之際，輝達在AI市場掌控力正在鬆動，陸續有包括Meta等大客戶「變心」，改採其他AI平台方案，Google更是強勢崛起，明年旗下張量處理器（TPU）在台積電等晶圓廠的投片量與輝達相當。",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_d3437f74046afbaffad9",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9971916?from=edn_maintab_index",
+      "title": "Google 遭駭 AI 廠陷信任危機 台系相關概念股全面走強 | 產業熱點 | 產業 | 經濟日報",
+      "description": "AI巨頭狀況不斷，繼Anthropic旗下大語言模型Claude爆發「間諜門」事件後，Google也傳出兩款模型耶誕假期期間遭駭，AI大廠接連爆出隱私爭議與資安問題，陷入信任危機。",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_a2c50f153b5aa4283b5d",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -645,7 +795,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -672,7 +822,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -699,7 +849,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1338,6 +1488,126 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_b3ba978fe4403a74d24b",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9972106",
+      "title": "紐時：SpaceX 暗中用 Anthropic 的 AI 模型 訓練聊天機器人 Grok | 美股動態 | 國際 | 經濟日報",
+      "description": "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在A...",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_70a0580aeb09c4f1d4b6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9972106?from=edn_maintab_index",
+      "title": "紐時：SpaceX 暗中用 Anthropic 的 AI 模型 訓練聊天機器人 Grok | 美股動態 | 國際 | 經濟日報",
+      "description": "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在A...",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_d74507cb7488bdb54ddd",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9972168?from=edn_newest_index",
+      "title": "AI疑慮升溫 美股收黑",
+      "description": "",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5762746b18894a1628c6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5629/9971951?from=edn_course_index",
+      "title": "詹文男 / 數位轉型學院共同創辦人暨院長、臺灣大學商學研究所兼任教授 AI 省了時間，老闆省了什麼？",
+      "description": "",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_22eedc83cf9998f4089a",
       "sourceLastModified": null,
       "sourceId": "businessweekly",
@@ -1345,7 +1615,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://www.businessweekly.com.tw/business/indep/1008356",
-      "title": "AI 掀起住宅革命 開創房子有智商的時代 寶舖建設從打造好房子到打造會照顧人的房子｜商周",
+      "title": "AI 掀起住宅革命 開創房子有智商的時代 寶舖建設從打造好房子到打造會照顧人的房子",
       "description": "「第五代住宅」ANLB 原生建築生命體，誓言帶來一場建築新革命，開啟從「以建築為本體」，邁向「以人為本體」的住宅新時代。",
       "publishedAt": "2026-12-31T00:00:00+08:00",
       "discoveredAt": "2026-12-30T17:29:59.135Z",
@@ -1358,7 +1628,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 95,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1514,123 +1784,6 @@
       "businessScore": 60,
       "importanceScore": 65,
       "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_eec421bf03a48cb2b749",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5710/9968127?from=edn_maintab_index",
-      "title": "台化變身矽晶圓概念股！攻 AI 供電、散熱商機 股價站上月線 2026-12-29 11:49",
-      "description": "",
-      "publishedAt": "2026-12-29T07:42:29.527Z",
-      "discoveredAt": "2026-12-29T07:42:29.527Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_f444074531d69da928a8",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/6710/9968805?from=edn_newest_index",
-      "title": "搶搭台灣黃金30年浪潮 「富創得 AI 新創園區」封頂上樑 2026-12-29 15:41",
-      "description": "",
-      "publishedAt": "2026-12-29T07:42:29.527Z",
-      "discoveredAt": "2026-12-29T07:42:29.527Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_c9b70b86215a2ab47b72",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5613/9968802?from=edn_newest_index",
-      "title": "2027年 AI 成長動能延續 安聯投信：聚焦獲利品質與信用風險",
-      "description": "",
-      "publishedAt": "2026-12-29T07:42:29.527Z",
-      "discoveredAt": "2026-12-29T07:42:29.527Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ba97e18be2bf16393c0a",
-      "sourceLastModified": "2026-12-23T23:22:37.055Z",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "sourceKind": "primary",
-      "sourcePriority": "P1",
-      "url": "https://openai.com/index/transforming-athlete-training",
-      "title": "Breaking world records with ChatGPT",
-      "description": "Joshua Iyalla used ChatGPT to rethink his training and went on to break three speed-punching world records. Now he and his brother Joel are working to make martial arts more accessible.",
-      "publishedAt": "2026-12-23T23:22:37.055Z",
-      "discoveredAt": "2026-12-12T01:25:27.570Z",
-      "topics": [
-        "AI",
-        "models",
-        "enterprise",
-        "infrastructure"
-      ],
-      "countries": [],
-      "freshnessScore": 10,
-      "sourceQualityScore": 96,
-      "taiwanScore": 35,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 95,
       "leaderMatch": false
     }
   ]

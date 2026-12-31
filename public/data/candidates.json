@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31T03:26:33.147Z",
+  "updatedAt": "2026-12-31T11:27:06.109Z",
   "candidates": [
+    {
+      "id": "cand_c6bac7a5521d767381f7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/124512/9973239",
+      "title": "整理包／台達電創辦人鄭崇華辭世！從15人小工廠到 AI 關鍵大廠 回顧環保教父的傳奇人生 | 整理包 | 專題 | 經濟日報",
+      "description": "台達電（2308）31日宣布，創辦人暨榮譽董事長鄭崇華於2026年12月30日在親人陪伴下安詳辭世，享耆壽92歲。 台達電表示，將遵照鄭崇華遺願，不發訃聞、不辦公祭，並婉謝各界輓聯及花籃。(延伸閱讀：台達電創辦人鄭崇華逝世 享耆壽 92 歲) 從飛機維修工程師、工廠品管主管，到創立全球電源供應器大廠，鄭崇華不僅見證台灣電子產業的崛起，更將環保節能理念融入企業經營，讓台達電在AI時代成為電源及散熱領域的重要供應商。 《經濟日報》整理鄭崇華的生平、創業故事、經營哲學，回顧這位被譽為「環保教父」的科技業傳奇人物。 一、鄭崇華是誰？曾從修手錶、修飛機做起 1930年代鄭崇華出生於福建建甌，1949年因國共內戰來台，就讀台中一中，1959年自成功大學電機系畢業，隨後進入亞洲航空公司，負責飛機儀器維修工作。 有趣的是，鄭崇華曾回憶，當年亞洲航空的老師傅並未直接讓他們維修飛機，而是要求從拆解、組裝機械手錶做起，藉此培養耐心、專注力及精密操作能力。 後來，鄭崇華轉往美商精密電子公司（TRW）任職，從事電子零組件品質管理，逐步升任工廠品管主管。這兩段工作經歷，為日後創業累積了工程技術",
+      "publishedAt": "2026-12-31T11:26:55.080Z",
+      "discoveredAt": "2026-12-31T11:26:55.080Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_28b4f34bfef2eb59a6da",
       "sourceLastModified": null,
@@ -747,6 +777,96 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_9adf79fb27b592408a39",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9973594",
+      "title": "台達電完成兩階段傳承 迎接全球 AI 新局 | 產業熱點 | 產業 | 經濟日報",
+      "description": "電源管理暨散熱大廠台達電（2308）創辦人鄭崇華30日辭世，隨著精神領袖謝幕，台達電在歷經「兩階段世代」傳承後，也正式邁入全新時代，迎接2027年全球AI新局。",
+      "publishedAt": "2026-12-31T11:26:55.080Z",
+      "discoveredAt": "2026-12-31T11:26:55.080Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_23eb02cb390136f1bc44",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9973615?from=edn_maintab_index",
+      "title": "OpenAI 不排除自建晶圓廠 考慮走向完全垂直整合 | 美股動態 | 國際 | 經濟日報",
+      "description": "OpenAI硬體副總裁何理查（Richard Ho，音譯）接受Semafor訪問時表示，從冷卻系統到晶片互聯和伺服器機櫃設計，如今支撐AI發展的所有核心實體元素，都能透過AI模型獲得大幅提升。這讓一些過去在實踐和財務上看似不可能的領域，例如建設晶圓廠，都不再顯得那麼瘋狂。他不排除OpenAI建設自有晶圓廠的可能性，以及走向完全垂直整合。",
+      "publishedAt": "2026-12-31T11:26:55.080Z",
+      "discoveredAt": "2026-12-31T11:26:55.080Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_8f82711cd8f0db3fb04f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/124512/9973239?from=edn_maintab_index",
+      "title": "整理包／台達電創辦人鄭崇華辭世！從15人小工廠到 AI 關鍵大廠 回顧環保教父的傳奇人生 2026-12-31 15:47",
+      "description": "",
+      "publishedAt": "2026-12-31T11:26:55.080Z",
+      "discoveredAt": "2026-12-31T11:26:55.080Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_a0fa648c436f9168de3e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -855,7 +975,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -882,7 +1002,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1458,36 +1578,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_9e4a31bdf814a0831a15",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9959298?from=edn_maintab_index",
-      "title": "記憶體大賺現金怎麼花？SK 海力士砸100億美元成立基金 再押注 AI 半導體 2026-12-24 08:04",
-      "description": "",
-      "publishedAt": "2026-12-24T03:44:27.609Z",
-      "discoveredAt": "2026-12-24T03:44:27.609Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1514,6 +1604,36 @@
       "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_316ca9e0f892bed79eb0",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5710/9973633?from=edn_maintab_index",
+      "title": "日月光成 AI 浪潮下的大贏家之一！2026年股價、市值雙雙翻倍 | 集中市場 | 證券 | 經濟日報",
+      "description": "全球封測龍頭日月光投控（3711）搭上AI晶片先進封裝熱潮，2026年股價、市值雙雙翻倍，31日以511元封關，全年大漲260.5元，漲幅達104%，市值暴增約1.18兆元，達2.29兆元，相當於一年內又漲出一家日月光投控，成為AI浪潮下的大贏家之一。",
+      "publishedAt": "2026-12-31T11:26:55.080Z",
+      "discoveredAt": "2026-12-31T11:26:55.080Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1629,7 +1749,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1658,127 +1778,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_b7184561f00575f76f3e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9970084?from=edn_maintab_index",
-      "title": "Meta AI 長汪滔罵人類「愚蠢弱智」遲早被 AI 取代！急道歉仍喊斷章取義 | 國際焦點 | 國際 | 經濟日報",
-      "description": "Meta公司的AI長汪滔（Alexandr Wang）顯然也是認為AI將取代人類工作者的AI高層主管之一，他甚至在今夏一場私人活動中，把人類形容是「愚蠢」且「弱智」，意味根本無法與AI競爭，相關發言經媒體揭露後引發軒然大波。汪滔周二（29日）已發文道歉，但仍堅稱發言遭到斷章取義。",
-      "publishedAt": "2026-12-30T02:43:37.605Z",
-      "discoveredAt": "2026-12-30T02:43:37.605Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_1bdd41c842e0855ca1ad",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9969811?from=edn_maintab_index",
-      "title": "民主黨擬加強 AI 審查 馬斯克等科技大咖明年2月9日赴眾院作證 2026-12-30 03:21",
-      "description": "馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。這將顯示即將掌握國...",
-      "publishedAt": "2026-12-29T22:09:19.785Z",
-      "discoveredAt": "2026-12-29T22:09:19.785Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": true
-    },
-    {
-      "id": "cand_2a9c7feaba268b8b834c",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9969604?from=edn_maintab_index",
-      "title": "經長：美晶片法影響中性 AI 趨勢不變 訂單仍會成長 2026-12-30 02:53",
-      "description": "美國參眾兩院通過晶片出口管制法案，經濟部長龔明鑫昨（29）日表示，該法案上路對台灣影響屬於「中性」，主要是強化違規轉運查核，業者須承擔更多客戶查證責任，增加行政程序及查核成本。",
-      "publishedAt": "2026-12-29T22:09:19.785Z",
-      "discoveredAt": "2026-12-29T22:09:19.785Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_ad44fbc054d66d39d403",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124480/9969378?from=edn_VIP_index_side",
-      "title": "AI 變局衝擊波2／台灣經濟一飛衝天之後呢？4大觀察拆解「黃仁勳溢價」的下一步",
-      "description": "",
-      "publishedAt": "2026-12-29T22:09:19.785Z",
-      "discoveredAt": "2026-12-29T22:09:19.785Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,

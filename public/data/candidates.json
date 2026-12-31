@@ -1,7 +1,157 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-30T22:55:25.417Z",
+  "updatedAt": "2026-12-31T03:26:33.147Z",
   "candidates": [
+    {
+      "id": "cand_28b4f34bfef2eb59a6da",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/10869/9972533",
+      "title": "11月製造業續亮黃紅燈 明年 AI 伺服器出貨增幅恐低於三成 | 總經趨勢 | 要聞 | 經濟日報",
+      "description": "台經院31日公布11月製造業景氣信號值為16.08分，較上月減少1.14分，燈號續亮代表景氣揚升的黃紅燈。展望明年，台經院預估，AI投資熱潮可延續至明年第1季，仍為支撐製造業景氣的核心動能，惟受美國科技出口管制趨嚴及環保監管疑慮影響，明年AI伺服器出貨成長率恐降至三成以下。",
+      "publishedAt": "2026-12-31T03:26:18.525Z",
+      "discoveredAt": "2026-12-31T03:26:18.525Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_6b37e9bd728f76c455d4",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9972341",
+      "title": "美超微走私案新指控！訴狀指輝達員工遭收買 晶片經台灣或日本輸中 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國伺服器製造商、輝達主要客戶美超微（Super Micro Computer）的共同創辦人3月遭聯邦檢方起訴，涉嫌將價值約25億美元（約台幣828億元）、搭載輝達先進AI晶片的伺服器走私至中國大陸。CBS新聞報導，美超微遭投資人控告，上周提交的修正訴狀揭露涉嫌走私的計畫，指一名輝達員工遭到「收買」，在檢查亞洲資料中心時對晶片走私的證據視而不見。",
+      "publishedAt": "2026-12-31T03:26:18.525Z",
+      "discoveredAt": "2026-12-31T03:26:18.525Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_797c35f5a9010ea38686",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/10869/9972533?from=edn_maintab_index",
+      "title": "11月製造業續亮黃紅燈 明年 AI 伺服器出貨增幅恐低於三成 | 總經趨勢 | 要聞 | 經濟日報",
+      "description": "台經院31日公布11月製造業景氣信號值為16.08分，較上月減少1.14分，燈號續亮代表景氣揚升的黃紅燈。展望明年，台經院預估，AI投資熱潮可延續至明年第1季，仍為支撐製造業景氣的核心動能，惟受美國科技出口管制趨嚴及環保監管疑慮影響，明年AI伺服器出貨成長率恐降至三成以下。",
+      "publishedAt": "2026-12-31T03:26:18.525Z",
+      "discoveredAt": "2026-12-31T03:26:18.525Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_b1b18b7bea14472ec4a5",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9972469?from=edn_maintab_index",
+      "title": "AI 發現加密技術潛在弱點 美國催企業加快更新 首度點名汰換這些演算法 | 國際焦點 | 國際 | 經濟日報",
+      "description": "有鑒於Anthropic和OpenAI發現部分加密技術的潛在弱點，美國國家安全局（NSA）等機關周三首度點名橢圓曲線密碼等演算法，催促企業加快改用後量子密碼，以保護公用事業、電信網路及加密貨幣安全。",
+      "publishedAt": "2026-12-31T03:26:18.525Z",
+      "discoveredAt": "2026-12-31T03:26:18.525Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_978fd73e6d82c899c4b7",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9972341?from=edn_maintab_index",
+      "title": "美超微走私案新指控！訴狀指輝達員工遭收買 晶片經台灣或日本輸中 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國伺服器製造商、輝達主要客戶美超微（Super Micro Computer）的共同創辦人3月遭聯邦檢方起訴，涉嫌將價值約25億美元（約台幣828億元）、搭載輝達先進AI晶片的伺服器走私至中國大陸。CBS新聞報導，美超微遭投資人控告，上周提交的修正訴狀揭露涉嫌走私的計畫，指一名輝達員工遭到「收買」，在檢查亞洲資料中心時對晶片走私的證據視而不見。",
+      "publishedAt": "2026-12-31T03:26:18.525Z",
+      "discoveredAt": "2026-12-31T03:26:18.525Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_6ecdedc25eb86a99c06f",
       "sourceLastModified": null,
@@ -10,7 +160,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9972210?from=edn_maintab_index",
-      "title": "美股收盤／Fed 再升息陰影罩美股 道瓊跌近500點 輝達跌2.5% 資安股逆勢大漲 | 美股動態 | 國際 | 經濟日報",
+      "title": "美股收盤／Fed 再升息陰影罩美股 道瓊跌近500點 輝達跌2.5% 資安股逆勢大漲 2026-12-31 06:30",
       "description": "美國股市周三（30日）收低，聯準會（Fed）會議紀錄顯示，官員普遍支持明年繼續升息，AI投資和資安疑慮也拖累科技股。道瓊跌近500點，輝達下跌2.5%，資安股卻逆勢走高。",
       "publishedAt": "2026-12-30T22:55:12.023Z",
       "discoveredAt": "2026-12-30T22:55:12.023Z",
@@ -24,7 +174,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -597,96 +747,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_e7876a47099b851bdbfe",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9959254",
-      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% | 美股動態 | 國際 | 經濟日報",
-      "description": "美中同意延長貿易休戰協議半年，美國總統川普也暗示可能否決晶片出口管制法案，帶動投資人重新搶進人工智慧（AI）概念股。儘管美國11月通膨高於預期，市場更加篤定聯準會（Fed）明年1月將再升息，美股三大指數周三（23日）仍全面收高，標普500指數創本月3日以來新高。",
-      "publishedAt": "2026-12-23T23:47:10.339Z",
-      "discoveredAt": "2026-12-23T23:47:10.339Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_be738dd84df4121f7296",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9959254?from=edn_maintab_index",
-      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% 2026-12-24 06:33",
-      "description": "美中同意延長貿易休戰協議半年，美國總統川普也暗示可能否決晶片出口管制法案，帶動投資人重新搶進人工智慧（AI）概念股。儘管美國11月通膨高於預期，市場更加篤定聯準會（Fed）明年1月將再升息，美股三大指數周三（23日）仍全面收高，標普500指數創本月3日以來新高。",
-      "publishedAt": "2026-12-23T23:47:10.339Z",
-      "discoveredAt": "2026-12-23T23:47:10.339Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_810c52401a9274e9d7d7",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9958956?from=edn_maintab_index",
-      "title": "美最大電網公司 PJM 示警缺電 拖累 AI 基建牽動台鏈出貨 | 產業熱點 | 產業 | 經濟日報",
-      "description": "美國最大電網公司PJM聯合電網公司發出警訊，AI資料中心快速在全美擴張，電力缺口可能高達16.3GW，最早2027年夏季將面臨停電風險，同時民主黨主掌美國國會，AI伺服器市場面臨缺電及政治兩大壓力，恐牽連鴻海、廣達、緯創等供應鏈後續出貨。",
-      "publishedAt": "2026-12-23T23:47:10.339Z",
-      "discoveredAt": "2026-12-23T23:47:10.339Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_a0fa648c436f9168de3e",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -694,7 +754,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5612/9971946?from=edn_maintab_index",
-      "title": "挑戰 AI 一哥地位 Google TPU 明年投片量追平輝達 聯發科將成大贏家 | 產業熱點 | 產業 | 經濟日報",
+      "title": "挑戰 AI 一哥地位 Google TPU 明年投片量追平輝達 聯發科將成大贏家 2026-12-31 03:36",
       "description": "路透報導，輝達執行長黃仁勳相關風波未平之際，輝達在AI市場掌控力正在鬆動，陸續有包括Meta等大客戶「變心」，改採其他AI平台方案，Google更是強勢崛起，明年旗下張量處理器（TPU）在台積電等晶圓廠的投片量與輝達相當。",
       "publishedAt": "2026-12-30T22:55:12.023Z",
       "discoveredAt": "2026-12-30T22:55:12.023Z",
@@ -708,7 +768,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -849,7 +909,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1428,36 +1488,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_1e43fdcab501f34f79d8",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9959028?from=edn_maintab_index",
-      "title": "輝達 AI 晶片違規轉運問題延燒 美方追查盯上技嘉、華碩 | 產業熱點 | 產業 | 經濟日報",
-      "description": "外媒《The Information》披露，美國官員在追查輝達AI晶片違規轉運問題過程中，已對三家廠商的AI伺服器展開調查，當中包括台灣技嘉與華碩兩大品牌。業界憂心，相關公司捲入美國調查風暴，等於「被盯上了」，後續出貨時程恐遞延甚至喊卡，不利業績表現。",
-      "publishedAt": "2026-12-23T23:47:10.339Z",
-      "discoveredAt": "2026-12-23T23:47:10.339Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1525,7 +1555,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9972106?from=edn_maintab_index",
-      "title": "紐時：SpaceX 暗中用 Anthropic 的 AI 模型 訓練聊天機器人 Grok | 美股動態 | 國際 | 經濟日報",
+      "title": "紐時：SpaceX 暗中用 Anthropic 的 AI 模型 訓練聊天機器人 Grok 2026-12-31 01:45",
       "description": "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在A...",
       "publishedAt": "2026-12-30T22:55:12.023Z",
       "discoveredAt": "2026-12-30T22:55:12.023Z",
@@ -1539,7 +1569,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1599,7 +1629,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1749,36 +1779,6 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_d70dea97c0adc61f3e5e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/124480/9966406?from=edn_maintab_index",
-      "title": "迫切的危機1／量子電腦＋AI 掀超級資安風暴 PQC 是解方？4大觀察一次看 2026-12-28 15:06",
-      "description": "「對駭客來說，攻擊不一定要等到Q-Day（量子電腦足以破解現有密碼機制的那一天）才開始。他可以隨時發動攻擊，你甚至不知道他是否已經開始破解，竊取你的數位保單資料。等到算力成熟後，再破解原來的加密方式，把1,000萬元保險額度，變成5,000萬元，而這一連串過程你和保險公司都完全不知情。」",
-      "publishedAt": "2026-12-29T07:42:29.527Z",
-      "discoveredAt": "2026-12-29T07:42:29.527Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,

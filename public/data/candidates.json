@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31T11:27:06.109Z",
+  "updatedAt": "2026-12-31T18:56:34.158Z",
   "candidates": [
+    {
+      "id": "cand_c122ae0e93aaf116ffea",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5618/9973752?from=edn_maintab_index",
+      "title": "大華銀 ETF 00918換股13進13出 聚焦泛半導體價值股 | 基金天地 | 理財 | 經濟日報",
+      "description": "2026年台股歷經AI題材推升與高檔評價修正，進入下半年後，受到國際資金調整、科技股估值收斂及AI投資效益疑慮影響，市場震盪加劇。展望2027年，台股雖有企業獲利成長與AI產業升級支撐，但隨著全球資金環境變化及市場不確定性升高，投資策略將由過去偏重成長題材，逐步轉向兼顧企業基本面、合理評價與股息收益。",
+      "publishedAt": "2026-12-31T18:56:17.794Z",
+      "discoveredAt": "2026-12-31T18:56:17.794Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_cb3ae392a30542a9b174",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/124480/9969368?from=index_special_cards",
+      "title": "AI 變局衝擊波1／美國晶片法案受害者：東南亞資料中心半價求售 台鏈高毛利時代掰了？ | 深度報導 | 專題 | 經濟日報",
+      "description": "美國國會日前通過三項最嚴格的晶片管制法案，將送交川普總統通過，分別是：人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（Match Act）、晶片安全法案（Chip Security Act）。這三大法案的目的是全面封堵中國等受關切的國家，透過任何途徑取得美國先進的AI算力與半導體技術，並將現行的行政管制措施法制化，以強化國會監督。",
+      "publishedAt": "2026-12-31T18:56:17.794Z",
+      "discoveredAt": "2026-12-31T18:56:17.794Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_c6bac7a5521d767381f7",
       "sourceLastModified": null,
@@ -814,7 +874,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/123398/9973615?from=edn_maintab_index",
-      "title": "OpenAI 不排除自建晶圓廠 考慮走向完全垂直整合 | 美股動態 | 國際 | 經濟日報",
+      "title": "OpenAI 不排除自建晶圓廠 考慮走向完全垂直整合 2026-12-31 17:32",
       "description": "OpenAI硬體副總裁何理查（Richard Ho，音譯）接受Semafor訪問時表示，從冷卻系統到晶片互聯和伺服器機櫃設計，如今支撐AI發展的所有核心實體元素，都能透過AI模型獲得大幅提升。這讓一些過去在實踐和財務上看似不可能的領域，例如建設晶圓廠，都不再顯得那麼瘋狂。他不排除OpenAI建設自有晶圓廠的可能性，以及走向完全垂直整合。",
       "publishedAt": "2026-12-31T11:26:55.080Z",
       "discoveredAt": "2026-12-31T11:26:55.080Z",
@@ -828,7 +888,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -975,7 +1035,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1002,7 +1062,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1029,7 +1089,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1608,6 +1668,66 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_6f33476cd671d4347366",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9974002?from=edn_maintab_index",
+      "title": "美國股市2026年最後交易日 三大指數開盤走低 | 美股動態 | 國際 | 經濟日報",
+      "description": "由於人工智慧（AI）交易亂流和貨幣政策緊縮的影響，美國股市在2026年最後一個交易日受到拖累，三大指數今天開盤挫跌",
+      "publishedAt": "2026-12-31T18:56:17.794Z",
+      "discoveredAt": "2026-12-31T18:56:17.794Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_4db8b3915d1603f22671",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/11112/9973934?from=edn_maintab_index",
+      "title": "台指期夜盤封關前力拚39K？上半場竟由紅翻黑 | 期貨市場 | 期貨 | 經濟日報",
+      "description": "聯準會釋出偏鷹訊號，加上AI資安風險再添變數，台指期夜盤於38.7K、5日線附近多空交戰，31日以38,780點開低，盤中走勢持續震盪。截至傍晚9點30分，台指期夜盤報38,747點、跌128點、跌幅0.3%。剛開盤空方率先攻擊、隨後多方反擊，最高由黑翻紅達38,969點，距離39k僅差31點，最低暫達38,652點，並持續震盪。",
+      "publishedAt": "2026-12-31T18:56:17.794Z",
+      "discoveredAt": "2026-12-31T18:56:17.794Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_316ca9e0f892bed79eb0",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1615,7 +1735,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5710/9973633?from=edn_maintab_index",
-      "title": "日月光成 AI 浪潮下的大贏家之一！2026年股價、市值雙雙翻倍 | 集中市場 | 證券 | 經濟日報",
+      "title": "日月光成 AI 浪潮下的大贏家之一！2026年股價、市值雙雙翻倍 2026-12-31 17:43",
       "description": "全球封測龍頭日月光投控（3711）搭上AI晶片先進封裝熱潮，2026年股價、市值雙雙翻倍，31日以511元封關，全年大漲260.5元，漲幅達104%，市值暴增約1.18兆元，達2.29兆元，相當於一年內又漲出一家日月光投控，成為AI浪潮下的大贏家之一。",
       "publishedAt": "2026-12-31T11:26:55.080Z",
       "discoveredAt": "2026-12-31T11:26:55.080Z",
@@ -1629,7 +1749,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1660,125 +1780,6 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_70a0580aeb09c4f1d4b6",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9972106?from=edn_maintab_index",
-      "title": "紐時：SpaceX 暗中用 Anthropic 的 AI 模型 訓練聊天機器人 Grok 2026-12-31 01:45",
-      "description": "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在A...",
-      "publishedAt": "2026-12-30T22:55:12.023Z",
-      "discoveredAt": "2026-12-30T22:55:12.023Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_d74507cb7488bdb54ddd",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9972168?from=edn_newest_index",
-      "title": "AI疑慮升溫 美股收黑",
-      "description": "",
-      "publishedAt": "2026-12-30T22:55:12.023Z",
-      "discoveredAt": "2026-12-30T22:55:12.023Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_5762746b18894a1628c6",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5629/9971951?from=edn_course_index",
-      "title": "詹文男 / 數位轉型學院共同創辦人暨院長、臺灣大學商學研究所兼任教授 AI 省了時間，老闆省了什麼？",
-      "description": "",
-      "publishedAt": "2026-12-30T22:55:12.023Z",
-      "discoveredAt": "2026-12-30T22:55:12.023Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_22eedc83cf9998f4089a",
-      "sourceLastModified": null,
-      "sourceId": "businessweekly",
-      "sourceName": "商業周刊",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://www.businessweekly.com.tw/business/indep/1008356",
-      "title": "AI 掀起住宅革命 開創房子有智商的時代 寶舖建設從打造好房子到打造會照顧人的房子",
-      "description": "「第五代住宅」ANLB 原生建築生命體，誓言帶來一場建築新革命，開啟從「以建築為本體」，邁向「以人為本體」的住宅新時代。",
-      "publishedAt": "2026-12-31T00:00:00+08:00",
-      "discoveredAt": "2026-12-30T17:29:59.135Z",
-      "topics": [
-        "Taiwan business",
-        "AI",
-        "management",
-        "industry"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,

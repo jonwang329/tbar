@@ -1,7 +1,67 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31T18:56:34.158Z",
+  "updatedAt": "2027-01-01T00:06:34.489Z",
   "candidates": [
+    {
+      "id": "cand_fc2657ebc826d77ba7a3",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5607/9974065?from=edn_maintab_index",
+      "title": "法人：台股今年倒吃甘蔗 高峰可能落在第4季 | 市場焦點 | 證券 | 經濟日報",
+      "description": "台股2026年大漲34%，居全球前段班。展望2027年，隨AI雜音淡化及投資周期延續，加上預期美國聯準會（Fed）下半年轉鴿，本土法人看好行情可望倒吃甘蔗，「高點保底54K」、「估值壓縮」、「瘋牛變慢牛」、「高波動」為主要四大基調。",
+      "publishedAt": "2027-01-01T00:06:22.010Z",
+      "discoveredAt": "2027-01-01T00:06:22.010Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_7d3d73470a354accc8f2",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9974069?from=edn_maintab_index",
+      "title": "馬斯克衝高階算力 宣布已部署120萬顆Blackwell晶片 台鏈嗨 | 產業熱點 | 產業 | 經濟日報",
+      "description": "SpaceX執行長馬斯克宣布，旗下已有逾120萬顆輝達Blackwell晶片投入運行，其中100萬顆為GB300。這意味AI大咖為算力軍備競賽，建置高階伺服器需求再升級，法人看好，鴻海、廣達、緯創等AI伺服器代工大廠可望受惠。",
+      "publishedAt": "2027-01-01T00:06:22.010Z",
+      "discoveredAt": "2027-01-01T00:06:22.010Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_c122ae0e93aaf116ffea",
       "sourceLastModified": null,
@@ -40,7 +100,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/124480/9969368?from=index_special_cards",
-      "title": "AI 變局衝擊波1／美國晶片法案受害者：東南亞資料中心半價求售 台鏈高毛利時代掰了？ | 深度報導 | 專題 | 經濟日報",
+      "title": "AI 變局衝擊波",
       "description": "美國國會日前通過三項最嚴格的晶片管制法案，將送交川普總統通過，分別是：人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（Match Act）、晶片安全法案（Chip Security Act）。這三大法案的目的是全面封堵中國等受關切的國家，透過任何途徑取得美國先進的AI算力與半導體技術，並將現行的行政管制措施法制化，以強化國會監督。",
       "publishedAt": "2026-12-31T18:56:17.794Z",
       "discoveredAt": "2026-12-31T18:56:17.794Z",
@@ -54,7 +114,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 90,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -837,6 +897,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_608af172673b14952727",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9974068?from=edn_maintab_index",
+      "title": "微軟挺機器人 預測全球出貨量突破10萬台 台廠再賺一波 | 產業熱點 | 產業 | 經濟日報",
+      "description": "AI產業戰火將從虛擬世界延伸至實體世界。微軟AI執行長蘇萊曼（Mustafa Suleyman）發布15項預測，當中引起矚目的是，2027年全球人形機器人出貨量將突破10萬台，成為規模化商用重要轉折點。隨人形機器人市場規模放大，台廠迎來新商機，達明、新漢與研華等後市看旺。",
+      "publishedAt": "2027-01-01T00:06:22.010Z",
+      "discoveredAt": "2027-01-01T00:06:22.010Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_9adf79fb27b592408a39",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1608,36 +1698,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_c18ea4887e0fd5d59031",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9961346?from=edn_maintab_index",
-      "title": "記憶體搶貨熱戰 三星、SK海力士、美光都有動作 台廠受惠 2026-12-25 03:39",
-      "description": "全球AI巨頭掀記憶體搶貨大戰，韓媒披露，三星和SK海力士據傳與科技大廠簽署的記憶體晶片長期供貨協議（LTA）期限，從最長五年延長至七年，由此可見，科技大廠仍致力確保記憶體至2033年供應無虞，顯示對缺料焦慮未除，台廠南亞科、華邦電可望迎來新一波訂單外溢商機。",
-      "publishedAt": "2026-12-24T22:12:30.657Z",
-      "discoveredAt": "2026-12-24T22:12:30.657Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_e002dc82a1355eade055",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1709,66 +1769,6 @@
       "description": "聯準會釋出偏鷹訊號，加上AI資安風險再添變數，台指期夜盤於38.7K、5日線附近多空交戰，31日以38,780點開低，盤中走勢持續震盪。截至傍晚9點30分，台指期夜盤報38,747點、跌128點、跌幅0.3%。剛開盤空方率先攻擊、隨後多方反擊，最高由黑翻紅達38,969點，距離39k僅差31點，最低暫達38,652點，並持續震盪。",
       "publishedAt": "2026-12-31T18:56:17.794Z",
       "discoveredAt": "2026-12-31T18:56:17.794Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_316ca9e0f892bed79eb0",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5710/9973633?from=edn_maintab_index",
-      "title": "日月光成 AI 浪潮下的大贏家之一！2026年股價、市值雙雙翻倍 2026-12-31 17:43",
-      "description": "全球封測龍頭日月光投控（3711）搭上AI晶片先進封裝熱潮，2026年股價、市值雙雙翻倍，31日以511元封關，全年大漲260.5元，漲幅達104%，市值暴增約1.18兆元，達2.29兆元，相當於一年內又漲出一家日月光投控，成為AI浪潮下的大贏家之一。",
-      "publishedAt": "2026-12-31T11:26:55.080Z",
-      "discoveredAt": "2026-12-31T11:26:55.080Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 60,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_b3ba978fe4403a74d24b",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9972106",
-      "title": "紐時：SpaceX 暗中用 Anthropic 的 AI 模型 訓練聊天機器人 Grok | 美股動態 | 國際 | 經濟日報",
-      "description": "紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。在A...",
-      "publishedAt": "2026-12-30T22:55:12.023Z",
-      "discoveredAt": "2026-12-30T22:55:12.023Z",
       "topics": [
         "Taiwan business",
         "investment",

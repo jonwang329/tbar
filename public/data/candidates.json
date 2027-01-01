@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2027-01-01T00:06:34.489Z",
+  "updatedAt": "2027-01-01T06:42:11.425Z",
   "candidates": [
+    {
+      "id": "cand_2abd6937e6f7db1ee4d2",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9974948?from=edn_maintab_index",
+      "title": "主權基金等大戶對美投資大減近兩成 亞洲和AI吸走更多資金 | 國際焦點 | 國際 | 經濟日報",
+      "description": "包括主權財富基金在內的全球國有投資機構，去年大砍對美投資近兩成，對中國大陸的投資卻暴增至前一年的四倍。人工智慧（AI）熱潮也帶動資金湧向亞太成熟市場，投資額大增42%。",
+      "publishedAt": "2027-01-01T06:42:02.174Z",
+      "discoveredAt": "2027-01-01T06:42:02.174Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_fc2657ebc826d77ba7a3",
       "sourceLastModified": null,
@@ -10,7 +40,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5607/9974065?from=edn_maintab_index",
-      "title": "法人：台股今年倒吃甘蔗 高峰可能落在第4季 | 市場焦點 | 證券 | 經濟日報",
+      "title": "法人：台股今年倒吃甘蔗 高峰可能落在第4季 2027-01-01 03:44",
       "description": "台股2026年大漲34%，居全球前段班。展望2027年，隨AI雜音淡化及投資周期延續，加上預期美國聯準會（Fed）下半年轉鴿，本土法人看好行情可望倒吃甘蔗，「高點保底54K」、「估值壓縮」、「瘋牛變慢牛」、「高波動」為主要四大基調。",
       "publishedAt": "2027-01-01T00:06:22.010Z",
       "discoveredAt": "2027-01-01T00:06:22.010Z",
@@ -24,7 +54,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -114,7 +144,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -837,17 +867,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_10952cd1f5559afdfe6e",
+      "id": "cand_d097eee07e800a10e767",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9961632",
-      "title": "SpaceX 拚當AI基建最大推手 占比上看37%！華爾街點名五檔受惠股 | 美股動態 | 國際 | 經濟日報",
-      "description": "馬斯克旗下的SpaceX可望成為明年全球人工智慧（AI）基礎建設的最大推手，一家公司就占整體擴建規模的37%。華爾街分析師認為，SpaceX能否達標，將是電力和工業股估值能否攀升、AI投資熱潮能否重燃的關鍵。",
-      "publishedAt": "2026-12-25T02:37:10.653Z",
-      "discoveredAt": "2026-12-25T02:37:10.653Z",
+      "url": "https://money.udn.com/money/story/124512/9973239?from=edn_hottest_index",
+      "title": "整理包／台達電創辦人鄭崇華辭世！從15人小工廠到 AI 關鍵大廠 回顧環保教父的傳奇人生",
+      "description": "",
+      "publishedAt": "2027-01-01T06:42:02.174Z",
+      "discoveredAt": "2027-01-01T06:42:02.174Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -862,37 +892,7 @@
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_3e4e1f964a2d567097c7",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9961632?from=edn_maintab_index",
-      "title": "川普簽不簽法案無所謂？美議員擬推更嚴新招封殺晶片走私 或納入台灣 2026-12-25 08:36",
-      "description": "馬斯克旗下的SpaceX可望成為明年全球人工智慧（AI）基礎建設的最大推手，一家公司就占整體擴建規模的37%。華爾街分析師認為，SpaceX能否達標，將是電力和工業股估值能否攀升、AI投資熱潮能否重燃的關鍵。",
-      "publishedAt": "2026-12-25T02:37:10.653Z",
-      "discoveredAt": "2026-12-25T02:37:10.653Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1668,17 +1668,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_9ce16d9ad6f616c39eca",
+      "id": "cand_6f6e7ff26c217924979f",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/123398/9961588?from=edn_maintab_index",
-      "title": "美股收盤／耶誕行情來了？標普六天漲6.6%創紀錄 川普將簽晶片管制法 | 美股動態 | 國際 | 經濟日報",
-      "description": "美中延長貿易休戰協議半年，AI概念股延續反彈走勢，帶動美股三大指數周四（24日）平安夜全面收高。標普500指數創近六周新高，六個交易日來大漲6.6%，創下歷年耶誕節前同期最大漲幅。不過，川普改口說將簽署晶片出口管制法案，半導體股尾盤走弱，稀土概念股則由黑翻紅。",
-      "publishedAt": "2026-12-25T02:37:10.653Z",
-      "discoveredAt": "2026-12-25T02:37:10.653Z",
+      "url": "https://money.udn.com/money/story/5612/9974069?from=edn_hottest_index",
+      "title": "馬斯克衝高階算力 宣布已部署120萬顆Blackwell晶片 台鏈嗨",
+      "description": "",
+      "publishedAt": "2027-01-01T06:42:02.174Z",
+      "discoveredAt": "2027-01-01T06:42:02.174Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1692,8 +1692,8 @@
       "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
+      "businessScore": 60,
+      "importanceScore": 82,
       "confidenceScore": 78,
       "leaderMatch": false
     },

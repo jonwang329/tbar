@@ -1,7 +1,37 @@
 {
   "version": 5,
-  "updatedAt": "2027-01-01T15:25:20.452Z",
+  "updatedAt": "2027-01-01T21:46:43.933Z",
   "candidates": [
+    {
+      "id": "cand_8c1ea0cfc5eab0b13091",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9975476?from=edn_maintab_index",
+      "title": "不畏 AI 前景雜音 PCB 大廠照樣火力全開拚擴廠 | 產業熱點 | 產業 | 經濟日報",
+      "description": "儘管AI前景有雜音，但高階製程產品仍供不應求。台商印刷電路板（PCB）載板投資總規模2027年預估將創新高。包含載板龍頭欣興、景碩、南電等整體投資規模逾2,500億元；市場推估PCB龍頭臻鼎2027年資本支出也從800億元起跳；加上金像電、華通、健鼎等約七家廠商投資總規模已逾3,500億元，堪稱台灣PCB史上最大規模投資潮。",
+      "publishedAt": "2027-01-01T21:46:33.491Z",
+      "discoveredAt": "2027-01-01T21:46:33.491Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
     {
       "id": "cand_1e7a56e127e6ac219e77",
       "sourceId": "wechat-curated",
@@ -18,7 +48,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -168,7 +198,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -777,66 +807,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_61eb2bb5bd017bffc017",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9962796?from=edn_maintab_index",
-      "title": "AI 網攻全球升溫 專家示警2027年破壞力將更大 2026-12-26 00:53",
-      "description": "今年人工智慧（AI）網攻事件激增，衝擊全球供應鏈、關鍵基礎設施及企業營運。耶誕佳節之際，日、韓、新加坡等亞洲國家頻傳資安事件。專家警告，隨著AI技術持續進步，2027年網攻破壞力可能更大。",
-      "publishedAt": "2026-12-25T21:46:36.698Z",
-      "discoveredAt": "2026-12-25T21:46:36.698Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_18cc71183374680982b7",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9962611?from=edn_maintab_index",
-      "title": "投資機構預測2027年比特幣將回升 但對目標價及反彈過程看法分歧 | 國際焦點 | 國際 | 經濟日報",
-      "description": "人工智慧（AI）引發加密技術遭破解的憂慮，使比特幣今年處境艱辛，但這個全球最大加密貨幣2027年可能有回升行情，分析師對目標價及反彈過程看法分歧。",
-      "publishedAt": "2026-12-25T16:48:39.552Z",
-      "discoveredAt": "2026-12-25T16:48:39.552Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_d097eee07e800a10e767",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1095,7 +1065,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1122,7 +1092,7 @@
         "infrastructure"
       ],
       "countries": [],
-      "freshnessScore": 50,
+      "freshnessScore": 30,
       "sourceQualityScore": 96,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -1398,137 +1368,17 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_369f292dfce8205a2da4",
+      "id": "cand_b6fc513a9682f151a3a5",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
       "sourceName": "經濟日報",
       "sourceKind": "media",
       "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/7307/9962847?from=edn_maintab_index",
-      "title": "經長：今年 GDP 看增 13.54% AI 革命不可逆轉 2026-12-26 02:51",
-      "description": "AI商機帶動台灣今年經濟高速成長，經濟部長龔明鑫昨（25）日指出，今年經濟成長率有可能達13.54%，部分高科技業者訂單已看到2029年，甚至有半導體業者向政府提出2030年後用地需求，若再加計建廠時間，產業布局已可看到五年後。",
-      "publishedAt": "2026-12-25T21:46:36.698Z",
-      "discoveredAt": "2026-12-25T21:46:36.698Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_54ae948d1f799881181e",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9962859?from=edn_maintab_index",
-      "title": "美晶片管制恐成「反向七傷拳」 威剛董座陳立白質疑加速大陸科技自主 2026-12-26 02:58",
-      "description": "美國持續擴大先進人工智慧（AI）晶片出口管制，試圖遏制中國大陸AI科技發展。深耕全球半導體及記憶體產業的威剛董事長陳立白昨（25）日直言，美國此舉恐成為「反向七傷拳」，痛批美國民主黨「一群笨蛋」，通過相關管制法案，加深大陸發展自主AI技術決心。",
-      "publishedAt": "2026-12-25T21:46:36.698Z",
-      "discoveredAt": "2026-12-25T21:46:36.698Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_0034271aa857b7fcbf25",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9962838?from=edn_maintab_index",
-      "title": "網通廠前進 CES 啓碁、智易等精銳盡出 搶 AI 訂單 2026-12-26 01:12",
-      "description": "全球最大消費性電子展CES 2027即將登場，網通廠啓碁、智易、中磊、華碩旗下亞旭由董總帶隊，直接與客戶面對面洽商未來訂單，強攻AI、衛星、Wi-Fi 8、邊緣運算AI等次世代通訊技術與創新應用。",
-      "publishedAt": "2026-12-25T21:46:36.698Z",
-      "discoveredAt": "2026-12-25T21:46:36.698Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 82,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_8c54ff495721fe20c6b3",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9962833?from=edn_maintab_index",
-      "title": "台灣大長期營收挑戰兆元 整合精誠、串聯台日資源 搶攻 AI 大商機 2026-12-26 01:18",
-      "description": "",
-      "publishedAt": "2026-12-25T21:46:36.698Z",
-      "discoveredAt": "2026-12-25T21:46:36.698Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 90,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_012136057ead277bb248",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9962767?from=edn_maintab_index",
-      "title": "台灣大尾牙祭千萬獎金 蔡明忠再喊「兆元」營收目標 | 產業熱點 | 產業 | 經濟日報",
-      "description": "台灣大哥大（3045）25日舉行2026年尾牙，受惠AI升級成果豐碩，獲利創高，祭出千萬獎金，董事長蔡明忠更強調，AI正在帶來產業的巨大轉變，也帶來創造巨大價值的機會，完成精誠公開收購後，可望成為企業加速轉型升級更可靠的夥伴，更要加速三大事業成長，朝年營收突破兆元的長期目標邁進。",
-      "publishedAt": "2026-12-25T16:48:39.552Z",
-      "discoveredAt": "2026-12-25T16:48:39.552Z",
+      "url": "https://money.udn.com/money/story/5607/9975454?from=edn_maintab_index",
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K | 市場焦點 | 證券 | 經濟日報",
+      "description": "台積電法人說明會14日登場，將成為檢驗人工智慧（AI）中長期景氣多空關鍵分水嶺。法人推演三情境，若財報、展望及資本支出規模優於預期，並對後市看法更加樂觀，將有利提振多頭信心，台股可望蓄勢挑戰半年線甚至44K前波高點。",
+      "publishedAt": "2027-01-01T21:46:33.491Z",
+      "discoveredAt": "2027-01-01T21:46:33.491Z",
       "topics": [
         "Taiwan business",
         "investment",
@@ -1542,98 +1392,8 @@
       "freshnessScore": 100,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_441d244bee421b2f5fab",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/10869/9962590?from=edn_maintab_index",
-      "title": "龔明鑫：今年GDP增幅上看13.54% 科技業訂單看到2029年 | 總經趨勢 | 要聞 | 經濟日報",
-      "description": "AI商機帶動台灣今年經濟高速成長。經濟部長龔明鑫指出，今年經濟成長率有可能達13.54%，目前部分高科技業者訂單已看到2029年，甚至已有半導體業者向政府提出2030年後的用地需求，若再加計建廠時間，產業布局已可看到五年後。",
-      "publishedAt": "2026-12-25T16:48:39.552Z",
-      "discoveredAt": "2026-12-25T16:48:39.552Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_e3aac132e9676061926c",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5612/9961346?from=edn_hottest_index",
-      "title": "記憶體搶貨熱戰 三星、SK海力士、美光都有動作 台廠受惠 | 產業熱點 | 產業 | 經濟日報",
-      "description": "全球AI巨頭掀記憶體搶貨大戰，韓媒披露，三星和SK海力士據傳與科技大廠簽署的記憶體晶片長期供貨協議（LTA）期限，從最長五年延長至七年，由此可見，科技大廠仍致力確保記憶體至2033年供應無虞，顯示對缺料焦慮未除，台廠南亞科、華邦電可望迎來新一波訂單外溢商機。",
-      "publishedAt": "2026-12-25T16:48:39.552Z",
-      "discoveredAt": "2026-12-25T16:48:39.552Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
-      "id": "cand_70c66a64b75e0d4c81e2",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9962914?from=edn_newest_index",
-      "title": "美國防部發布新網路戰略 納入民間參與、考量AI及鎖定中國",
-      "description": "",
-      "publishedAt": "2026-12-25T16:48:39.552Z",
-      "discoveredAt": "2026-12-25T16:48:39.552Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 65,
+      "businessScore": 60,
+      "importanceScore": 82,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1694,6 +1454,66 @@
       "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5a44090ac055fbcc6a76",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9975504?from=edn_maintab_index",
+      "title": "華爾街喊美股今年藏六風險 點名 AI 融資與資安問題、中國可能封鎖台灣 | 美股動態 | 國際 | 經濟日報",
+      "description": "在伊朗戰爭與關稅戰的雙重利空夾擊下，美股三大指數在2026年最後一個交易日均跌約0.9%，寫下十多年來最慘的封關日；標普500指數全年上漲5.9%，終止連三年上漲兩位數的風光紀錄，全年來看，三大指數都是2022年以來最小年度漲幅。展望2027年，華爾街仍看好有望續揚，卻也須慎防潛藏的六大風險。",
+      "publishedAt": "2027-01-01T21:46:33.491Z",
+      "discoveredAt": "2027-01-01T21:46:33.491Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_40266637c22af8c5951d",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9975625?from=edn_newest_index",
+      "title": "美眾院候任議長籲暫停先進AI模型開發 直到安全獲保障 2027-01-02 05:45",
+      "description": "",
+      "publishedAt": "2027-01-01T21:46:33.491Z",
+      "discoveredAt": "2027-01-01T21:46:33.491Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },
@@ -1780,6 +1600,94 @@
         "Taiwan"
       ],
       "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5762746b18894a1628c6",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5629/9971951?from=edn_course_index",
+      "title": "詹文男 / 數位轉型學院共同創辦人暨院長、臺灣大學商學研究所兼任教授 AI 省了時間，老闆省了什麼？",
+      "description": "",
+      "publishedAt": "2026-12-30T22:55:12.023Z",
+      "discoveredAt": "2026-12-30T22:55:12.023Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 50,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_22eedc83cf9998f4089a",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/business/indep/1008356",
+      "title": "AI 掀起住宅革命 開創房子有智商的時代 寶舖建設從打造好房子到打造會照顧人的房子",
+      "description": "「第五代住宅」ANLB 原生建築生命體，誓言帶來一場建築新革命，開啟從「以建築為本體」，邁向「以人為本體」的住宅新時代。",
+      "publishedAt": "2026-12-31T00:00:00+08:00",
+      "discoveredAt": "2026-12-30T17:29:59.135Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 30,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_670d19c2c4b890dbc776",
+      "sourceLastModified": null,
+      "sourceId": "businessweekly",
+      "sourceName": "商業周刊",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://www.businessweekly.com.tw/focus/blog/3023863",
+      "title": "川普私訊稱「台灣是中國的一部分」！抗中10年竟大逆轉？2劇本看台灣風險",
+      "description": "川普從抗中轉向示好習近平，為何態度大轉彎？從AI晶片管制到稀土戰，拆解川普對中政策轉變的背後盤算，以及美中交好、交惡兩大劇本，對台灣的機會與風險。",
+      "publishedAt": "2026-12-28T17:18:15+08:00",
+      "discoveredAt": "2026-12-31T03:26:18.525Z",
+      "topics": [
+        "Taiwan business",
+        "AI",
+        "management",
+        "industry"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 10,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,

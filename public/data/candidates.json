@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2027-01-02T09:19:56.201Z",
+  "updatedAt": "2027-01-02T16:28:46.574Z",
   "candidates": [
     {
       "id": "cand_8c1ea0cfc5eab0b13091",
@@ -48,7 +48,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 70,
+      "freshnessScore": 50,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -777,36 +777,6 @@
       "leaderMatch": false
     },
     {
-      "id": "cand_55eedbac61ef31d50285",
-      "sourceLastModified": null,
-      "sourceId": "udn-economic",
-      "sourceName": "經濟日報",
-      "sourceKind": "media",
-      "sourcePriority": "P1",
-      "url": "https://money.udn.com/money/story/5599/9963879?from=edn_maintab_index",
-      "title": "2027市場展望如何？伊爾艾朗：關注政策、地緣經濟、AI 後續效應 | 國際焦點 | 國際 | 經濟日報",
-      "description": "耶誕節前美股勁漲，美國10年期公債殖利率徘徊在5%附近，市場看似平靜無波。安聯集團首席經濟顧問伊爾艾朗提醒投資人，勿把假期間的寧靜和交易清淡誤解為一切問題已化解，2027年面臨的諸多變數很可能打破這種「不穩定的平衡」，後市漲跌方向仍撲朔迷離。",
-      "publishedAt": "2026-12-26T14:50:58.372Z",
-      "discoveredAt": "2026-12-26T14:50:58.372Z",
-      "topics": [
-        "Taiwan business",
-        "investment",
-        "semiconductor",
-        "AI",
-        "data center"
-      ],
-      "countries": [
-        "Taiwan"
-      ],
-      "freshnessScore": 100,
-      "sourceQualityScore": 88,
-      "taiwanScore": 90,
-      "businessScore": 85,
-      "importanceScore": 82,
-      "confidenceScore": 78,
-      "leaderMatch": false
-    },
-    {
       "id": "cand_c76a5ea76068a1df1d06",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -828,7 +798,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 85,
@@ -1375,7 +1345,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5607/9975454?from=edn_hottest_index",
-      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K 2027-01-02 03:29",
       "description": "台積電法人說明會14日登場，將成為檢驗人工智慧（AI）中長期景氣多空關鍵分水嶺。法人推演三情境，若財報、展望及資本支出規模優於預期，並對後市看法更加樂觀，將有利提振多頭信心，台股可望蓄勢挑戰半年線甚至44K前波高點。",
       "publishedAt": "2027-01-02T02:16:02.888Z",
       "discoveredAt": "2027-01-02T02:16:02.888Z",
@@ -1389,7 +1359,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1484,6 +1454,66 @@
       "taiwanScore": 90,
       "businessScore": 60,
       "importanceScore": 82,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_5ab83cfcf338d5c7836f",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/123398/9976600?from=edn_maintab_index",
+      "title": "AI 公司 CEO 宣稱 黃仁勳耶誕節親自下廚招待 炒飯驚見三色豆 2027-01-02 22:17",
+      "description": "",
+      "publishedAt": "2027-01-02T16:28:33.323Z",
+      "discoveredAt": "2027-01-02T16:28:33.323Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
+      "id": "cand_d871f5acfbc0e58020be",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9975853?from=edn_hottest_index",
+      "title": "民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
+      "description": "",
+      "publishedAt": "2027-01-02T16:28:33.323Z",
+      "discoveredAt": "2027-01-02T16:28:33.323Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
       "confidenceScore": 78,
       "leaderMatch": false
     },

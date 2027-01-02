@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2027-01-02T02:16:11.234Z",
+  "updatedAt": "2027-01-02T09:19:56.201Z",
   "candidates": [
     {
       "id": "cand_8c1ea0cfc5eab0b13091",
@@ -48,7 +48,7 @@
         "Chinese summaries"
       ],
       "countries": [],
-      "freshnessScore": 82,
+      "freshnessScore": 70,
       "sourceQualityScore": 88,
       "taiwanScore": 35,
       "businessScore": 85,
@@ -807,6 +807,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_c76a5ea76068a1df1d06",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5612/9975476?from=edn_hottest_index",
+      "title": "不畏 AI 前景雜音 PCB 大廠照樣火力全開拚擴廠",
+      "description": "",
+      "publishedAt": "2027-01-02T09:19:46.009Z",
+      "discoveredAt": "2027-01-02T09:19:46.009Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 85,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_d097eee07e800a10e767",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1345,7 +1375,7 @@
       "sourceKind": "media",
       "sourcePriority": "P1",
       "url": "https://money.udn.com/money/story/5607/9975454?from=edn_hottest_index",
-      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K | 市場焦點 | 證券 | 經濟日報",
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
       "description": "台積電法人說明會14日登場，將成為檢驗人工智慧（AI）中長期景氣多空關鍵分水嶺。法人推演三情境，若財報、展望及資本支出規模優於預期，並對後市看法更加樂觀，將有利提振多頭信心，台股可望蓄勢挑戰半年線甚至44K前波高點。",
       "publishedAt": "2027-01-02T02:16:02.888Z",
       "discoveredAt": "2027-01-02T02:16:02.888Z",
@@ -1359,7 +1389,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 100,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1389,7 +1419,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
@@ -1458,6 +1488,36 @@
       "leaderMatch": false
     },
     {
+      "id": "cand_37eab7224239d4698153",
+      "sourceLastModified": null,
+      "sourceId": "udn-economic",
+      "sourceName": "經濟日報",
+      "sourceKind": "media",
+      "sourcePriority": "P1",
+      "url": "https://money.udn.com/money/story/5599/9975853?from=edn_maintab_index",
+      "title": "民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型 | 國際焦點 | 國際 | 經濟日報",
+      "description": "美國民主黨即將掌控國會兩院，準眾院議長傑佛瑞斯呼籲暫停研發先進AI模型，也關切AI泡沫風險，新國會和科技巨人正面交鋒的態勢愈來愈明顯。",
+      "publishedAt": "2027-01-02T09:19:46.009Z",
+      "discoveredAt": "2027-01-02T09:19:46.009Z",
+      "topics": [
+        "Taiwan business",
+        "investment",
+        "semiconductor",
+        "AI",
+        "data center"
+      ],
+      "countries": [
+        "Taiwan"
+      ],
+      "freshnessScore": 100,
+      "sourceQualityScore": 88,
+      "taiwanScore": 90,
+      "businessScore": 60,
+      "importanceScore": 65,
+      "confidenceScore": 78,
+      "leaderMatch": false
+    },
+    {
       "id": "cand_5a44090ac055fbcc6a76",
       "sourceLastModified": null,
       "sourceId": "udn-economic",
@@ -1479,7 +1539,7 @@
       "countries": [
         "Taiwan"
       ],
-      "freshnessScore": 90,
+      "freshnessScore": 82,
       "sourceQualityScore": 88,
       "taiwanScore": 90,
       "businessScore": 60,
